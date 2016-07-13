@@ -13,7 +13,7 @@ This section lists all the questions we have completed in the 2016/2017 preparat
 [(top)](#table-of-contents)
 * [[Galactic Astronomy Question 2|Galactic Astronomy Question 2]]
 * [[Stars and Planets Question 19|Stars and Planets Question 19]]
-* [[General Math and Physics Question 4|General Math and Physics Question 4]]
+* [[Math and General Physics Question 4|General Math and Physics Question 4]]
 * [[Cosmology Question 13|Cosmology Question 13]]
 * [[Galactic Astronomy Question 5|Galactic Astronomy Question 5]]
 
@@ -22,5 +22,5 @@ This section lists all the questions we have completed in the 2016/2017 preparat
 * [[Extragalactic Astronomy Question 17|Extragalactic Astronomy Question 17]]
 * [[Extragalactic Astronomy Question 11|Extragalactic Astronomy Question 11]]
 * [[Stars and Planets Question 9|Stars and Planets Question 9]]
-* [[General Math and Physics Question 21|General Math and Physics Question 21]]
+* [[Math and General Physics Question 21|General Math and Physics Question 21]]
 * [[Cosmology Question 15|Cosmology Question 15]]

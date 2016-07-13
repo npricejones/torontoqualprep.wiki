@@ -1,5 +1,6 @@
 This section is for cosmology questions.
 
+[[Homepage | Home]]
 # Table of Contents
 1. [Reference Material](#reference-material)
 2. [Questions](#questions)

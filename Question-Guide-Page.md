@@ -1,13 +1,17 @@
-This is a page for responses and reference material for the first question in the [[Section|Sections_Sidebar]] section.
+This page explains the layout of a page for an individual question and provides instructions for some basic actions.
+
+To start, to edit any page, you must first be listed as a collaborator on the repository. The current person to ask about this is Natalie. Once you are a collaborator, hit the grey edit button at the right of the page to begin editing.
+
+Feel free to look at the Markdown for this page in edit mode, but please don't remove content here. If you have other useful tips, add them in the appropriate section and update the Table of Contents accordingly.
 
 # Table of Contents
 1. [Question](#question)
 2. [Responses](#responses)
-    1. [Adding Equations](#adding-equations)
-    2. [Adding Drawings](#adding-drawings)
+    1. [Nested Lists](#nested-lists)
+    2. [Adding Equations](#adding-equations)
+    3. [Adding Drawings](#adding-drawings)
 3. [Sample Answer](#sample-answer)
 4. [Follow Up Questions](#follow-up-questions)
-    1. [Question 1](#question-1)
 5. [Reference Material](#reference-material)
 
 ## Question
@@ -20,10 +24,24 @@ This is where we write the question, please don't modify it.
 
 This is where you put your responses to and notes on the question. Although it is recorded in the editing record, please also make a note of your name so people can ask you for clarification and follow up. All material referenced here should also be listed in [Reference Material](#reference-material).
 
+### Nested Lists
+
+If you make a response to a question, please make it a bullet point and include your name so people know who to ask for clarification or follow up. If you wish to make an additional list within your response you will need to nest your list. Markdown requires four spaces for indentation, so an example response might look like this:
+
+    * Initial statement - Author
+
+        * Elaboration
+
+        * Additional point
+
+        * Citation
+
+        * Useful website
+
 ### Adding Equations
 [(top)](#table-of-contents)
 
-This Github wiki has no native support for latex equations. You can either learn to write equations in Markdown, or you can use [[this website|http://mathurl.com/] to generate a URL for an image of an equation of your choosing. 
+This Github wiki has no native support for latex equations. You can either learn to write equations in Markdown, or you can use [[this website|http://mathurl.com/]] to generate a URL for an image of an equation of your choosing. 
 
 To use the website 
 * enter the latex for the equation you want
@@ -69,8 +87,8 @@ This is where we collectively compose what we feel is an appropriate response fo
 
 This is where you list potential follow up questions and responses. All material referenced here should also be listed in [Reference Material](#reference-material). Example:
 
-### Question 1
-* Response - Author
+* Follow up question - Author
+    * Response to follow up
 
 ## Reference Material 
 [(top)](#table-of-contents)

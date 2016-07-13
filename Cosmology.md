@@ -41,7 +41,7 @@ This is a section listing all questions in the Cosmology section. Please do not 
 ### Question List
 [(top)](#table-of-contents)
 
-#### [[Question 1||Cosmology Question 1]] 
+#### [[Question 1|Cosmology Question 1]] 
 [(top)](#table-of-contents)
 
 What is recombination? At what temperature did it occur? How does this relate to the ionization potential of Hydrogen?

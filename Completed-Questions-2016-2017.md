@@ -11,6 +11,7 @@ This section lists all the questions we have completed in the 2016/2017 preparat
 [(top)](#table-of-contents)
 ### Week 1
 [(top)](#table-of-contents)
+
 July 12 2016
 * [[Galactic Astronomy Question 2|Galactic Astronomy Question 2]]
 * [[Stars and Planets Question 19|Stars and Planets Question 19]]
@@ -20,6 +21,7 @@ July 12 2016
 
 ### Week 2
 [(top)](#table-of-contents)
+
 July 19 2016
 * [[Extragalactic Astronomy Question 17|Extragalactic Astronomy Question 17]]
 * [[Extragalactic Astronomy Question 11|Extragalactic Astronomy Question 11]]

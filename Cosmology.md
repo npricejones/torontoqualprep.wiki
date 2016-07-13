@@ -60,3 +60,13 @@ Outline the development of the Cold Dark matter spectrum of density fluctuations
 [(top)](#table-of-contents)
 
 State and explain three key pieces of evidence for the Big Bang theory of the origin of the Universe.
+
+#### [[Question 5|Cosmology Question 5]]
+[(top)](#table-of-contents)
+
+Define and describe the "tired light hypothesis" and the "steady state universe" as alternatives to the Big Bang. How have they been disproved observationally?
+
+#### [[Question 6|Cosmology Question 6]]
+[(top)](#table-of-contents)
+
+Sketch a graph of recession speed vs. distance for galaxies out to and beyond Hubble distance.

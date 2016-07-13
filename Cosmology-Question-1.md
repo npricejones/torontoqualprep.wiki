@@ -1,15 +1,18 @@
 This is a page for responses and reference material for the first question in the [[Cosmology|Cosmology]] section.
 
 # Table of Contents
-1. [Responses](#responses)
-2. [Sample Answer](#sample-answer)
-3. [Follow Up Questions](#follow-up-questions)
-4. [Reference Material](#reference-material)
+1. [Question](#question)
+2. [Responses](#responses)
+3. [Sample Answer](#sample-answer)
+4. [Follow Up Questions](#follow-up-questions)
+5. [Reference Material](#reference-material)
 
-## Responses
+## Question [(top)](#table-of-contents)
 
-## Sample Answer
+## Responses [(top)](#table-of-contents)
 
-## Follow Up Questions
+## Sample Answer [(top)](#table-of-contents)
 
-## Reference Material
+## Follow Up Questions [(top)](#table-of-contents)
+
+## Reference Material [(top)](#table-of-contents)

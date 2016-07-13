@@ -1,4 +1,4 @@
-[[Homepage|Homepage]]
+[[Homepage|Home]]
 
 [[Cosmology|Cosmology]]
 

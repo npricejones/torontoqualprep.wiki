@@ -7,12 +7,12 @@ This is a page for responses and reference material for the first question in th
 4. [Follow Up Questions](#follow-up-questions)
 5. [Reference Material](#reference-material)
 
-## Question
+## Question [(top)](#header)
 
-## Responses
+## Responses [(top)](#header)
 
-## Sample Answer
+## Sample Answer [(top)](#header)
 
-## Follow Up Questions
+## Follow Up Questions [(top)](#header)
 
-## Reference Material
+## Reference Material [(top)](#header)

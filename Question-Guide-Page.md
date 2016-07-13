@@ -53,6 +53,8 @@ To keep the wiki as compact as possible and avoid broken links,
 
 `![<image description>](url/<filename.png>)`
 
+Here is what image embedding looks like:
+
 ![sample drawing](https://raw.githubusercontent.com/NatalieP-J/torontoqualprep/master/Drawing.png)
 
 These steps apply to any local image files you wish to upload.

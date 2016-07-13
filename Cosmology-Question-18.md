@@ -10,7 +10,7 @@ This is a page for responses and reference material for the first question in th
 ## Question
 [(top)](#table-of-contents)
 
-Define the two-point correlation function. How is it related to the power spectrum? How is the C_I spectrum of the CMB related to low-redshift galaxy clustering?
+Consider a cosmological model including a positive cosmological constant. Show that in such a model, the expansion factor eventually expands at an exponential rate. Sketch the time dependence of the expansion factor in the currently favoured cosmological model.
 
 ## Responses
 [(top)](#table-of-contents)

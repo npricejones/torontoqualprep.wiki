@@ -10,6 +10,7 @@ This section lists all the questions we have completed in the 2016/2017 preparat
 ## Round 1
 [(top)](#table-of-contents)
 ### Week 1
+[(top)](#table-of-contents)
 * [[Galactic Astronomy Question 2|Galactic Astronomy Question 2]]
 * [[Stars and Planets Question 19|Stars and Planets Question 19]]
 * [[General Math and Physics Question 4|General Math and Physics Question 4]]

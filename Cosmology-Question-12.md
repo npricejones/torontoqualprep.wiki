@@ -10,8 +10,7 @@ This is a page for responses and reference material for the first question in th
 ## Question
 [(top)](#table-of-contents)
 
-
-Explain how measurements of baryon-acoustic oscillations can be used in the determination of cosmological parameters.
+Explain how measurements of the angular power spectrum of the cosmic microwave background can be used in the determination of cosmological parameters.
 
 ## Responses
 [(top)](#table-of-contents)

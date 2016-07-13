@@ -50,3 +50,13 @@ What is recombination? At what temperature did it occur? How does this relate to
 [(top)](#table-of-contents)
 
 The universe is said to be "flat" or close to flat. What are the properties of a flat universe and what evidence do we have for it?
+
+#### [[Question 3|Cosmology Question 3]]
+[(top)](#table-of-contents)
+
+Outline the development of the Cold Dark matter spectrum of density fluctuations from the early universe to the current epoch.
+
+#### [[Question 4|Cosmology Question 4]]
+[(top)](#table-of-contents)
+
+State and explain three key pieces of evidence for the Big Bang theory of the origin of the Universe.

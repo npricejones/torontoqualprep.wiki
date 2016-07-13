@@ -7,7 +7,7 @@ This is a page for responses and reference material for the first question in th
 4. [Follow Up Questions](#follow-up-questions)
 5. [Reference Material](#reference-material)
 
-## Question [(top)](#table-of-contents)
+## Question [(top)](table-of-contents)
 
 ## Responses [(top)](#table-of-contents)
 

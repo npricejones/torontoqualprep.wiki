@@ -1,1 +1,3 @@
-[[Homepage|Home]]                          [[How to read a question page|Question Guide Page]]
+[[How to read a question page|Question Guide Page]]
+***
+[[Homepage|Home]]

@@ -36,5 +36,5 @@ For books, please make note of where the book is available (Astronomy Library, P
 This is a section listing all questions in the Cosmology section. Please do not add your responses here, but go to the question page for notes, strategies and specific reference materials for this question.
 
 ### Question List
-#### [[Question 1||C Question 1]]
+#### [[Question 1||Cosmology Question 1]]
 What is recombination? At what temperature did it occur? How does this relate to the ionization potential of Hydrogen?

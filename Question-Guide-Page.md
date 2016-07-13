@@ -51,7 +51,7 @@ To keep the wiki as compact as possible and avoid broken links,
 * once the merge has taken place, find the link to the raw version of the file in my repository
 * add your image it in the following way:
 
-`![<image description>](https://raw.githubusercontent.com/NatalieP-J/torontoqualprep/master/<filename.png>)`
+`![<image description>](url/<filename.png>)`
 
 ![sample drawing](https://raw.githubusercontent.com/NatalieP-J/torontoqualprep/master/Drawing.png)
 

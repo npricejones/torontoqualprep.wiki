@@ -25,6 +25,8 @@ This section is for cosmology questions.
         * [Question 19](#question-19)
 
 ## Reference Material
+[(top)](#table-of-contents)
+
 Add a link like this:
 `[[Text||URL]]`
 
@@ -32,9 +34,13 @@ For books, please make note of where the book is available (Astronomy Library, P
 
 
 ## Questions
+[(top)](#table-of-contents)
 
 This is a section listing all questions in the Cosmology section. Please do not add your responses here, but go to the question page for notes, strategies and specific reference materials for this question.
 
 ### Question List
+[(top)](#table-of-contents)
+
 #### [[Question 1||Cosmology Question 1]] 
+[(top)](#table-of-contents)
 What is recombination? At what temperature did it occur? How does this relate to the ionization potential of Hydrogen?

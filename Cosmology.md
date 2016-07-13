@@ -126,3 +126,13 @@ Define and describe the 'fine tuning problem'. How do anthropic arguments attemp
 [(top)](#table-of-contents)
 
 Define the two-point correlation function. How is it related to the power spectrum? How is the C_I spectrum of the CMB related to low-redshift galaxy clustering?
+
+#### [[Question 18|Cosmology Question 18]]
+[(top)](#table-of-contents)
+
+Consider a cosmological model including a positive cosmological constant. Show that in such a model, the expansion factor eventually expands at an exponential rate. Sketch the time dependence of the expansion factor in the currently favoured cosmological model.
+
+#### [[Question 19|Cosmology Question 19]]
+[(top)](#table-of-contents)
+
+Define and describe the epoch of reionization. What are the observational constraints on it?

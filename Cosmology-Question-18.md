@@ -1,4 +1,4 @@
-This is a page for responses and reference material for the first question in the [[Cosmology|Cosmology]] section.
+This is a page for responses and reference material for the eighteenth question in the [[Cosmology|Cosmology]] section.
 
 # Table of Contents
 1. [Question](#question)

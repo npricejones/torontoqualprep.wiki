@@ -45,3 +45,8 @@ This is a section listing all questions in the Cosmology section. Please do not 
 [(top)](#table-of-contents)
 
 What is recombination? At what temperature did it occur? How does this relate to the ionization potential of Hydrogen?
+
+#### [[Question 2|Cosmology Question 2]]
+[(top)](#table-of-contents)
+
+The universe is said to be "flat" or close to flat. What are the properties of a flat universe and what evidence do we have for it?

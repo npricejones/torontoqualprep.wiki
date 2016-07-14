@@ -1,4 +1,4 @@
-This is a section for extra galactic astronomy questions.
+This is a section for Extragalactic Astronomy questions.
 
 [[Homepage | Home]]
 # Table of Contents
@@ -36,7 +36,7 @@ For books, please make note of where the book is available (Astronomy Library, P
 ## Questions
 [(top)](#table-of-contents)
 
-This is a section listing all questions in the Cosmology section. Please do not add your responses here, but go to the question page for notes, strategies and specific reference materials for this question.
+This is a section listing all questions in the Extragalactic Astronomy section. Please do not add your responses here, but go to the question page for notes, strategies and specific reference materials for this question.
 
 ### Question List
 [(top)](#table-of-contents)

@@ -1,6 +1,6 @@
 Welcome to the torontoqualprep wiki! We recommend that you start [[here|Question Guide Page]].
 
-Here you'll be able to collaborate with all other wiki users on responses to each of the qualification exam questions. The wiki is divided up into the five sections the qual question list employs. Clicking on any of the links under [Sections](#sections) will take you to a list of questions, with some links to general reference material for that subject. Each question is has its own page, where you can find notes on responses, possible follow ups, and more specific reference materials. 
+Here you'll be able to collaborate with all other wiki users on responses to each of the qualification exam questions. The wiki is divided up into the five sections the qual question list employs. Clicking on any of the links under [Sections](#sections) will take you to a list of questions, with some links to general reference material for that subject. Each question is has its own page, where you can find notes on responses, possible follow ups, and more specific reference materials. You can find general tips for doing the qualification exam [[here|General Qual Strategy]]
 
 We are also listing the questions we answer each week [[here|Completed Questions 2016 2017]].
 
@@ -14,6 +14,7 @@ We are also listing the questions we answer each week [[here|Completed Questions
 * [[PDF of all qualification exam questions|http://www.astro.utoronto.ca/wp-content/uploads/2015/03/Sample-Test-Bank.pdf]]
 * [[Completed questions this year|Completed Questions 2016 2017]]
 * [[How to use a question page|Question Guide Page]]
+* [[General Qual Strategy|General Qual Strategy]]
 
 ## Sections
 [(top)](#table-of-contents)

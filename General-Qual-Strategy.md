@@ -1,0 +1,1 @@
+A place to discuss general tips for actually doing the qualification exam.

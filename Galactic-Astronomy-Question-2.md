@@ -31,6 +31,9 @@ This is where you put your responses to and notes on the question. Although it i
 
 This is where you list potential follow up questions and responses. All material referenced here should also be listed in [Reference Material](#reference-material).
 
+* Why do disks form? What makes them a preferred shape?
+* Why do rotation curves look the way they do?
+
 ## Reference Material 
 [(top)](#table-of-contents)
 

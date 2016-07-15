@@ -1,5 +1,7 @@
 [[Homepage|Home]]
 
+[[This week's questions|Completed Questions 2016 2017]]
+
 [[Cosmology|Cosmology]]
 
 [[Extragalactic Astronomy|Extragalactic Astronomy]]

@@ -18,6 +18,13 @@ Explain how measurements of baryon-acoustic oscillations can be used in the dete
 
 This is where you put your responses to and notes on the question. Although it is recorded in the editing record, please also make a note of your name so people can ask you for clarification and follow up. All material referenced here should also be listed in [Reference Material](#reference-material).
 
+* Round 1 of answers - Natalie
+    * BAO gives you scale sizes on the sky
+    * BAO vs time gives length scale over time -> expansion history
+    * currently 150 comoving Mpc (really 105/h)
+    * measure as a bump in the two point galaxy correlation function
+    * size of the bump depends on Omega_M
+
 ## Sample Answer 
 [(top)](#table-of-contents)
 

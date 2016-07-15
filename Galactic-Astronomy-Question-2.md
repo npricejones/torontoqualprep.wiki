@@ -17,6 +17,12 @@ Describe the orbits of stars in a galactic disk and in galactic spheroid.
 
 This is where you put your responses to and notes on the question. Although it is recorded in the editing record, please also make a note of your name so people can ask you for clarification and follow up. All material referenced here should also be listed in [Reference Material](#reference-material).
 
+* Round 1 of answers - Natalie
+    * Galactic disk - low inclination, orbits confined to plane, follow a flat velocity curve, same direction
+    * Galactic spheroid - random orientation - not sure what rotation curve
+        * [[Rotation curves of elliptical galaxies - Binney|http://articles.adsabs.harvard.edu/cgi-bin/nph-iarticle_query?1980MNRAS.190..421B&amp;data_type=PDF_HIGH&amp;whole_paper=YES&amp;type=PRINTER&amp;filetype=.pdf]]
+        * [[Do elliptical galaxies have dark matter halos?|https://astrobites.org/2013/04/04/do-elliptical-galaxies-have-dark-matter-halos/]]
+
 ## Sample Answer 
 [(top)](#table-of-contents)
 
@@ -34,3 +40,7 @@ Add a link like this:
 This will look like this: [[Text|URL]].
 
 For books, please make note of where the book is available (Astronomy Library, Physics Library etc).
+
+[[Rotation curves of elliptical galaxies - Binney|http://articles.adsabs.harvard.edu/cgi-bin/nph-iarticle_query?1980MNRAS.190..421B&amp;data_type=PDF_HIGH&amp;whole_paper=YES&amp;type=PRINTER&amp;filetype=.pdf]]
+
+[[Do elliptical galaxies have dark matter halos?|https://astrobites.org/2013/04/04/do-elliptical-galaxies-have-dark-matter-halos/]]

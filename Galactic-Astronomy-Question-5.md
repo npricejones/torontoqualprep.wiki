@@ -17,11 +17,22 @@ Given that only a tiny fraction of the mass of the ISM consists of dust, why is 
 
 This is where you put your responses to and notes on the question. Although it is recorded in the editing record, please also make a note of your name so people can ask you for clarification and follow up. All material referenced here should also be listed in [Reference Material](#reference-material).
 
+* Round 1 of answers - Natalie
+    * dust can make molecular hydrogen, H2
+    * also the only way to radiate energy away during collapse so that collapse can continue and get dense enough for star formation
+    * collapse of gas cloud -> cloud becomes opaque to its own radiation -> trapped radiation heats dust -> dust reradiates in infrared where cloud is opaque -> collapse slows -> first hydrostatic core forms -> temperature increases -> gas falls in to core -> shocks occur -> temperature increases -> hydrogen ignition
+
 ## Sample Answer 
 [(top)](#table-of-contents)
 
 ## Follow Up Questions 
 [(top)](#table-of-contents)
+
+* What happened early in the universe before dust?
+* What wavelength is the typical radiation during collapse? 
+* What wavelength does the dust emit in? 
+* What are the typical time and length and mass scales?
+* What is the opacity of the cloud through this process?
 
 This is where you list potential follow up questions and responses. All material referenced here should also be listed in [Reference Material](#reference-material).
 

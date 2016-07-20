@@ -73,7 +73,7 @@ To keep the wiki as compact as possible and avoid broken links,
 
 Here is what image embedding looks like:
 
-![sample drawing](https://raw.githubusercontent.com/NatalieP-J/torontoqualprep/master/Drawing.png)
+![sample drawing](https://raw.githubusercontent.com/NatalieP-J/torontoqualprep/master/images/drawing.png)
 
 These steps apply to any local image files you wish to upload.
 

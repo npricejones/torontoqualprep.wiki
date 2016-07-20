@@ -31,8 +31,8 @@ This section lists all the questions we have completed in the 2016/2017 preparat
 ### Week 3: July 26 2016
 [(top)](#table-of-contents)
 
-*[[Math and General Physics Question 8|Math and General Physics Question 8]]
-*[[Galactic Astronomy Question 10|Galactic Astronomy Question 10]]
-*[[Cosmology Question 16|Cosmology Question 16]]
-*[[Cosmology Question 2|Cosmology Question 2]]
-*[[Math and General Physics Question 22|Math and General Physics Question 22]]
+* [[Math and General Physics Question 8|Math and General Physics Question 8]]
+* [[Galactic Astronomy Question 10|Galactic Astronomy Question 10]]
+* [[Cosmology Question 16|Cosmology Question 16]]
+* [[Cosmology Question 2|Cosmology Question 2]]
+* [[Math and General Physics Question 22|Math and General Physics Question 22]]

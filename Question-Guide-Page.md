@@ -64,10 +64,10 @@ Adding images is slightly more complicated if they are not already hosted somewh
 
 To keep the wiki as compact as possible and avoid broken links, 
 * fork this repository
-* upload your image to your fork
+* upload your image to your fork in the images directory
 * submit a pull request for me to merge your image 
-* once the merge has taken place, find the link to the raw version of the file in my repository
-* add your image it in the following way:
+* once the merge has taken place, find the link to the raw version of the file in my repository (i.e., go to the image on the github website, right click on it and select _View Image_ or similar, then copy the URL)
+* add your image in the following way:
 
 `![<image description>](url/<filename.png>)`
 

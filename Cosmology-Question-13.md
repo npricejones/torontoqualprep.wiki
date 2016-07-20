@@ -25,7 +25,7 @@ This is where you put your responses to and notes on the question. Although it i
     * measure as a bump in the two point galaxy correlation function
     * size of the bump depends on Omega_M
 * Round 1 of answers - Matt
-    * ![BAO gif](https://raw.githubusercontent.com/NatalieP-J/torontoqualprep/master/images/acoustic_anim.gif)
+    ![BAO gif](https://raw.githubusercontent.com/NatalieP-J/torontoqualprep/master/images/acoustic_anim.gif)
     * from [[Formation of the Acoustic Peak|https://www.cfa.harvard.edu/~deisenst/acousticpeak/acoustic_anim.html]]
 
 ## Sample Answer 

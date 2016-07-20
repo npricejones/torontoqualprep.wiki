@@ -17,6 +17,13 @@ What are the primary origins of the heat lost to space by Jupiter, Earth and Io?
 
 This is where you put your responses to and notes on the question. Although it is recorded in the editing record, please also make a note of your name so people can ask you for clarification and follow up. All material referenced here should also be listed in [Reference Material](#reference-material).
 
+* Round 1 of answers - Natalie
+    * Internal or reflected heat?
+    * Internal:
+        * Jupiter - gravitational contraction
+        * Earth - radioactive decay
+        * Io - tidal heating
+
 ## Sample Answer 
 [(top)](#table-of-contents)
 

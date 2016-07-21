@@ -15,7 +15,7 @@ We are also listing the questions we answer each week [[here|Completed Questions
 * [[Completed questions this year|Completed Questions 2016 2017]]
 * [[How to use a question page|Question Guide Page]]
 * [[General Qual Strategy|General Qual Strategy]]
-* [[Astronomy Reference Recommendations for specific topics|http://www.astro.utoronto.ca/AALibrary/recommendations.html]]
+* [[Astronomy reference recommendations for specific topics|http://www.astro.utoronto.ca/AALibrary/recommendations.html]]
 
 ## Sections
 [(top)](#table-of-contents)

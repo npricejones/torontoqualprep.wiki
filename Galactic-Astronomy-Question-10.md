@@ -10,7 +10,7 @@ This is a page for responses and reference material for the tenth question in th
 ## Question
 [(top)](#table-of-contents)
 
-Draw an interstellar extinction curve (ie opacity), from the X-ray to the infrared. What the physical processes responsible?
+Draw an interstellar extinction curve (ie opacity), from the X-ray to the infrared. What are the physical processes responsible?
 
 ## Responses
 [(top)](#table-of-contents)

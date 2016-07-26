@@ -19,9 +19,9 @@ This is where you put your responses to and notes on the question. Although it i
 
 * Round 1 of answers - Natalie
 
-![extinction curve 1](https://ned.ipac.caltech.edu/level5/Sept07/Li2/Figures/figure1.jpg)
+![extinction curve 1](https://raw.githubusercontent.com/NatalieP-J/torontoqualprep/master/images/extinction_curve_1.jpg)
 
-![extinction curve 2](https://ned.ipac.caltech.edu/level5/Fitzpatrick/Figures/figure1.gif)
+![extinction curve 2](https://raw.githubusercontent.com/NatalieP-J/torontoqualprep/master/images/extinction_curve_2.gif)
 
 ## Sample Answer 
 [(top)](#table-of-contents)

@@ -17,6 +17,9 @@ The universe is said to be "flat" or close to flat. What are the properties of a
 
 This is where you put your responses to and notes on the question. Although it is recorded in the editing record, please also make a note of your name so people can ask you for clarification and follow up. All material referenced here should also be listed in [Reference Material](#reference-material).
 
+* Round 1 of answers - Natalie
+    * [[Behaviour of CMB and matter power spectra with changing parameters|http://space.mit.edu/home/tegmark/cmb/movies.html]] from work done in [[Tegmark et al 2000|http://arxiv.org/abs/astro-ph/0008167]]
+
 ## Sample Answer 
 [(top)](#table-of-contents)
 
@@ -34,3 +37,6 @@ Add a link like this:
 This will look like this: [[Text|URL]].
 
 For books, please make note of where the book is available (Astronomy Library, Physics Library etc).
+
+* [[Behaviour of CMB and matter power spectra with changing parameters|http://space.mit.edu/home/tegmark/cmb/movies.html]]
+* [[Tegmark et al 2000|http://arxiv.org/abs/astro-ph/0008167]]

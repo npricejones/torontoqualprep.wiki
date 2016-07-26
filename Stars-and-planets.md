@@ -37,6 +37,7 @@ Add a link like this:
 
 For books, please make note of where the book is available (Astronomy Library, Physics Library etc).
 
+* [[Notes from Introduction to Astrophysics|https://github.com/NatalieP-J/torontoqualprep/tree/master/pdfs/uoft_AST320_astrophysics]]
 
 ## Questions
 [(top)](#table-of-contents)

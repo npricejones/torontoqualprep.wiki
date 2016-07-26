@@ -40,3 +40,4 @@ For books, please make note of where the book is available (Astronomy Library, P
 
 * [[Behaviour of CMB and matter power spectra with changing parameters|http://space.mit.edu/home/tegmark/cmb/movies.html]]
 * [[Tegmark et al 2000|http://arxiv.org/abs/astro-ph/0008167]]
+* See lecture 12 of [[Keith's AST1430 class|http://lwlab.dunlap.utoronto.ca/1430/]]

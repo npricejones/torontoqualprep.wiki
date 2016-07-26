@@ -33,6 +33,7 @@ Add a link like this:
 
 For books, please make note of where the book is available (Astronomy Library, Physics Library etc).
 
+* [[Keith's AST1430 class|http://lwlab.dunlap.utoronto.ca/1430/]]
 
 ## Questions
 [(top)](#table-of-contents)

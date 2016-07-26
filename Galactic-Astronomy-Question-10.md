@@ -17,6 +17,10 @@ Draw an interstellar extinction curve (ie opacity), from the X-ray to the infrar
 
 This is where you put your responses to and notes on the question. Although it is recorded in the editing record, please also make a note of your name so people can ask you for clarification and follow up. All material referenced here should also be listed in [Reference Material](#reference-material).
 
+* Round 1 of answers - Natalie
+![extinction curve 1](https://ned.ipac.caltech.edu/level5/Sept07/Li2/Figures/figure1.jpg)
+![extinction curve 2](https://ned.ipac.caltech.edu/level5/Fitzpatrick/Figures/figure1.gif)
+
 ## Sample Answer 
 [(top)](#table-of-contents)
 

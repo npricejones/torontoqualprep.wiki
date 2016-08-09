@@ -6,6 +6,7 @@ This section lists all the questions we have completed in the 2016/2017 preparat
    2. [Week 2: July 19 2016](#week-2-july-19-2016)
    3. [Week 3: July 26 2016](#week-3-july-26-2016)
    4. [Week 4: August 9 2016](#week-4-august-9-2016)
+   5. [Week 5: August 16 2016](#week-5-august-16-2016)
 2. [Round 2 - January 2017 to April 2017](#round-2)
 
 
@@ -46,3 +47,12 @@ This section lists all the questions we have completed in the 2016/2017 preparat
 * [[Galactic Astronomy Question 3|Galactic Astronomy Question 3]]
 * [[Cosmology Question 3|Cosmology Question 3]]
 * [[Stars and Planets Question 15|Stars and Planets Question 15]]
+
+### Week 5: August 16 2016
+[(top)](#table-of-contents)
+
+* [[Math and General Physics Question 3|Math and General Physics Question 3]]
+* [[Galactic Astronomy Question 9|Galactic Astronomy Question 9]]
+* [[Math and General Physics Question 7|Math and General Physics Question 7]]
+* [[Extragalactic Astronomy Question 18|Extragalactic Astronomy Question 18]]
+* [[Stars and Planets Question 4|Stars and Planets Question 4]]

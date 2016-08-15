@@ -28,6 +28,8 @@ This is where you list potential follow up questions and responses. All material
 ## Reference Material 
 [(top)](#table-of-contents)
 
+This is an image of different spectral types of stars (see fig 6). Table 3 has dominant absorption lines for each type: [[Image|http://www.jb.man.ac.uk/distance/life/sample/stars/]]
+
 Add a link like this:
 `[[Text|URL]]`
 

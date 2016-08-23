@@ -28,6 +28,7 @@ This is where you list potential follow up questions and responses. All material
 ## Reference Material 
 [(top)](#table-of-contents)
 
+Lecture slide on how to get the mass using virial equation and gas observed in X-ray[[Slide |http://www2.astro.psu.edu/~caryl/a480/lecture12_10.pdf]]
 Add a link like this:
 `[[Text|URL]]`
 

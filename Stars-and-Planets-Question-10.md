@@ -28,8 +28,6 @@ This is where you list potential follow up questions and responses. All material
 ## Reference Material 
 [(top)](#table-of-contents)
 
-[[Max Tegmark's Cosmic Cinema|http://space.mit.edu/home/tegmark/cmb/movies.html]] (Matt)
-
 Add a link like this:
 `[[Text|URL]]`
 

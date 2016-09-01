@@ -17,6 +17,10 @@ Sketch the rotation curve for a typical spiral galaxy. Show that a flat rotation
 
 This is where you put your responses to and notes on the question. Although it is recorded in the editing record, please also make a note of your name so people can ask you for clarification and follow up. All material referenced here should also be listed in [Reference Material](#reference-material).
 
+* Round 1 of answers - Natalie
+   * ![sample rot curve](https://web.njit.edu/~gary/321/gal_rot_curve.gif)
+   * ![sample rot curve](http://bustard.phys.nd.edu/Phys171/lectures/ngc3198_rc_big.gif)
+
 ## Sample Answer 
 [(top)](#table-of-contents)
 
@@ -34,3 +38,5 @@ Add a link like this:
 This will look like this: [[Text|URL]].
 
 For books, please make note of where the book is available (Astronomy Library, Physics Library etc).
+
+* [[Bhattacharjee et al 2014 - Milky Way Rotation Curve|http://arxiv.org/pdf/1310.2659v3.pdf]]

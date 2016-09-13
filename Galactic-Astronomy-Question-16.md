@@ -10,7 +10,7 @@ This is a page for responses and reference material for the sixteenth question i
 ## Question
 [(top)](#table-of-contents)
 
-what thermal phases are postulated to exist in the interstellar medium? Describe the dominant mechanism of cooling for each phase.
+What thermal phases are postulated to exist in the interstellar medium? Describe the dominant mechanism of cooling for each phase.
 
 ## Responses
 [(top)](#table-of-contents)

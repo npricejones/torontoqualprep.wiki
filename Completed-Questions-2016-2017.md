@@ -86,3 +86,12 @@ This section lists all the questions we have completed in the 2016/2017 preparat
 * [[Cosmology Question 9|Cosmology Question 9]]
 * [[Galactic Astronomy Question 1|Galactic Astronomy Question 1]]
 * [[Stars and Planets Question 7|Stars and Planets Question 7]]
+
+### Week 9: September 13 2016
+[(top)](#table-of-contents)
+
+* [[Math and General Physics Question 13|Math and General Physics Question 13]]
+* [[Extragalactic Astronomy Question 14|Extragalactic Astronomy Question 14]]
+* [[Galactic Astronomy Question 16|Galactic Astronomy Question 16]]
+* [[Stars and Planets Question 21|Stars and Planets Question 21]]
+* [[Cosmology Question 8|Cosmology Question 8]]

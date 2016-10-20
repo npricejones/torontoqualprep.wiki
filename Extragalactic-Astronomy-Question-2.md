@@ -28,9 +28,6 @@ This is where you list potential follow up questions and responses. All material
 ## Reference Material 
 [(top)](#table-of-contents)
 
-Add a link like this:
-`[[Text|URL]]`
-
-This will look like this: [[Text|URL]].
+[[Mass of elliptical galaxies|https://www.imprs-astro.mpg.de/sites/default/files/lyskova.pdf]]
 
 For books, please make note of where the book is available (Astronomy Library, Physics Library etc).

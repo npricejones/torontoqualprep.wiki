@@ -14,7 +14,9 @@ This section lists all the questions we have completed in the 2016/2017 preparat
    10. [Week 10: September 20 2016](#week-10-september-20-2016)
    11. [Week 11: September 30 2016](#week-11-september-30-2016)
    12. [Week 12: October 13 2016](#week-12-october-13-2016)
-   13. [Week 13: October 20 2016](#week-13-october-20-2016)
+   13. [Week 13: October 20 2016](#week-13-october-20-2016) 
+   14. [Week 14: October 27 2016](#week-14-october-27-2016)
+
 
 2. [Round 2 - January 2017 to April 2017](#round-2)
 
@@ -133,3 +135,11 @@ This section lists all the questions we have completed in the 2016/2017 preparat
 * [[Stars and Planets Question 16|Stars and Planets Question 16]]
 * [[Stars and Planets Question 11|Stars and Planets Question 11]]
 * [[Math and General Physics Question 14|Math and General Physics Question 14]]
+
+### Week 14: October 27 2016
+[(top)](#table-of-contents)
+* [[Extragalactic Astronomy Question 6|Extragalactic Astronomy Question 6]]
+* [[Math and General Physics Question 5|Math and General Physics Question 5]]
+* [[Stars and Planets Question 3|Stars and Planets Question 3]]
+* [[Cosmology Question 6|Cosmology Question 6]]
+* [[Extragalactic Astronomy Question 4|Extragalactic Astronomy Question 4]]

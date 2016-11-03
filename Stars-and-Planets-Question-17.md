@@ -17,6 +17,10 @@ What spectroscopic signatures help distinguish a young (pre-main sequence) star 
 
 This is where you put your responses to and notes on the question. Although it is recorded in the editing record, please also make a note of your name so people can ask you for clarification and follow up. All material referenced here should also be listed in [Reference Material](#reference-material).
 
+* surface gravity, since pre-main sequence has larger radius
+* pressure broadening - pinched bottom
+* rotational broadening - flat bottom
+
 ## Sample Answer 
 [(top)](#table-of-contents)
 

@@ -14,8 +14,9 @@ What is recombination? At what temperature did it occur? How does this relate to
 
 ## Responses
 [(top)](#table-of-contents)
+* When everything combines
+* Recombination is when the universe cools to the point where there are insufficient high-energy photons to keep ionizing Hydrogen, allowing free protons and electrons to combine.  The photons no longer Thompson scatter off electrons, free-streaming throughout the universe and measured today as the CMB.
 
-This is where you put your responses to and notes on the question. Although it is recorded in the editing record, please also make a note of your name so people can ask you for clarification and follow up. All material referenced here should also be listed in [Reference Material](#reference-material).
 
 ## Sample Answer 
 [(top)](#table-of-contents)

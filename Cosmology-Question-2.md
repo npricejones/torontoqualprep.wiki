@@ -15,10 +15,13 @@ The universe is said to be "flat" or close to flat. What are the properties of a
 ## Responses
 [(top)](#table-of-contents)
 
-This is where you put your responses to and notes on the question. Although it is recorded in the editing record, please also make a note of your name so people can ask you for clarification and follow up. All material referenced here should also be listed in [Reference Material](#reference-material).
-
 * Round 1 of answers - Natalie
     * [[Behaviour of CMB and matter power spectra with changing parameters|http://space.mit.edu/home/tegmark/cmb/movies.html]] from work done in [[Tegmark et al 2000|http://arxiv.org/abs/astro-ph/0008167]]
+
+Total density of the universe is shown as ![<equation name>](<http://mathurl.com/zmcqfvv.png>). Flatness infers that this total density is equal to 1. 
+Planck experiment measured each of the density components separately and added them to get the total density.
+Boomerang experiment measured the geometry of the universe and got ![<equation name>](<http://mathurl.com/zdk7ksh.png>).
+
 
 ## Sample Answer 
 [(top)](#table-of-contents)

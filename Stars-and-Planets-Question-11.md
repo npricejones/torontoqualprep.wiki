@@ -1,4 +1,4 @@
-This is a page for responses and reference material for the eleventh question in the [[Stars and Planets|Stars and Planets]] section.
+> > This is a page for responses and reference material for the eleventh question in the [[Stars and Planets|Stars and Planets]] section.
 
 # Table of Contents
 1. [Question](#question)
@@ -15,7 +15,9 @@ State the central temperature of the Sun.
 ## Responses
 [(top)](#table-of-contents)
 
-This is where you put your responses to and notes on the question. Although it is recorded in the editing record, please also make a note of your name so people can ask you for clarification and follow up. All material referenced here should also be listed in [Reference Material](#reference-material).
+All material referenced here should also be listed in [Reference Material](#reference-material).
+* 1.5 X 10^7 Kelvin
+* Can derive with a polytropic equation of state with n=3 combined with hydrostatic equilibrium (integrate to find central pressure) and the ideal gas law
 
 ## Sample Answer 
 [(top)](#table-of-contents)
@@ -24,6 +26,13 @@ This is where you put your responses to and notes on the question. Although it i
 [(top)](#table-of-contents)
 
 This is where you list potential follow up questions and responses. All material referenced here should also be listed in [Reference Material](#reference-material).
+
+* How do we know this temperature? 
+* What type of fusion dominates that this temperature? What about higher/lower temperatures?
+* What perturbation in temperature is small enough to be fixed by the solar thermostat?
+* How does the core temperature change as the star evolves?
+* Why doesn't the solar thermostat stop gradual increase?
+* How does core temperature constrain surface temperature?
 
 ## Reference Material 
 [(top)](#table-of-contents)

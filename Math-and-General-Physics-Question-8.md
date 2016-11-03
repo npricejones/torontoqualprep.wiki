@@ -15,9 +15,13 @@ What is a polytropic equation of state? Give examples of objects for which this 
 ## Responses
 [(top)](#table-of-contents)
 
+Polytrope is the solution of Lane-Emden equation which is shown below:
+
 ![<equation name>](<http://mathurl.com/gvxehfu.png>),
 
-where `n` and ![<equation name>](<http://mathurl.com/pbhmxd.png>) are the polytropic index and polytropic exponent (Lane-Emden index). Below are a few polytropic indices cases:
+where `n` and ![<equation name>](<http://mathurl.com/pbhmxd.png>) are the polytropic index and polytropic exponent (Lane-Emden index). P refers to pressure and ![<equation name>](<http://mathurl.com/yd2uj4t.png>) is the density.
+
+Below are a few polytropic indices cases:
 
 * n = 1.5: Fully convective stars and gas giant planets
 * n = 3:   Sun, white dwarves and main sequence stars

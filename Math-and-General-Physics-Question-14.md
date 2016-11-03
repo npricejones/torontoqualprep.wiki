@@ -17,6 +17,10 @@ The weak equivalence principle for gravity corresponds to being able to find a c
 
 This is where you put your responses to and notes on the question. Although it is recorded in the editing record, please also make a note of your name so people can ask you for clarification and follow up. All material referenced here should also be listed in [Reference Material](#reference-material).
 
+* universality of free fall assuming bodies are bound by forces other than gravity (mass is negligible compared to mass creating the gravitational field).
+* can always transform to a system where you are in a flat spacetime being accelerated from a curved spacetime with gravity and no acceleration
+
+
 ## Sample Answer 
 [(top)](#table-of-contents)
 
@@ -24,6 +28,10 @@ This is where you put your responses to and notes on the question. Although it i
 [(top)](#table-of-contents)
 
 This is where you list potential follow up questions and responses. All material referenced here should also be listed in [Reference Material](#reference-material).
+
+* What is the value of the weak equivalence principle
+   * Simplifies computations
+* Can you perform the same transformation as above with the strong equivalence principle?
 
 ## Reference Material 
 [(top)](#table-of-contents)

@@ -1,4 +1,4 @@
-> > This is a page for responses and reference material for the eleventh question in the [[Stars and Planets|Stars and Planets]] section.
+This is a page for responses and reference material for the eleventh question in the [[Stars and Planets|Stars and Planets]] section.
 
 # Table of Contents
 1. [Question](#question)

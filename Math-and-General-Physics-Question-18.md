@@ -17,6 +17,15 @@ Describe the difference between linear and circular polarizations.
 
 This is where you put your responses to and notes on the question. Although it is recorded in the editing record, please also make a note of your name so people can ask you for clarification and follow up. All material referenced here should also be listed in [Reference Material](#reference-material).
 
+* linear: all x or all y
+* circular: x and y 90 degrees out of phase - comes from light traveling through optically thick material or many sheets of optically thin material - spinning dust grains provide orientation
+
+**Aside: CMB polarization**
+* B modes are source free
+* need vector field for B modes but not E modes (scalar field for those)
+* lambda CDM =>  no B modes
+* thus B modes should only be due to foreground dust
+
 ## Sample Answer 
 [(top)](#table-of-contents)
 

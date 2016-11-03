@@ -27,14 +27,15 @@ Below are a few polytropic indices cases:
 * n = 3:   Sun, white dwarves and main sequence stars
 * n = 5:   Neutron stars
 
-As n increased, densities become more concentrated toward centre, so it makes sense that as n increases we go from fully convective to sun-like stars.
+As n increases, densities become more concentrated toward centre, so it makes sense that as n increases we go from fully convective to sun-like stars.
 
 
 ## Sample Answer 
 [(top)](#table-of-contents)
 
 ## Follow Up Questions 
-[(top)](#table-of-contents)
+* What physical processes are lost using this approximation?
+* How do we know if this is a good approximation?
 
 This is where you list potential follow up questions and responses. All material referenced here should also be listed in [Reference Material](#reference-material).
 

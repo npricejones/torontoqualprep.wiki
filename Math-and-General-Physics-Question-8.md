@@ -37,7 +37,6 @@ As n increases, densities become more concentrated toward centre, so it makes se
 * What physical processes are lost using this approximation?
 * How do we know if this is a good approximation?
 
-This is where you list potential follow up questions and responses. All material referenced here should also be listed in [Reference Material](#reference-material).
 
 ## Reference Material 
 [(top)](#table-of-contents)

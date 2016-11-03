@@ -25,7 +25,7 @@ The universe is said to be "flat" or close to flat. What are the properties of a
 
 Total density of the universe is shown as ![<equation name>](<http://mathurl.com/zmcqfvv.png>). Flatness infers that this total density is equal to 1. 
 Planck experiment measured each of the density components separately and added them to get the total density.
-Boomerang experiment measured the geometry of the universe and got ![<equation name>](<http://mathurl.com/zdk7ksh.png>).
+Boomerang experiment measured the geometry of the universe and got ![<equation name>](<http://mathurl.com/zdk7ksh.png>). (Anita)
 
 
 ## Sample Answer 

@@ -17,7 +17,14 @@ What is a polytropic equation of state? Give examples of objects for which this 
 
 ![<equation name>](<http://mathurl.com/gvxehfu.png>),
 
-where `n` and ![<equation name>](<http://mathurl.com/pbhmxd.png>) are the polytropic index and polytropic exponent (Lane-Emden index).
+where `n` and ![<equation name>](<http://mathurl.com/pbhmxd.png>) are the polytropic index and polytropic exponent (Lane-Emden index). Below are a few polytropic indices cases:
+
+* n = 1.5: Fully convective stars and gas giant planets
+* n = 3:   Sun, white dwarves and main sequence stars
+* n = 5:   Neutron stars
+
+
+
 
 
 This is where you put your responses to and notes on the question. Although it is recorded in the editing record, please also make a note of your name so people can ask you for clarification and follow up. All material referenced here should also be listed in [Reference Material](#reference-material).

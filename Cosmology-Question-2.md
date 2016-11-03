@@ -15,6 +15,11 @@ The universe is said to be "flat" or close to flat. What are the properties of a
 ## Responses
 [(top)](#table-of-contents)
 
+* A flat universe has no curvature.
+* If flat, the energy density of the universe must be (extremely) close to the critical density.
+* The first acoustic peak in the CMB power spectrum constrains the flatness of the Universe.  We know how density perturbations evolve in the primordial plasma, and the angular size of the fundamental mode on the sky is highly dependent on curvature.
+* (Matt)
+
 * Round 1 of answers - Natalie
     * [[Behaviour of CMB and matter power spectra with changing parameters|http://space.mit.edu/home/tegmark/cmb/movies.html]] from work done in [[Tegmark et al 2000|http://arxiv.org/abs/astro-ph/0008167]]
 

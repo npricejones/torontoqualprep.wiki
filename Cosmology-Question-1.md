@@ -14,7 +14,7 @@ What is recombination? At what temperature did it occur? How does this relate to
 
 ## Responses
 [(top)](#table-of-contents)
-* When things ~re~combine
+* When things ~~re~~combine
 * Recombination is when the universe cools to the point where there are insufficient high-energy photons to keep ionizing Hydrogen, allowing free protons and electrons to combine.  The photons no longer Thompson scatter off electrons, free-streaming throughout the universe and measured today as the CMB.
 * Occurs 378,000 years after the big-bang (z=1100) when T~3000K.  Recombination is not instantaneous.
 * Photons outnumber protons by ~billion-to-one, and so there are sufficient photons in the tail-end of the blackbody distribution to ionize Hydrogen for T>3000K (even when photons in the blackbody peak are insufficiently energetic).

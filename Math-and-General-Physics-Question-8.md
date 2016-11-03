@@ -29,6 +29,7 @@ Below are a few polytropic indices cases:
 
 As n increases, densities become more concentrated toward centre, so it makes sense that as n increases we go from fully convective to sun-like stars.
 
+n=1.5 refers to ![<equation name>](<http://mathurl.com/pbhmxd.png>) = 5/3 for reference. 
 
 ## Sample Answer 
 [(top)](#table-of-contents)

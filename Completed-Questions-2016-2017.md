@@ -165,4 +165,4 @@ This section lists all the questions we have completed in the 2016/2017 preparat
 * [[Galactic Astronomy Question 7|Galactic Astronomy Question 7]]
 * [[Extragalactic Astronomy Question 13|Extragalactic Astronomy Question 13]]
 * [[Galactic Astronomy Question 8|Galactic Astronomy Question 8]]
-* [[Math and General Physics Question 12|Math and General Physics Question 12]]
+* [[Extragalactic Astronomy Question 16|Extragalactic Astronomy Question 16]]

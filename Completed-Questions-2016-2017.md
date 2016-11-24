@@ -19,6 +19,7 @@ This section lists all the questions we have completed in the 2016/2017 preparat
    15. [Week 15: November 3 2016](#week-15-november-3-2016)
    16. [Week 16: November 10 2016](#week-16-november-10-2016)
    17. [Week 17: November 17 2016](#week-17-november-17-2016)
+   18. [Week 18: November 24 2016](#week-18-november-24-2016)
 
 
 2. [Round 2 - January 2017 to April 2017](#round-2)
@@ -166,3 +167,12 @@ This section lists all the questions we have completed in the 2016/2017 preparat
 * [[Extragalactic Astronomy Question 13|Extragalactic Astronomy Question 13]]
 * [[Galactic Astronomy Question 8|Galactic Astronomy Question 8]]
 * [[Extragalactic Astronomy Question 16|Extragalactic Astronomy Question 16]]
+
+### Week 18: November 24 2016
+[(top)](#table-of-contents)
+* [[Stars and Planets Question 12|Stars and Planets Question 12]]
+* [[Cosmology Question 10|Cosmology Question 10]]
+* [[Extragalactic Astronomy Question 7|Extragalactic Astronomy Question 7]]
+* [[Stars and Planets Question 4|Stars and Planets Question 4]]
+* [[Stars and Planets Question 2|Stars and Planets Question 2]]
+

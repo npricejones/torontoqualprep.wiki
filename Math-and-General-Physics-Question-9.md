@@ -24,7 +24,7 @@ Neutrinos propagate as eigenstates of the free-particle Hamiltonian. However, th
 
 νe = _a_ ν1 exp(-_ipx_) + _b_ ν2 exp(-_ipx_) + _c_ ν3 exp(-_ipx_),
 
-where _p_ and _x_ are the momentum and position four-vectors associated with each mass eigenstate.
+where _p_ and _x_ are the momentum and position four-vectors associated with each mass eigenstate (for brevity of notation, they are not distinguished in the above expression).
 
 Since each mass eigenstate has its own propagation speed depending on its mass, this leads to interference between the ν1, ν2, and ν3 components as the neutrino propagates. The effect of this, in short, is that there are oscillating νe, νμ, and ντ components in a neutrino state at any given time,
 

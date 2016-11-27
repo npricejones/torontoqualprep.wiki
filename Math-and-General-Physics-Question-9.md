@@ -22,13 +22,13 @@ Nuclear fusion in the Sun produces roughly 2 x 10^38 electron neutrinos per seco
 
 Neutrinos propagate as eigenstates of the free-particle Hamiltonian. However, there is no reason to believe that these so-called “mass eigenstates” (ν1, ν2, ν3) should correspond to the eigenstates that participate in weak interactions (νe, νμ, ντ). These two bases are related by the Pontecorvo–Maki–Nakagawa–Sakata (PMNS) matrix, and so the state participating in a weak interaction is a linear superposition of the three mass eigenstates, e.g.,
 
-νe = a(_p_,_x_) ν1 + b(_p_,_x_) ν2 + c(_p_,_x_) ν3,
+νe = _a_ ν1 exp(-_ipx_) + _b_ ν2 exp(-_ipx_) + _c_ ν3 exp(-_ipx_),
 
-where _p_ and _x_ are the momentum and position four-vectors.
+where _p_ and _x_ are the momentum and position four-vectors associated with each mass eigenstate.
 
 Since each mass eigenstate has its own propagation speed depending on its mass, this leads to interference between the ν1, ν2, and ν3 components as the neutrino propagates. The effect of this, in short, is that there are oscillating νe, νμ, and ντ components in a neutrino state at any given time,
 
-_ψ_(**x**,_t_) = A(_p_,_x_) νe + B(_p_,_x_) νμ + C(_p_,_x_) ντ.
+_ψ_(**x**,_t_) = _A_ νe exp(-_ipx_) + _B_ νμ exp(-_ipx_) + _C_ ντ exp(-_ipx_).
 
 Hence, the missing solar electron neutrinos are understood to have changed flavour over their journey from the Sun, thus accounting for the solar neutrino problem. It is important to note that these oscillations only occur if neutrinos have non-zero mass; the discovery of neutrino oscillations, and hence neutrino mass, was the subject of the 2015 Nobel Prize in Physics.
 

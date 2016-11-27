@@ -18,6 +18,20 @@ What was the solar neutrino problem and how was it resolved?
 This is where you put your responses to and notes on the question. Although it is recorded in the editing record, please also make a note of your name so people can ask you for clarification and follow up. All material referenced here should also be listed in [Reference Material](#reference-material).
 
 ## Sample Answer 
+Nuclear fusion in the Sun produces roughly 2 x 10^38 electron neutrinos per second. Yet the detected flux in various experiments (e.g., Homestake, Super-Kamiokande, SNO) was consistently ~1/3 of what was expected, and became known as the solar neutrino problem.
+
+Neutrinos propagate as eigenstates of the free-particle Hamiltonian. However, there is no reason to believe that these so-called “mass eigenstates” (ν1, ν2, ν3) should correspond to the eigenstates that participate in weak interactions (νe, νμ, ντ). These two bases are related by the Pontecorvo–Maki–Nakagawa–Sakata (PMNS) matrix, and so the state participating in a weak interaction is a linear superposition of the three mass eigenstates, e.g.,
+
+νe = a(_p_,_x_) ν1 + b(_p_,_x_) ν2 + c(_p_,_x_) ν3,
+
+where _p_ and _x_ are the momentum and position four-vectors.
+
+Since each mass eigenstate has its own propagation speed depending on its mass, this leads to interference between the ν1, ν2, and ν3 components as the neutrino propagates. The effect of this, in short, is that there are oscillating νe, νμ, and ντ components in a neutrino state at any given time,
+
+_ψ_(**x**,_t_) = A(_p_,_x_) νe + B(_p_,_x_) νμ + C(_p_,_x_) ντ.
+
+Hence, the missing solar electron neutrinos are understood to have changed flavour over their journey from the Sun, thus accounting for the solar neutrino problem. It is important to note that these oscillations only occur if neutrinos have non-zero mass; the discovery of neutrino oscillations, and hence neutrino mass, was the subject of the 2015 Nobel Prize in Physics.
+
 [(top)](#table-of-contents)
 
 ## Follow Up Questions 

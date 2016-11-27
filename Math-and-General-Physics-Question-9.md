@@ -30,7 +30,7 @@ Since each mass eigenstate has its own propagation speed depending on its mass, 
 
 _ψ_(**x**,_t_) = _A_ νe exp(-_ipx_) + _B_ νμ exp(-_ipx_) + _C_ ντ exp(-_ipx_).
 
-Hence, the missing solar electron neutrinos are understood to have changed flavour over their journey from the Sun, thus accounting for the solar neutrino problem. It is important to note that these oscillations only occur if neutrinos have non-zero mass; the discovery of neutrino oscillations, and hence neutrino mass, was the subject of the 2015 Nobel Prize in Physics.
+Hence, the missing solar electron neutrinos are understood to have changed flavour over their journey from the Sun, thus accounting for the solar neutrino problem. It is important to note that these oscillations only occur if neutrinos have non-zero mass; the discovery of neutrino oscillations, and hence neutrino mass, won Takaaki Kajita (Japan) and Arthur McDonald (Canada) the 2015 Nobel Prize in Physics.
 
 [(top)](#table-of-contents)
 

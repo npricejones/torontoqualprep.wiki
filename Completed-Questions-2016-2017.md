@@ -20,6 +20,7 @@ This section lists all the questions we have completed in the 2016/2017 preparat
    16. [Week 16: November 10 2016](#week-16-november-10-2016)
    17. [Week 17: November 17 2016](#week-17-november-17-2016)
    18. [Week 18: November 24 2016](#week-18-november-24-2016)
+   19. [Week 19: December 1 2016](#week-19-december-1-2016)
 
 
 2. [Round 2 - January 2017 to April 2017](#round-2)
@@ -176,3 +177,10 @@ This section lists all the questions we have completed in the 2016/2017 preparat
 * [[Stars and Planets Question 4|Stars and Planets Question 4]]
 * [[Stars and Planets Question 2|Stars and Planets Question 2]]
 
+### Week 19: December 1 2016
+[(top)](#table-of-contents)
+* [[Math and General Physics Question 23|Math and General Physics Question 23]]
+* [[Galactic Astronomy Question 11|Galactic Astronomy Question 11]]
+* [[Math and General Physics Question 20|Math and General Physics Question 20]]
+* [[Cosmology Question 5|Cosmology Question 5]]
+* [[Stars and Planets Question 20|Stars and Planets Question 20]]

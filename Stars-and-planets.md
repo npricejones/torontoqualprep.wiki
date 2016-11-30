@@ -39,6 +39,8 @@ For books, please make note of where the book is available (Astronomy Library, P
 
 * [[Notes from Introduction to Astrophysics|https://github.com/NatalieP-J/torontoqualprep/tree/master/pdfs/uoft_AST320_astrophysics]]
 
+* [[How Stars Work Lecture Slides|http://www.astro.caltech.edu/~george/ay20/Ay20-Lec7x.pdf]]
+
 ## Questions
 [(top)](#table-of-contents)
 

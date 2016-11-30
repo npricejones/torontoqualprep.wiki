@@ -34,3 +34,5 @@ Add a link like this:
 This will look like this: [[Text|URL]].
 
 For books, please make note of where the book is available (Astronomy Library, Physics Library etc).
+
+* [[Derivation of Period-Luminosity relation in section 3|http://www.uio.no/studier/emner/matnat/astro/AST1100/h08/undervisningsmateriale/lecture20.pdf]]

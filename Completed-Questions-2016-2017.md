@@ -195,7 +195,7 @@ This section lists all the questions we have completed in the 2016/2017 preparat
 * [[Galactic Astronomy Question 14|Galactic Astronomy Question 14]]
 * [[Cosmology Question 14|Cosmology Question 14]]
 
-### Week 20: December 15 2016
+### Week 21: December 15 2016
 [(top)](#table-of-contents)
 * [[Cosmology Question 4|Cosmology Question 4]]
 * [[Cosmology Question 11|Cosmology Question 11]]

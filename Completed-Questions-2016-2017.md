@@ -22,6 +22,7 @@ This section lists all the questions we have completed in the 2016/2017 preparat
    18. [Week 18: November 24 2016](#week-18-november-24-2016)
    19. [Week 19: December 1 2016](#week-19-december-1-2016)
    20. [Week 20: December 8 2016](#week-20-december-8-2016)
+   21. [Week 21: December 15 2016](#week-21-december-15-2016) FINAL MEETING
 
 
 2. [Round 2 - January 2017 to April 2017](#round-2)
@@ -193,3 +194,10 @@ This section lists all the questions we have completed in the 2016/2017 preparat
 * [[Math and General Physics Question 10|Math and General Physics Question 10]]
 * [[Galactic Astronomy Question 14|Galactic Astronomy Question 14]]
 * [[Cosmology Question 14|Cosmology Question 14]]
+
+### Week 20: December 15 2016
+[(top)](#table-of-contents)
+* [[Cosmology Question 4|Cosmology Question 4]]
+* [[Cosmology Question 11|Cosmology Question 11]]
+* [[Galactic Astronomy Question 4|Galactic Astronomy Question 4]]
+* [[Cosmology Question 18|Cosmology Question 18]]

@@ -11,7 +11,7 @@ We are also listing the questions we answer each week [[here|Completed Questions
 ## Quick Links
 [(top)](#table-of-contents)
 
-* [[PDF of all qualification exam questions|http://www.astro.utoronto.ca/wp-content/uploads/2015/03/Sample-Test-Bank.pdf]]
+* [[PDF of all qualification exam questions|https://github.com/NatalieP-J/torontoqualprep/blob/master/pdfs/General_Quals_Test_Bank.pdf]]
 * [[Completed questions this year|Completed Questions 2016 2017]]
 * [[Charles Zhu's Qual Notes|https://github.com/NatalieP-J/torontoqualprep/blob/master/pdfs/ZhuQual.pdf]]
 * [[JD Emberson's Qual Notes|https://github.com/NatalieP-J/torontoqualprep/blob/master/pdfs/EmbersonQual.pdf]]

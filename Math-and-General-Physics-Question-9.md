@@ -18,19 +18,19 @@ What was the solar neutrino problem and how was it resolved?
 This is where you put your responses to and notes on the question. Although it is recorded in the editing record, please also make a note of your name so people can ask you for clarification and follow up. All material referenced here should also be listed in [Reference Material](#reference-material).
 
 ## Sample Answer 
-Nuclear fusion in the Sun produces roughly 2 x 10^38 electron neutrinos per second. Yet the detected flux in various experiments (e.g., Homestake, Super-Kamiokande, SNO) was consistently ~1/3 of what was expected, and became known as the solar neutrino problem.
+Nuclear fusion in the Sun produces roughly 2 × 10<sup>38</sup> electron neutrinos per second. Yet the detected flux in various experiments (e.g., Homestake, Super-Kamiokande, SNO) was consistently ~1/3 of what was expected, and became known as the solar neutrino problem.
 
-Neutrinos propagate as eigenstates of the free-particle Hamiltonian. However, there is no reason to believe that these so-called “mass eigenstates” (ν1, ν2, ν3) should correspond to the eigenstates that participate in weak interactions (νe, νμ, ντ). These two bases are related by the Pontecorvo–Maki–Nakagawa–Sakata (PMNS) matrix, and so the state participating in a weak interaction is a linear superposition of the three mass eigenstates, e.g.,
+Neutrinos propagate as eigenstates of the free-particle Hamiltonian. However, there is no reason to believe that these so-called “mass eigenstates” (ν<sub>1</sub>, ν<sub>2</sub>, ν<sub>3</sub>) should correspond to the eigenstates that participate in weak interactions (ν<sub>e</sub>, ν<sub>μ</sub>, ν<sub>τ</sub>). These two bases are related by the Pontecorvo–Maki–Nakagawa–Sakata (PMNS) matrix, and so the state participating in a weak interaction is a linear superposition of the three mass eigenstates, e.g.,
 
-νe = _a_ ν1 exp(-_ipx_) + _b_ ν2 exp(-_ipx_) + _c_ ν3 exp(-_ipx_),
+ν<sub>e</sub> = _a_ ν<sub>1</sub> exp(–_ip_<sub>1</sub>⋅_x_<sub>1</sub>) + _b_ ν<sub>2</sub> exp(–_ip_<sub>2</sub>⋅_x_<sub>2</sub>) + _c_ ν<sub>3</sub> exp(–_ip_<sub>3</sub>⋅_x_<sub>3</sub>),
 
-where _p_ and _x_ are the momentum and position four-vectors associated with each mass eigenstate (for brevity of notation, they are not distinguished in the above expression).
+where _p<sub>i</sub>_ and _x<sub>i</sub>_ are the momentum and position four-vectors associated with each mass eigenstate.
 
-Since each mass eigenstate has its own propagation speed depending on its mass, this leads to interference between the ν1, ν2, and ν3 components as the neutrino propagates. The effect of this, in short, is that there are oscillating νe, νμ, and ντ components in a neutrino state at any given time,
+Since each mass eigenstate has its own propagation speed depending on its mass, this leads to interference between the ν<sub>1</sub>, ν<sub>2</sub>, and ν<sub>3</sub> components as the neutrino propagates. The effect of this, in short, is that there are oscillating ν<sub>e</sub>, ν<sub>μ</sub>, and ν<sub>τ</sub> components in a neutrino state at any given time,
 
-_ψ_(**x**,_t_) = _A_ νe exp(-_ipx_) + _B_ νμ exp(-_ipx_) + _C_ ντ exp(-_ipx_).
+_ψ_(**x**,_t_) = _U_<sub>e</sub>(_p<sub>i</sub>_, _x<sub>i</sub>_) ν<sub>e</sub> + _U_<sub>μ</sub>(_p<sub>i</sub>_, _x<sub>i</sub>_) ν<sub>μ</sub> + _U_<sub>τ</sub>(_p<sub>i</sub>_, _x<sub>i</sub>_) ν<sub>τ</sub>.
 
-Hence, the missing solar electron neutrinos are understood to have changed flavour over their journey from the Sun, thus accounting for the solar neutrino problem. It is important to note that these oscillations only occur if neutrinos have non-zero mass; the discovery of neutrino oscillations, and hence neutrino mass, won Takaaki Kajita (Japan) and Arthur McDonald (Canada) the 2015 Nobel Prize in Physics.
+Hence, the missing solar electron neutrinos are understood to have changed flavour over their journey from the Sun, thus accounting for the solar neutrino problem. It is important to note that these oscillations only occur if neutrinos have non-zero mass. Otherwise, the three mass eigenstates would all propagate at the same speed (i.e., the speed of light), and there would be no oscillation of probabilities. The discovery of neutrino oscillations, and hence neutrino mass, won Takaaki Kajita (Japan) and Arthur McDonald (Canada) the 2015 Nobel Prize in Physics.
 
 [(top)](#table-of-contents)
 
@@ -40,6 +40,8 @@ Hence, the missing solar electron neutrinos are understood to have changed flavo
 This is where you list potential follow up questions and responses. All material referenced here should also be listed in [Reference Material](#reference-material).
 
 ## Reference Material 
+* Chapter 13 (Neutrinos and neutrino oscillations) of “Thomson, Mark. _Modern Particle Physics_. Cambridge, UK: Cambridge University Press, 2013.” available in the Physics Library, QC793.2 .T46 2013.
+
 [(top)](#table-of-contents)
 
 Add a link like this:

@@ -31,7 +31,7 @@ Diffraction Limited:
 - Arecibo
 
 Non-diffraction Limited:
-- Subaru?
+- Subaru (distortion from atmosphere)
 - Chandra (difficulties in figuring and polishing the optics of grazing incident telescopes for for short wavelengths.  i.e. X-ray scattering from surface roughness)
 - VLA (interferometer, better than diffraction limit of individual dishes)
 

@@ -39,6 +39,7 @@ http://cnx.org/contents/9ANhisjh@5/Limits-of-Resolution-The-Rayle
 http://www.astro.cornell.edu/academics/courses/astro201/diff_limit.htm
 https://en.wikipedia.org/wiki/Angular_resolution
 https://en.wikipedia.org/wiki/Diffraction-limited_system
+
 (Chandra http://spie.org/newsroom/0011-proposed-x-ray-telescope-offers-very-high-angular-resolution)
 
 ## Sample Answer 

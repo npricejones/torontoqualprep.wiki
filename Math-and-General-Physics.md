@@ -51,7 +51,7 @@ This is a section listing all questions in the Star and Planets section. Please 
 #### [[Question 1|Math and General Physics Question 1]]
 [(top)](#table-of-contents)
 
-Draw the geometry of gravitational microlensing of one star by another, and estimate the angular displacement of the background star's image.
+Draw the geometry of gravitational microlensing of one star by another, and estimate the angular displacement of the background star’s image.
 
 #### [[Question 2|Math and General Physics Question 2]]
 [(top)](#table-of-contents)
@@ -61,17 +61,17 @@ A two-element interferometer consists of two telescopes whose light is combined 
 #### [[Question 3|Math and General Physics Question 3]]
 [(top)](#table-of-contents)
 
-Define and describe the 'diffraction limit' of a telescope. List at least three scientifically important telescopes which operate at the diffraction limit, and at least three which do not. For the ones which do not, explain why they do not. In both categories include at least one telescope not operating in optical/near IR wavelengths.
+Define and describe the ‘diffraction limit’ of a telescope. List at least three scientifically important telescopes which operate at the diffraction limit, and at least three which do not. For the ones which do not, explain why they do not. In both categories include at least one telescope not operating in optical/near-IR wavelengths.
 
 #### [[Question 4|Math and General Physics Question 4]]
 [(top)](#table-of-contents)
 
-What's the minimum mass of a black hole you could survive a fall through the event horizon without being ripped to shreds? Why would you be ripped to shreds for smaller black holes?
+What’s the minimum mass of a black hole you could survive a fall through the event horizon without being ripped to shreds? Why would you be ripped to shreds for smaller black holes?
 
 #### [[Question 5|Math and General Physics Question 5]]
 [(top)](#table-of-contents)
 
-Let's say the LHC produces microscopic black holes in their high energy proton-anti-proton collisions? What will happen to them? Will they destroy the Earth?
+Let’s say the LHC produces microscopic black holes in their high energy proton–anti-proton collisions. What will happen to them? Will they destroy the Earth?
 
 #### [[Question 6|Math and General Physics Question 6]]
 [(top)](#table-of-contents)
@@ -81,7 +81,7 @@ How is synchrotron radiation generated? In outline, how can it be removed from C
 #### [[Question 7|Math and General Physics Question 7]]
 [(top)](#table-of-contents)
 
-What are "forbidden lines" of atomic spectra? In what conditions are they observationally important?
+What are “forbidden lines” of atomic spectra? In what conditions are they observationally important?
 
 #### [[Question 8|Math and General Physics Question 8]]
 [(top)](#table-of-contents)
@@ -126,7 +126,7 @@ What are the typical detectors used in gamma-ray, X-ray, UV, visible, infrared, 
 #### [[Question 16|Math and General Physics Question 16]]
 [(top)](#table-of-contents)
 
-You don't usually need to cool down the detectors for short wavelength (e.g. X-ray) observations, but it's critical to cool down the detectors in long wavelength (e.g., far-IR) observations. Why is this?
+You don’t usually need to cool down the detectors for short wavelength (e.g., X-ray) observations, but it’s critical to cool down the detectors in long wavelength (e.g., far-IR) observations. Why is this?
 
 #### [[Question 17|Math and General Physics Question 17]]
 [(top)](#table-of-contents)
@@ -141,7 +141,7 @@ Describe the difference between linear and circular polarizations.
 #### [[Question 19|Math and General Physics Question 19]]
 [(top)](#table-of-contents)
 
-What's the field of view of a 2K x 2K CCD camera on a 5-m telescope with f/16 focal ratio. The pixel size is 20 micron. If you bring this to a 10-m telescope with the same focal ratio, what will be the field of view? Give your answer using the Etendue conservation rule.
+What's the field of view of a 2K × 2K CCD camera on a 5-m telescope with f/16 focal ratio. The pixel size is 20 micron. If you bring this to a 10-m telescope with the same focal ratio, what will be the field of view? Give your answer using the étendue conservation rule.
 
 #### [[Question 20|Math and General Physics Question 20]]
 [(top)](#table-of-contents)
@@ -151,12 +151,12 @@ Sketch and give the equations for each of the following distributions: 1. Gaussi
 #### [[Question 21|Math and General Physics Question 21]]
 [(top)](#table-of-contents)
 
-You are trying to determine a flux from a CCD image using aperture photometry, measuring source (+sky) within a 5‐pixel radius, and sky within a 20‐‐25 pixel annulus. Assume you find 10000 electrons inside the aperture and 8100 electrons in the sky region, and that the flux calibration is good to 1%. What is the fractional precision of your measurement? (Ignore read noise.) More generally, describe how you propagate uncertainties, what assumptions you implicitly make, and how you might estimate errors if these assumptions do not hold. 
+You are trying to determine a flux from a CCD image using aperture photometry, measuring source (+sky) within a 5‐pixel radius, and sky within a 20–25 pixel annulus. Assume you find 10000 electrons inside the aperture and 8100 electrons in the sky region, and that the flux calibration is good to 1%. What is the fractional precision of your measurement? (Ignore read noise.) More generally, describe how you propagate uncertainties, what assumptions you implicitly make, and how you might estimate errors if these assumptions do not hold. 
 
 #### [[Question 22|Math and General Physics Question 22]]
 [(top)](#table-of-contents)
 
-Suppose you measure the brightness of a star ten times (in a regime where source‐noise  dominates; you will be given 10 values for the total number of counts): (1) How do you calculate the mean, median, and mode and standard deviation? (2) How can you tell if any points are outliers? Say some points are outliers, what do you do now (ie. how does this impact the calculation of the quantities in part 1)? 
+Suppose you measure the brightness of a star ten times (in a regime where source‐noise dominates; you will be given 10 values for the total number of counts): (1) How do you calculate the mean, median, and mode and standard deviation? (2) How can you tell if any points are outliers? Say some points are outliers, what do you do now (i.e., how does this impact the calculation of the quantities in part 1)? 
 
 #### [[Question 23|Math and General Physics Question 23]]
 [(top)](#table-of-contents)

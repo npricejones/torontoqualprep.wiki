@@ -15,7 +15,31 @@ Define and describe the 'diffraction limit' of a telescope. List at least three 
 ## Responses
 [(top)](#table-of-contents)
 
-This is where you put your responses to and notes on the question. Although it is recorded in the editing record, please also make a note of your name so people can ask you for clarification and follow up. All material referenced here should also be listed in [Reference Material](#reference-material).
+### Matt
+The ‘diffraction limit’ of a telescope is the minimum angular separation for which two sources can be distinguished.
+This angle is a function of the observation wavelength and diameter of the telescope,
+
+Theta(rad) = 1.22 x (wavelength/diameter)
+
+For a diffraction limited telescope, the telescope’s angler resolution is equal to its diffraction limit (limited only by the optical power).  Many observations from Earth are ‘seeing-limited’ due to atmospheric effects, where the angular resolution is far lower than the diffraction limit.
+
+A lens’/mirror’s circular aperture is analogous to a two-dimensional version of the single-slit experiment.  Light passing through the lens/mirror interferes with itself creating a ring-shape diffraction pattern, known as the Airy pattern, if the wavefront of the transmitted light is taken to be spherical or plane over the exit aperture.
+
+Diffraction Limited:
+- South Pole Telescope
+- Hubble Telescope (near diffraction limited)
+- Arecibo
+
+Non-diffraction Limited:
+- Subaru?
+- Chandra (difficulties in figuring and polishing the optics of grazing incident telescopes for for short wavelengths.  i.e. X-ray scattering from surface roughness)
+- VLA (interferometer, better than diffraction limit of individual dishes)
+
+http://cnx.org/contents/9ANhisjh@5/Limits-of-Resolution-The-Rayle
+http://www.astro.cornell.edu/academics/courses/astro201/diff_limit.htm
+https://en.wikipedia.org/wiki/Angular_resolution
+https://en.wikipedia.org/wiki/Diffraction-limited_system
+(Chandra http://spie.org/newsroom/0011-proposed-x-ray-telescope-offers-very-high-angular-resolution)
 
 ## Sample Answer 
 [(top)](#table-of-contents)

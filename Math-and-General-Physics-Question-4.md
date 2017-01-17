@@ -27,10 +27,15 @@ For a maximally spinning black hole, _α_ = _R_<sub>s</sub>/2 and the two horizo
 
 Tidal force is due to difference between gravitational forces at two ends of an object:
 
-_![<f_tide>](<http://mathurl.com/jdo69fy.png>)_
- 
+![<f_tide>](<http://mathurl.com/jdo69fy.png>)
+
 This assumption is valid as long as ![<f_tide>](<http://mathurl.com/js9has8.png>).
 This means that tidal force decreases rapidly with increasing mass of the black hole.
+We can assume that a human has an average height of 2m and is 100kg and that ten thousand newton would rip humans apart.
+Rearranging the equation and substituting for the values we get:
+
+![<M_BH>](<http://mathurl.com/gvttpc9.png>)
+
 
 
 ## Sample Answer 

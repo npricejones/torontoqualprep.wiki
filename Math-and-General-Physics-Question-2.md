@@ -46,4 +46,6 @@ This is where you list potential follow up questions and responses. All material
 
 [[Principles of Interferometry|http://www.jb.man.ac.uk/~njj/int.pdf]]
 
+Read the following link if you don't understand how to deal with extended objects. It explains how to get the correlated signal of a point source. 
+[[Introduction to Interferometry|http://www.cv.nrao.edu/course/astr534/Interferometers1.html]]
 For books, please make note of where the book is available (Astronomy Library, Physics Library etc).

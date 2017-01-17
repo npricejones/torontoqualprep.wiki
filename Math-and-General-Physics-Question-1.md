@@ -31,6 +31,8 @@ This is where you list potential follow up questions and responses. All material
 * [[Calculating the deflection of light|https://lacosmo.com/DeflectionOfLight/index.html]] <-broken?
 * [[Encyclopedia of Astronomy and Astrophysics: Microlensing|http://www.astro.caltech.edu/~george/ay20/eaa-microlensing.pdf]]
 * [[GR Math|http://star-www.st-and.ac.uk/~hz4/gr/HeavensGR.pdf]]
+* [[More lensing Math|http://www.pa.msu.edu/~abdo/GravitationalLensing.pdf]]
+
 Add a link like this:
 `[[Text|URL]]`
 

@@ -32,9 +32,6 @@ This is where you list potential follow up questions and responses. All material
 ## Reference Material 
 [(top)](#table-of-contents)
 
-Add a link like this:
-`[[Text|http://www.jb.man.ac.uk/~njj/int.pdf]]`
-
-This will look like this: [[Text|URL]].
+[[Principles of Interferometry|http://www.jb.man.ac.uk/~njj/int.pdf]]
 
 For books, please make note of where the book is available (Astronomy Library, Physics Library etc).

@@ -56,7 +56,6 @@ A dimensionless version can also be derived in a very similar manner by replacin
 
 Side note on deriving the Chandrasekhar Mass using polytropes: it can be done, and you can show that masses above that limit have unstable solutions to the Lane-Emden equations. However, things aren't so cut-and-dry, and it's not impossible for degenerate cores to get larger than that. That's because the polytrope is a description, not an equation of state. So if the polytrope gives an unstable solution for a star that actually exists, that's because it's no longer a good approximation.
 
--Mass Limit derivation to go here-
 
 (Adiv)
 
@@ -66,7 +65,7 @@ Side note on deriving the Chandrasekhar Mass using polytropes: it can be done, a
 ## Follow Up Questions 
 * What physical processes are lost using this approximation?
 * How do we know if this is a good approximation?
-
+* Derive the Chandrasekhar Mass limit from the polytropic relation.
 * **Can you show that a radiation-dominated star still obeys a polytrope?**
 
 We can often approximate radiation-dominated stars or stars where radiation is important as having a pressure that's the sum of the ideal gas pressure and the radiation pressure:
@@ -94,6 +93,8 @@ Now we'll take that expression for temperature, and plug it **back** into that f
 ![<rstar6>](<http://mathurl.com/jst6qkn.png>)
 
 Not only is a radiation-dominated star still a polytropic fluid, but its adiabatic index is always 4/3. Differences in the degree to which it's radiation-dominated are reflected only in the constant. This and the fact that smaller convective stars have an adiabatic index of 5/3 is part of why there are different mass-radius relationships for small stars vs big stars.
+
+* Derive the mass-radius relation using polytropes.
 
 ## Reference Material 
 [(top)](#table-of-contents)

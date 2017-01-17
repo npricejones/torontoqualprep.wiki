@@ -27,7 +27,10 @@ For a maximally spinning black hole, _α_ = _R_<sub>s</sub>/2 and the two horizo
 
 Tidal force is due to difference between gravitational forces at two ends of an object:
 
-![<f_tide>](<http://mathurl.com/jdo69fy.png>)
+_![<f_tide>](<http://mathurl.com/jdo69fy.png>)_
+ 
+This assumption is valid as long as ![<f_tide>](<http://mathurl.com/js9has8.png>).
+This means that tidal force decreases rapidly with increasing mass of the black hole.
 
 
 ## Sample Answer 

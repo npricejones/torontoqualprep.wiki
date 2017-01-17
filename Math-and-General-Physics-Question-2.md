@@ -33,6 +33,8 @@ Then, we can move to (u,v) coordinates. We can assume ![<rstar>](<http://mathurl
 
 (Anita)
 
+We can solve this for our case by making following assumptions. 
+The star is a gaussian, so ![<rstar>](<http://mathurl.com/hf2ehyl.png>). Here, the ![<rstar>](http://mathurl.com/gshxqww.png) and ![<rstar>](http://mathurl.com/hhm85hy.png)
 (Ayushi)
 
 ## Sample Answer 

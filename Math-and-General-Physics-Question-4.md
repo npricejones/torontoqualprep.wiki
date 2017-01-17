@@ -17,7 +17,9 @@ What's the minimum mass of a black hole you could survive a fall through the eve
 
 Schwarzschild radius of a black hole is given by equation below:
 
-![<rstar>](<http://mathurl.com/ju7sgd6.png>)
+![<rstar>](<http://mathurl.com/zeg45ux.png>)
+
+
 
 ## Sample Answer 
 [(top)](#table-of-contents)

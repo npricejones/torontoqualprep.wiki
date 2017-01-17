@@ -34,7 +34,8 @@ Then, we can move to (u,v) coordinates. We can assume ![<rstar>](<http://mathurl
 (Anita)
 
 We can solve this for our case by making following assumptions. 
-The star is a gaussian, so ![<rstar>](<http://mathurl.com/hf2ehyl.png>). Here, the ![<rstar>](http://mathurl.com/gshxqww.png) and ![<rstar>](http://mathurl.com/hhm85hy.png)
+The star is a gaussian, so ![<rstar>](<http://mathurl.com/hf2ehyl.png>). Here, the ![<rstar>](http://mathurl.com/gshxqww.png) and ![<rstar>](http://mathurl.com/hhm85hy.png). s straight up so B.s term goes away. This also makes b = B. So now we have, (look at Charles' note. Too long to type it here.)
+
 (Ayushi)
 
 ## Sample Answer 
@@ -42,6 +43,8 @@ The star is a gaussian, so ![<rstar>](<http://mathurl.com/hf2ehyl.png>). Here, t
 
 ## Follow Up Questions 
 [(top)](#table-of-contents)
+How does this equation is different if you are dealing with finite frequency range?
+Now you have a delta(nu) term centred at nu_c. (see the attached link.)
 
 This is where you list potential follow up questions and responses. All material referenced here should also be listed in [Reference Material](#reference-material).
 

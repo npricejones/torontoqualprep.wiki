@@ -28,6 +28,7 @@ Since b which is the projection of B is parallel to ![<rstar>](<http://mathurl.c
 ![<rstar>](<http://mathurl.com/zebjhcs.png>)
 where the first exponent is taken out of integral as it only depends on the geometry.
 Then, we can move to (u,v) coordinates. We can assume ![<rstar>](<http://mathurl.com/z2qv352.png>) and ![<rstar>](<http://mathurl.com/hsgzewq.png>) and then we will have (<http://mathurl.com/gn39rlk.png>). This will make the response function as below:
+
 ![<rstar>](<http://mathurl.com/hjw5ghd.png>)
 
 (Anita)

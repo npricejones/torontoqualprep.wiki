@@ -62,6 +62,8 @@ In the radio, there is VLA, Giant Metre-wave Radio Telescope (GMRT), Low Frequen
 the Atacama Large Millimetre Array (ALMA) (the Square-Kilometre Array (SKA) will be built in the next few
 decades). In the optical, there are the CHARA (Center for High Angular Resolution Astronomy) Array and the
 COAST (Cambridge Optical Aperture Synthesis Telescope) array, which also works in the near-IR. (Copied this from Charles')
+
+
 (Ayushi)
 
 ## Reference Material 

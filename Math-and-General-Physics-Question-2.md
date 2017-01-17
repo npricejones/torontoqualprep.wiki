@@ -20,6 +20,10 @@ If the electric field received at the first telescope is E, then the electric fi
 ![<rstar>](<http://mathurl.com/hxpv4mk.png>)
 
 where ![<rstar>](<http://mathurl.com/jjbtyfp.png>) is the vector in the direction of a specific part of the source.
+Since b which is the projection of B is parallel to ![<rstar>](<http://mathurl.com/zn58trn.png>), we can write the response function as:
+
+![<rstar>](<http://mathurl.com/zebjhcs.png>)
+where the first exponent is taken out of integral as it only depends on the geometry.
 
 (Anita)
 

@@ -33,6 +33,7 @@ In general forbidden transitions have timescales of about 1 second, while non-fo
 
 These lines are only seen in very low density gas, since collisions between gas particles will trigger other transitions before the forbidden one can occur. It is also important that this low density gas has low background radiation, which decreases excitation through photon absorption, allowing forbidden lines to become dominant.
 
+Based on the timescale for a forbidden transition, it is possible to derive a critical gas density at which they can occur by setting the minimum interaction time between two particles to one second.
 
 
 **Astrophysics Examples**
@@ -41,6 +42,7 @@ These lines are only seen in very low density gas, since collisions between gas 
 
 
 **Examples of Forbidden Lines**
+- [OII], [SII]
 
 ## Sample Answer 
 [(top)](#table-of-contents)

@@ -15,10 +15,19 @@ What's the minimum mass of a black hole you could survive a fall through the eve
 ## Responses
 [(top)](#table-of-contents)
 
-Schwarzschild radius of a black hole is given by equation below:
+Schwarzschild radius of a black hole is:
 
 ![<rstar>](<http://mathurl.com/zeg45ux.png>)
 
+A rotating black hole (described by the Kerr metric) has two event horizons:
+
+![<r_kerr>](<http://mathurl.com/zqk3lkb.png>)
+
+For a maximally spinning black hole, _α_ = _R_<sub>s</sub>/2 and the two horizons converge at _r_ = _α_.
+
+Tidal force is due to difference between gravitational forces at two ends of an object:
+
+![<f_tide>](<http://mathurl.com/jdo69fy.png>)
 
 
 ## Sample Answer 

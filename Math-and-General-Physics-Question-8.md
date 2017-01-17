@@ -54,8 +54,19 @@ We then subsitute the polytropic relation for P:
 
 A dimensionless version can also be derived in a very similar manner by replacing some of the variables with scaled quantities and adding a constant that's a mashup of other constants. It has limited utility beyond numerics. Analytical solutions of the Lane-Emden equation exist for n=0 (gamma=0), n=1 (gamma=2), and n=5 (gamma=6/5). The solution for n=5 is notable for being unbound, with nonzero density at infinity. Any other solution **must** be computed numerically. For many stars, though, the Lane-Emden equation does a very good job if you get the index right. Interestingly, one of the main flawed assumptions that make this an approximation is that the constant, K, is constant throughout the star. In reality, as the star's composition changes as a function of depth (stars are very dynamic, you know) and various other things change as a function of depth, an effective constant K would vary throughout the star. This is part of why you can't trust polytropes to be true equations of state. 
 
-Side note on deriving the Chandrasekhar Mass using polytropes: it can be done, and you can show that masses above that limit have unstable solutions to the Lane-Emden equations. However, things aren't so cut-and-dry, and it's not impossible for degenerate cores to get larger than that. That's because the polytrope is a description, not an equation of state. So if the polytrope gives an unstable solution for a star that actually exists, that's because it's no longer a good approximation.
+The dimensionless Lane-Emden equation can be used to compute the mass and radius of a polytropic star, knowing only the central density and a constant K. The dimensionless form can be derived by defining some new variables:
 
+![<led1>](<http://mathurl.com/jv2bzjj.png>)
+
+These are then substituted back into the dimensional form, yielding the dimensionless Lane-Emden equation:
+
+![<led2>](<http://mathurl.com/jx5t49l.png>)
+
+For n<5, w(z) goes to zero at some finite _z_, whose value depends solely on _n_. So the radius of a polytropic star is determined entirely by _K_, _n_, and that finite _z_.
+
+The mass of a polytropic star can be trivially found by integrating the mass conservation equation over _z_, and defining the integral over the non-constant parts as some quantity ![<Thetan>](<http://mathurl.com/jb4kleu.png>), which has to be numerically evaluated. This then means that the mass and radius each only depend on polytropic constants.
+
+Note that n=3 is a special case in which the mass is determined _entirely_ by _K_, and is independent of radius. This also happens to be the polytropic index for a degenerate electron gas.
 
 (Adiv)
 

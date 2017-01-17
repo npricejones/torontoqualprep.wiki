@@ -37,6 +37,7 @@ Rearranging the equation and substituting for the values we get:
 ![<M_BH>](<http://mathurl.com/gvttpc9.png>)
 
 
+(Anita and Jason)
 
 ## Sample Answer 
 [(top)](#table-of-contents)

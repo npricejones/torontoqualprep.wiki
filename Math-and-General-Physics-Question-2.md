@@ -45,8 +45,16 @@ The star is a gaussian, so ![<rstar>](<http://mathurl.com/hf2ehyl.png>). Here, t
 [(top)](#table-of-contents)
 How does this equation is different if you are dealing with finite frequency range?
 Now you have a delta(nu) term centred at nu_c. (see the attached link.)
-
-This is where you list potential follow up questions and responses. All material referenced here should also be listed in [Reference Material](#reference-material).
+How does the rotation of the earth represnted in uv plane?
+(upload the images). Higher the latitude, more circular the path on (u,v) plane. At 0 latitude, path on (u,v) place is vertical lines.
+Why is interferometry useful?
+It gives the high resolution images of the sky by providing you with the larger baseline. So the effective resolution is theta ~ lamba/baseline 
+What are some common interferomerter?
+In the radio, there is VLA, Giant Metre-wave Radio Telescope (GMRT), Low Frequency Array (LOFAR), and
+the Atacama Large Millimetre Array (ALMA) (the Square-Kilometre Array (SKA) will be built in the next few
+decades). In the optical, there are the CHARA (Center for High Angular Resolution Astronomy) Array and the
+COAST (Cambridge Optical Aperture Synthesis Telescope) array, which also works in the near-IR. (Copied this from Charles')
+(Ayushi)
 
 ## Reference Material 
 [(top)](#table-of-contents)
@@ -55,4 +63,6 @@ This is where you list potential follow up questions and responses. All material
 
 Read the following link if you don't understand how to deal with extended objects. It explains how to get the correlated signal of a point source. 
 [[Introduction to Interferometry|http://www.cv.nrao.edu/course/astr534/Interferometers1.html]]
+
+
 For books, please make note of where the book is available (Astronomy Library, Physics Library etc).

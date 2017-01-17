@@ -15,7 +15,8 @@ A two-element interferometer consists of two telescopes whose light is combined 
 ## Responses
 [(top)](#table-of-contents)
 
-Simplest interference example is Young's double-slit experiment. A source at a far away distance can be observed through two telescopes separated by vector B. If s is the unit vector pointing toward the source, the path delay between receiving signal from the source at the telescopes is B.s and the phase delay is k(B.s) where k is the wave number ![<rstar>](<http://mathurl.com/hb5o53m.png>)
+Simplest interference example is Young's double-slit experiment. A source at a far away distance can be observed through two telescopes separated by vector B. If s is the unit vector pointing toward the source, the path delay between receiving signal from the source at the telescopes is B.s and the phase delay is k(B.s) where k is the wave number ![<rstar>](<http://mathurl.com/hb5o53m.png>).
+If the electric field received at the first telescope is E, then the electric field received by the second telescope would be ![<rstar>](<http://mathurl.com/hlflb5t.png>).
 
 
 (Anita)

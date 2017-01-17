@@ -18,11 +18,16 @@ The microscopic black holes would evaporate on an extremely short timescale due 
 
 Extra information:
 - This question seems like nonsense, but as someone with a PhD in astrophysics it's worthwhile to be able to explain why science experiments won't destroy the Earth.
-- With Hawking radiation, black holes
+- Black holes thought to emit black body radtion (Hawking radiation); has not been observed nor experimentally verified
+- using time=6.67e74(M/M_sun)^3 (in seconds), a Planck mass black hole would evaporate in t~1e-39s; would need to accrete more mass/energy than it's losing not to evaporate
+- micro black holes would also have relativistic velocities and pass through Earth
+- If micro black holes were stable, as they could be produced in many high-energy interactions, we would expect them to be elsewhere in the universe. In particular, stable micro black holes would settle in white dwarfs and neutron stars
 - https://en.wikipedia.org/wiki/Hawking_radiation
 - https://arxiv.org/abs/0806.3414
+- https://arxiv.org/abs/0806.3381 (~100 page paper answering this in great detail)
 - https://link.springer.com/article/10.1007%2FBF02345020
 - http://press.cern/backgrounders/safety-lhc
+- http://www.astro.wisc.edu/~morsony/150/lectures/lecture24_hawking.pdf
 
 ## Responses
 [(top)](#table-of-contents)

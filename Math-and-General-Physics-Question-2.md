@@ -16,6 +16,9 @@ A two-element interferometer consists of two telescopes whose light is combined 
 [(top)](#table-of-contents)
 
 Simplest interference example is Young's double-slit experiment. A source at a far away distance can be observed through two telescopes separated by vector B. If s is the unit vector pointing toward the source, the path delay between receiving signal from the source at the telescopes is B.s and the phase delay is k(B.s) where k is the wave number ![<rstar>](<http://mathurl.com/hb5o53m.png>).
+Figure below shows a diagram of the configuration.
+![Extended source interference diagram](http://www.cita.utoronto.ca/~bahmanya/qual_images/Screen%20Shot%202017-01-17%20at%2011.58.55%20AM.png)
+
 If the electric field received at the first telescope is E, then the electric field received by the second telescope would be ![<rstar>](<http://mathurl.com/hlflb5t.png>). Then, since we have an extended source we can add the fringe patterns to obtain a response function of the form below:
 ![<rstar>](<http://mathurl.com/hxpv4mk.png>)
 

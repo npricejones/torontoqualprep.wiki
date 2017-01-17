@@ -15,7 +15,7 @@ A two-element interferometer consists of two telescopes whose light is combined 
 ## Responses
 [(top)](#table-of-contents)
 
-Simplest interference example is Young's experiment.
+Simplest interference example is Young's double-slit experiment. A source at a far away distance can be observed through two telescopes separated by vector B. If s is the unit vector pointing toward the source, the path delay between receiving signal from the source at the telescopes is B.s
 
 ## Sample Answer 
 [(top)](#table-of-contents)

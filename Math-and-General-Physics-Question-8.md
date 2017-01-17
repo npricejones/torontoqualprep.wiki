@@ -111,6 +111,8 @@ Not only is a radiation-dominated star still a polytropic fluid, but its adiabat
 
 * Derive the mass-radius relation using polytropes.
 
+Can show that mass is proportional to radius using polytropes and hydrostatic equilibrium
+
 ## Reference Material 
 [(top)](#table-of-contents)
 

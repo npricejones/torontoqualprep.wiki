@@ -43,6 +43,7 @@ The star is a gaussian, so ![<rstar>](<http://mathurl.com/hf2ehyl.png>). Here, t
 
 ## Follow Up Questions 
 [(top)](#table-of-contents)
+
 How does this equation is different if you are dealing with finite frequency range?
 
 Now you have a delta(nu) term centred at nu_c. (see the attached link.)

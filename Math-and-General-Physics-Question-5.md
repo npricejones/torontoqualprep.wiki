@@ -19,6 +19,10 @@ The microscopic black holes would evaporate on an extremely short timescale due 
 Extra information:
 - This question seems like nonsense, but as someone with a PhD in astrophysics it's worthwhile to be able to explain why science experiments won't destroy the Earth.
 - With Hawking radiation, black holes
+- https://en.wikipedia.org/wiki/Hawking_radiation
+- https://arxiv.org/abs/0806.3414
+- https://link.springer.com/article/10.1007%2FBF02345020
+- http://press.cern/backgrounders/safety-lhc
 
 ## Responses
 [(top)](#table-of-contents)

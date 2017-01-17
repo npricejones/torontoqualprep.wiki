@@ -70,6 +70,10 @@ Note that n=3 is a special case in which the mass is determined _entirely_ by _K
 
 (Adiv)
 
+Polytropes are useful because with a simple relation between pressure and density, we can simultaneous solve hydrostatic equilibrium and mass conservation (as was done above), without also requiring solutions to the energy equations that govern a star.
+
+(Natalie)
+
 ## Sample Answer 
 [(top)](#table-of-contents)
 

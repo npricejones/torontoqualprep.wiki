@@ -33,7 +33,7 @@ Then, we can move to (u,v) coordinates. We can assume ![<rstar>](<http://mathurl
 
 (Anita)
 
-The Fourier transform of the product of two functions is the convolution of their Fourier transforms, so the interferometer with directive antennas responds to a finite range of angular frequencies centered on `\zeta(s) = \sum_{n=1}^\infty \frac{1}{n^s}`
+(Ayushi)
 
 ## Sample Answer 
 [(top)](#table-of-contents)

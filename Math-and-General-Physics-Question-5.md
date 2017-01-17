@@ -12,6 +12,14 @@ This is a page for responses and reference material for the fifth question in th
 
 Let's say the LHC produces microscopic black holes in their high energy proton-anti-proton collisions? What will happen to them? Will they destroy the Earth?
 
+## Alysa
+
+The microscopic black holes would evaporate on an extremely short timescale due to emitting Hawking radiation. No, they will not destroy the Earth.
+
+Extra information:
+- This question seems like nonsense, but as someone with a PhD in astrophysics it's worthwhile to be able to explain why science experiments won't destroy the Earth.
+- With Hawking radiation, black holes
+
 ## Responses
 [(top)](#table-of-contents)
 

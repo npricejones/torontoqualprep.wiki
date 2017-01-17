@@ -33,7 +33,7 @@ This is where you list potential follow up questions and responses. All material
 [(top)](#table-of-contents)
 
 Add a link like this:
-`[[Text|URL]]`
+`[[Text|http://www.jb.man.ac.uk/~njj/int.pdf]]`
 
 This will look like this: [[Text|URL]].
 

@@ -44,12 +44,19 @@ The star is a gaussian, so ![<rstar>](<http://mathurl.com/hf2ehyl.png>). Here, t
 ## Follow Up Questions 
 [(top)](#table-of-contents)
 How does this equation is different if you are dealing with finite frequency range?
+
 Now you have a delta(nu) term centred at nu_c. (see the attached link.)
+
 How does the rotation of the earth represnted in uv plane?
+
 (upload the images). Higher the latitude, more circular the path on (u,v) plane. At 0 latitude, path on (u,v) place is vertical lines.
+
 Why is interferometry useful?
-It gives the high resolution images of the sky by providing you with the larger baseline. So the effective resolution is theta ~ lamba/baseline 
-What are some common interferomerter?
+
+It gives the high resolution images of the sky by providing you with the larger baseline. So the effective resolution is theta ~ lamba/baseline.
+
+What are some common interferometer?
+
 In the radio, there is VLA, Giant Metre-wave Radio Telescope (GMRT), Low Frequency Array (LOFAR), and
 the Atacama Large Millimetre Array (ALMA) (the Square-Kilometre Array (SKA) will be built in the next few
 decades). In the optical, there are the CHARA (Center for High Angular Resolution Astronomy) Array and the

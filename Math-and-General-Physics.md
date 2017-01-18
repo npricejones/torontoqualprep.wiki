@@ -43,7 +43,7 @@ For books, please make note of where the book is available (Astronomy Library, P
 ## Questions
 [(top)](#table-of-contents)
 
-This is a section listing all questions in the Star and Planets section. Please do not add your responses here, but go to the question page for notes, strategies and specific reference materials for this question.
+This is a section listing all questions in the Math and General Physics section. Please do not add your responses here, but go to the question page for notes, strategies and specific reference materials for this question.
 
 ### Question List
 [(top)](#table-of-contents)

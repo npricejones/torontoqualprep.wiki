@@ -15,26 +15,35 @@ What's the minimum mass of a black hole you could survive a fall through the eve
 ## Responses
 [(top)](#table-of-contents)
 
-Schwarzschild radius of a black hole is:
+The Schwarzschild radius of a black hole is:
 
-![<rstar>](<http://mathurl.com/zeg45ux.png>)
+![<r_schw>](<http://mathurl.com/zeg45ux.png>)
 
-A rotating black hole (described by the Kerr metric) has two event horizons:
+The tidal force per unit mass (a.k.a. the tidal acceleration) is due to difference between gravitational forces at two ends of an object:
+
+![<f_tide>](<http://mathurl.com/haelbyd.png>)
+
+Notice that the tidal force decreases as the mass of the black hole increases.
+
+Subbing in _r_ = _R_<sub>S</sub>,
+
+![<f_tide2>](<http://mathurl.com/j5kfd4b.png>)
+
+The force required to rip a human apart will take some creativity to obtain. Some ideas:
+* The force of a horse as it quarters a convict
+* The strength of a Wookie (they can “pull a man’s arms out of his sockets” if angered or slighted)
+
+In any case, let’s take the force to be _f_<sub>tide</sub> = 10<sup>4</sup> N for a person with a height Δ_r_ = 2 m. Inserting these values, we get:
+
+![<M_BH>](<http://mathurl.com/z2j29cp.png>)
+
+**Extra**
+
+A **rotating black hole** (described by the Kerr metric) has two event horizons:
 
 ![<r_kerr>](<http://mathurl.com/zqk3lkb.png>)
 
-For a maximally spinning black hole, _α_ = _R_<sub>s</sub>/2 and the two horizons converge at _r_ = _α_.
-
-Tidal force is due to difference between gravitational forces at two ends of an object:
-
-![<f_tide>](<http://mathurl.com/jdo69fy.png>)
-
-This assumption is valid as long as ![<f_tide>](<http://mathurl.com/js9has8.png>).
-This means that tidal force decreases rapidly with increasing mass of the black hole.
-We can assume that a human has an average height of 2m and is 100kg and that ten thousand newton would rip humans apart.
-Rearranging the equation and substituting for the values we get:
-
-![<M_BH>](<http://mathurl.com/gvttpc9.png>)
+For a maximally spinning black hole, _α_ = _R_<sub>S</sub>/2 and the two horizons converge at _r_ = _α_. For a non-rotating black hole, _α_ = 0 and we recover the Schwarzschild solution.
 
 
 (Anita and Jason)

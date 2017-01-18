@@ -31,7 +31,7 @@ Subbing in _r_ = _R_<sub>S</sub>,
 
 The force required to rip a human apart will take some creativity to obtain. Some ideas:
 * The force of a horse as it quarters a convict
-* The strength of a Wookie (they can “pull a man’s arms out of his sockets” if angered or slighted)
+* The strength of a Wookiee (they can “pull a man’s arms out of his sockets” if angered or slighted)
 
 In any case, let’s take the force to be _f_<sub>tide</sub> = 10<sup>4</sup> N for a person with a height Δ_r_ = 2 m. Inserting these values, we get:
 

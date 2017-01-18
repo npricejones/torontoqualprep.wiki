@@ -38,7 +38,7 @@ The temperature of a black hole is
 
 ![bh_temp](http://mathurl.com/zdzvl99.png)
 
-while the luminosity of a blackbody (black holes are blackbodies!) is
+while the luminosity of a blackbody is
 
 ![bb_lum](http://mathurl.com/h6l2j2k.png)
 
@@ -61,6 +61,8 @@ resulting in _t_<sub>evap</sub> = 8.4 × 10<sup>–17</sup> s (_M_/1 kg)<sup>3</
 [(top)](#table-of-contents)
 
 This is where you list potential follow up questions and responses. All material referenced here should also be listed in [Reference Material](#reference-material).
+
+* Are black holes blackbodies?
 
 ## Reference Material 
 [(top)](#table-of-contents)

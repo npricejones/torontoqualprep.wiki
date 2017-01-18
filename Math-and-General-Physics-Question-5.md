@@ -33,6 +33,27 @@ Extra information:
 - http://press.cern/backgrounders/safety-lhc
 - http://www.astro.wisc.edu/~morsony/150/lectures/lecture24_hawking.pdf
 
+###(Jason)
+The temperature of a black hole is
+
+![bh_temp](http://mathurl.com/zdzvl99.png)
+
+while the luminosity of a blackbody (black holes are blackbodies!) is
+
+![bb_lum](http://mathurl.com/h6l2j2k.png)
+
+Equating the two expressions, we get
+
+![3](http://mathurl.com/za43vh4.png)
+
+where the last equality describes the diminishing rest mass of the black hole. We can then integrate over time until the black hole has evaporated:
+
+![4](http://mathurl.com/hd82r3h.png)
+
+resulting in _t_<sub>evap</sub> = 8.4 × 10<sup>–17</sup> s (_M_/1 kg)<sup>3</sup>. For a black hole with _M_ = 1 TeV, the evaporation time works out to 5 × 10<sup>–88</sup> s.
+
+**Final word:** LHC collisions of two 7 TeV proton streams have the same energy as a stationary atom in Earth’s atmosphere getting hit by a 10<sup>8</sup> GeV cosmic ray. We often see cosmic rays with energies of 10<sup>11</sup> GeV, so we might surmise these collisions would generate microscopic black holes as well. Since we have not perished, it is safe to say that the LHC will **not** produce world-destroying black holes.
+
 ## Sample Answer 
 [(top)](#table-of-contents)
 

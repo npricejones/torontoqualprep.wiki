@@ -17,7 +17,7 @@ Why is nuclear fusion stable inside a main-sequence star? Under what conditions 
 
 ### Matt 'I don't do stars' Young
 
-30 second answer: Fusion is hard. If nuclear fusion rate increases (produces more energy), hot gas expands, cools, and thus the rate of nuclear fusion decreases.  Nuclear fusion rate decreases (produces less energy), hot gas compresses, heats, and thus the rate of nuclear fusion increases. Repeat ad infinitum (until we run out of things to fuse).
+30 second answer: Fusion is hard. If nuclear fusion rate increases (produces more energy), hot (ideal) gas expands, cools, and thus the rate of nuclear fusion decreases.  Nuclear fusion rate decreases (produces less energy), hot gas compresses, heats, and thus the rate of nuclear fusion increases. Repeat ad infinitum (until we run out of things to fuse).
 
 ## Sample Answer 
 [(top)](#table-of-contents)

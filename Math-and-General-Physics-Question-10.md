@@ -32,7 +32,7 @@ Charles / JD notes
 ### Anita
 Here is the derivation of why temperature decreases as the star expands due to an increase in the temperature:
 
-
+![](http://www.cita.utoronto.ca/~bahmanya/qual_images/equations.png)
 
 ## Sample Answer 
 [(top)](#table-of-contents)

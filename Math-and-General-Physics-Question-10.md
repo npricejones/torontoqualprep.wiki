@@ -25,7 +25,7 @@ Examples of unstable nuclear fusion:
 - Thin shell source: when the centre of a star becomes too cold for nuclear fusion, fusion continues in a shell around an inert core.  Expansion increases the temperature of the shell, resulting in thermal pulses (seen in the asymptotic giant branch)
 - Type 1a SNe: WD are degenerate, and so pressure does not increase with temperature. Since there is no cooling mechanism, a nuclear runaway can occur as the temperature continues to rise with fusion rates.
 
-Refs:
+Refs:  
 http://www.atnf.csiro.au/outreach/education/senior/astrophysics/stellarevolution_mainsequence.html  
 Charles / JD notes  
 

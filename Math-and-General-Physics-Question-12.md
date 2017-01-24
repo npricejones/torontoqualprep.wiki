@@ -37,7 +37,7 @@ This is where you list potential follow up questions and responses. All material
 [[Overview of degeneracy in astrophysics|http://jila.colorado.edu/~pja/astr3730/lecture17.pdf]]
 [[Derivation of degeneracy pressure|https://www.astro.umd.edu/~jph/A320_Degenerate_Pressure.pdf]]
 [[Boson degeneracy|http://www.phas.ubc.ca/~berciu/TEACHING/PHYS455/LECTURES/FILES/Bosons.pdf]]
-[[
+
 
 Add a link like this:
 `[[Text|URL]]`

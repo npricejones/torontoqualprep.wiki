@@ -23,10 +23,9 @@ FUN FACT: The CMB is the most precisely measured blackbody in nature.
 
 In the high-frequency limit (v>>v_max), the blackbody intensity decreases exponentially with frequency.  Long story short, a detector at room temperature will emit far more infra-red photons than X-ray photons.  Seeing as we are interested in astrophysical sources, any spuriously detected radiation from the detector (or telescope/lenses/electronics) itself is considered noise (BAD).  
 
-Plugging in a few quick numbers (http://www.spectralcalc.com/blackbody_calculator/blackbody.php):
-
-In the Far-IR (400um-700um), a detector at 300K emits 5.8-4 photons/s/m^2  
-In X-ray (0.1nm - 100nm), a detector at 300K emits 8.2e-181 photons/s/m^2  
+Plugging in a few quick numbers (http://www.spectralcalc.com/blackbody_calculator/blackbody.php):  
+- In the Far-IR (400um-700um), a detector at 300K emits 5.8-4 photons/s/m^2  
+- In X-ray (0.1nm - 100nm), a detector at 300K emits 8.2e-181 photons/s/m^2  
 (This is an extremely generous band for X-rays, which should be ~ 0.01nm - 10nm.  This underflows the online calculator)  
 
 It’s clear that for a detector at room temperature, there is a strong probability of many far-IR photons being emitted over the duration of an observation, while for X-ray the probability is near zero.

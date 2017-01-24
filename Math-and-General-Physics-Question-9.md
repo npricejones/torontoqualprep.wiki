@@ -52,6 +52,13 @@ Hence, the missing solar electron neutrinos are understood to have changed flavo
 
 This is where you list potential follow up questions and responses. All material referenced here should also be listed in [Reference Material](#reference-material).
 
+* How do we detect neutrinos?
+  * In a tank of heavy water (D<sub>2</sub>O), three deuteron–neutrino interactions can occur:
+  * 1. Charged current interaction (ν<sub>e</sub> + D(pn) → e + p + p), sensitive to ν<sub>e</sub> only
+  * 2. Neutral current interaction (ν<sub>_l_</sub> + D(pn) → ν<sub>_l_</sub> + p + n), sensitive to all three flavours equally
+  * 3. Elastic scattering via CC and NC interactions (ν<sub>_l_</sub> + _l_ → ν<sub>_l_</sub> + _l_), preferentially sensitive to ν<sub>e</sub> because it participates in both CC and NC, and CC has larger cross section
+  * Each of the above processes produces Čerenkov radiation (i.e., photons) which is picked up by a detector
+
 ## Reference Material 
 * Chapter 13 (Neutrinos and neutrino oscillations) of “Thomson, Mark. _Modern Particle Physics_. Cambridge, UK: Cambridge University Press, 2013.” available in the Physics Library, QC793.2 .T46 2013.
 

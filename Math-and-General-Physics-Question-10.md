@@ -26,8 +26,8 @@ Examples of unstable nuclear fusion:
 - Type 1a SNe: WD are degenerate, and so pressure does not increase with temperature. Since there is no cooling mechanism, a nuclear runaway can occur as the temperature continues to rise with fusion rates.
 
 Refs:
-http://www.atnf.csiro.au/outreach/education/senior/astrophysics/stellarevolution_mainsequence.html 
-Charles / JD notes
+http://www.atnf.csiro.au/outreach/education/senior/astrophysics/stellarevolution_mainsequence.html  
+Charles / JD notes  
 
 ## Sample Answer 
 [(top)](#table-of-contents)

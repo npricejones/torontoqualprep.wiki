@@ -34,6 +34,8 @@ Here is the derivation of why temperature decreases as the star expands due to a
 
 ![](http://www.cita.utoronto.ca/~bahmanya/qual_images/equations.png)
 
+The derivation above shows that as the temperature increases in a star with hydrostatic equilibrium and it expands, then it shrinks due to loss of energy and due to its contraction, its temperature decreases.
+
 ## Sample Answer 
 [(top)](#table-of-contents)
 

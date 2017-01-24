@@ -17,6 +17,19 @@ What was the solar neutrino problem and how was it resolved?
 
 This is where you put your responses to and notes on the question. Although it is recorded in the editing record, please also make a note of your name so people can ask you for clarification and follow up. All material referenced here should also be listed in [Reference Material](#reference-material).
 
+### Jason
+* Weak (“flavour”) and mass eigenstates are related by the 3 × 3 unitary Pontecorvo–Maki–Nakagawa–Sakata (PMNS) matrix,
+
+    ![1](http://mathurl.com/jnng6kc.png)
+
+* Neutrinos propagate as coherent linear superpositions of the mass eigenstates, for example
+
+    ![2](http://mathurl.com/zqggwzp.png)
+
+* Oscillation probabilities depend, among other things, on difference in masses Δ_m<sub>ij</sub>_ and propagation distance _L_. For example
+
+    ![3](http://mathurl.com/jcqmgow.png)
+
 ## Sample Answer 
 Nuclear fusion in the Sun produces roughly 2 × 10<sup>38</sup> electron neutrinos per second. Yet the detected flux in various experiments (e.g., Homestake, Super-Kamiokande, SNO) was consistently ~1/3 of what was expected, and became known as the solar neutrino problem.
 

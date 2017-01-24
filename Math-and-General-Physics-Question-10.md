@@ -36,6 +36,9 @@ Here is the derivation of why temperature decreases as the star expands due to a
 
 The derivation above shows that as the temperature increases in a star with hydrostatic equilibrium and it expands, then it shrinks due to loss of energy and due to its contraction, its temperature decreases.
 
+Examples of unstable nuclear fusion:
+- This can also occur when the nuclear fusion time-scale is faster than the dynamical time-scale which means that the system does not have enough time to go back to hydrostatic equilibrium, thus unstable fusion.
+
 ## Sample Answer 
 [(top)](#table-of-contents)
 

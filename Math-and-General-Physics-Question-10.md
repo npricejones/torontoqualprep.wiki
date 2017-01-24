@@ -29,6 +29,11 @@ Refs:
 http://www.atnf.csiro.au/outreach/education/senior/astrophysics/stellarevolution_mainsequence.html  
 Charles / JD notes  
 
+### Anita
+Here is the derivation of why temperature decreases as the star expands due to an increase in the temperature:
+
+
+
 ## Sample Answer 
 [(top)](#table-of-contents)
 

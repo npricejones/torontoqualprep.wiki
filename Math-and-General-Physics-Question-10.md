@@ -19,7 +19,7 @@ Why is nuclear fusion stable inside a main-sequence star? Under what conditions 
 
 30 second answer: Fusion is hard. If nuclear fusion rate increases (produces more energy), hot (ideal) gas expands, cools, and thus the rate of nuclear fusion decreases.  Nuclear fusion rate decreases (produces less energy), hot gas compresses, heats, and thus the rate of nuclear fusion increases. Repeat ad infinitum (until we run out of things to fuse).
 
-We can also consider the binding energy per nucleon.  Iron (Fe) is the most tightly bound nuclei (i.e. the smallest mass er nucleon), such that any nuclear reaction that brings the nucleus closer to this configuration will be exothermic;  fusion for lighter elements and fission for heavier elements.  
+We can also consider the binding energy per nucleon.  Iron (Fe) is the most tightly bound nuclei (i.e. the smallest mass er nucleon), such that any nuclear reaction that brings the nucleus closer to this configuration will be exothermic;  fusion for lighter elements and fission for heavier elements.  Not only does it require more energy to fuse heavier elements (achieved by more massive stars), we reach a point where fusion itself will no longer produce energy.
 
 http://www.atnf.csiro.au/outreach/education/senior/astrophysics/stellarevolution_mainsequence.html 
 

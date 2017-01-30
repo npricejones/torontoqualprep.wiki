@@ -31,6 +31,30 @@ In the above, the derived expression for the field of view (FOV) is
 
 where _N_ is the number of pixels, Δ_x_ is the pixel size, _f_/_#_ is the f-number (focal ratio), and _D_ is the diameter of the primary.
 
+### Jason
+
+Solution using **étendue**:
+
+* Étendue conservation implies that
+
+  ![2](http://mathurl.com/zzkt8z8.png)
+
+* Area of detector:  (_N_Δ_x_)<sup>2</sup>, area of primary:  π(_D_/2)<sup>2</sup>
+* Solid angle subtended by the primary as seen from the detector:  Ω(primary) = A(primary)/_r_<sup>2</sup>
+    * _r_ is the distance to the object, which in this case is the focal length _f_ = _f_/_#_ × _D_
+    * Equation is valid for small solid angles (or object is far away)
+* Solid angle subtended by the detector as seen from the primary:  Ω(detector) = Ω(FOV)
+    * Because angle of incidence = angle of reflection
+* Putting everything together:
+
+  ![3](http://mathurl.com/zhavoor.png)
+
+* This merely repeats that
+
+  ![4](http://mathurl.com/hxv99yk.png)
+
+**Answer:** (_D_ = 5 m) 106″, (_D_ = 10 m) 52″
+
 ## Sample Answer 
 [(top)](#table-of-contents)
 

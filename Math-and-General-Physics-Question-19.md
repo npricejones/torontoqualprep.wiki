@@ -64,7 +64,12 @@ Solution using **étendue**:
 This is where you list potential follow up questions and responses. All material referenced here should also be listed in [Reference Material](#reference-material).
 
 * What kind of telescopes has these parameters?
-   * Hale 5m telescope
+    * Hale 5-m telescope
+* What if we add an eyepiece (or a second mirror) to the system?
+
+  ![5](http://mathurl.com/gph9xkx.png)
+
+    * Magnification = _f_<sub>objective</sub>/_f_<sub>eyepiece</sub>
 
 ## Reference Material 
 [(top)](#table-of-contents)

@@ -15,7 +15,31 @@ Sketch and give the equations for each of the following distributions: 1. Gaussi
 ## Responses
 [(top)](#table-of-contents)
 
-This is where you put your responses to and notes on the question. Although it is recorded in the editing record, please also make a note of your name so people can ask you for clarification and follow up. All material referenced here should also be listed in [Reference Material](#reference-material).
+### Matt
+
+For the distribution equations, see the relevant wiki pages:  
+https://en.wikipedia.org/wiki/Normal_distribution  
+https://en.wikipedia.org/wiki/Poisson_distribution  
+https://en.wikipedia.org/wiki/Log-normal_distribution  
+
+Example in Astrophysics:  
+Gaussian Distribution:  
+- Common to assume we have a gaussian beam shape for mock-observations, when convolving simulated data with the telescope response.  
+- Approximate shape of many observables (eg. width of spectral lines)  
+- Distribution of noise in radio receivers  
+
+Poisson Distribution:  
+- Producing X-ray images of photon-count limited observations (and identifying their optical counterpart)  
+- Detector shot (photon) noise  
+
+Log-Normal Distribution:  
+- The size distribution of the maximum areas and the instantaneous distribution of areas of sunspot groups  
+- Certain models of the stellar initial mass function follow a log-normal distribution  
+
+http://www.roe.ac.uk/~ant/Teaching/Astronomical%20Stats/stats1.pdf  
+http://stat.ethz.ch/~stahel/lognormal/bioscience.pdf  
+http://www2.mps.mpg.de/dokumente/publikationen/solanki/j209.  
+https://arxiv.org/pdf/1503.00023.pdf  
 
 ## Sample Answer 
 [(top)](#table-of-contents)

@@ -21,10 +21,11 @@ This is where you put your responses to and notes on the question. Although it i
 * circular: x and y 90 degrees out of phase - comes from light traveling through optically thick material or many sheets of optically thin material - spinning dust grains provide orientation
 
 **Aside: CMB polarization**
-* B modes are source free
-* need vector field for B modes but not E modes (scalar field for those)
-* lambda CDM =>  no B modes
-* thus B modes should only be due to foreground dust
+* B-modes are source free
+* need tensor field for B-modes but not E-modes (scalar field for those)
+* no late-time cosmological source of tensor fields → no late-time B-modes
+* thus late-time B-modes should only be due to cosmological lensing and foreground dust
+* inflation can generate _primordial_ B-modes since it produces gravitational waves (tensor fluctuations)
 
 ## Sample Answer 
 [(top)](#table-of-contents)

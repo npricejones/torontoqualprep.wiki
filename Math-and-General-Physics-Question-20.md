@@ -22,7 +22,7 @@ https://en.wikipedia.org/wiki/Normal_distribution
 https://en.wikipedia.org/wiki/Poisson_distribution  
 https://en.wikipedia.org/wiki/Log-normal_distribution  
 
-Example in Astrophysics:  
+Examples in Astrophysics:  
 Gaussian Distribution:  
 - Common to assume we have a gaussian beam shape for mock-observations, when convolving simulated data with the telescope response.  
 - Approximate shape of many observables (eg. width of spectral lines)  

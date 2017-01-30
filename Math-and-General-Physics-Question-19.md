@@ -19,9 +19,17 @@ This is where you put your responses to and notes on the question. Although it i
 
 ### Natalie
 
+Simple solution using the **plate scale** (no étendue required):
+
 * 80 m focal length
 * plate scale 2.6″/mm
-* 40.96 mm detector → 106″ = 0.03°
+* 40.96 mm detector → **Answer**: 106″ = 0.03°
+
+In the above, the derived expression for the field of view (FOV) is
+
+  ![1](http://mathurl.com/hxv99yk.png)
+
+where _N_ is the number of pixels, Δ_x_ is the pixel size, _f_/_#_ is the f-number (focal ratio), and _D_ is the diameter of the primary.
 
 ## Sample Answer 
 [(top)](#table-of-contents)

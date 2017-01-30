@@ -17,9 +17,11 @@ What’s the field of view of a 2K × 2K CCD camera on a 5-m telescope with f/16
 
 This is where you put your responses to and notes on the question. Although it is recorded in the editing record, please also make a note of your name so people can ask you for clarification and follow up. All material referenced here should also be listed in [Reference Material](#reference-material).
 
+### Natalie
+
 * 80 m focal length
-* plate scale 2.8″/mm
-* 40 mm detector -> 104″ = 0.03°
+* plate scale 2.6″/mm
+* 40.96 mm detector -> 106″ = 0.03°
 
 ## Sample Answer 
 [(top)](#table-of-contents)

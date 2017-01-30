@@ -22,10 +22,11 @@ This is where you put your responses to and notes on the question. Although it i
 
 **Aside: CMB polarization**
 * B-modes are source free
-* need tensor field for B-modes but not E-modes (scalar field for those)
-* no late-time cosmological source of tensor fields → no late-time B-modes
-* thus late-time B-modes should only be due to cosmological lensing and foreground dust
-* inflation can generate _primordial_ B-modes since it produces gravitational waves (tensor fluctuations)
+* need vector or tensor field for B-modes but not E-modes (scalar field for those)
+  * vector modes decay very quickly and so are not relevant for cosmology
+* no late-time cosmological source of tensor fields → no _late-time_ B-modes
+* thus _late-time_ B-modes should only be due to cosmological lensing and foreground dust
+* inflation can generate _primordial_ B-modes since it produces gravitational waves (tensor fluctuations), though the inflaton itself (scalar fluctuations) does not
 
 ## Sample Answer 
 [(top)](#table-of-contents)

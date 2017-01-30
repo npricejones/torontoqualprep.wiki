@@ -10,7 +10,7 @@ This is a page for responses and reference material for the nineteenth question 
 ## Question
 [(top)](#table-of-contents)
 
-What's the field of view of a 2K x 2K CCD camera on a 5-m telescope with f/16 focal ratio. The pixel size is 20 micron. If you bring this to a 10-m telescope with the same focal ratio, what will be the field of view? Give your answer using the Etendue conservation rule.
+What’s the field of view of a 2K × 2K CCD camera on a 5-m telescope with f/16 focal ratio. The pixel size is 20 microns. If you bring this to a 10-m telescope with the same focal ratio, what will be the field of view? Give your answer using the étendue conservation rule.
 
 ## Responses
 [(top)](#table-of-contents)
@@ -18,8 +18,8 @@ What's the field of view of a 2K x 2K CCD camera on a 5-m telescope with f/16 fo
 This is where you put your responses to and notes on the question. Although it is recorded in the editing record, please also make a note of your name so people can ask you for clarification and follow up. All material referenced here should also be listed in [Reference Material](#reference-material).
 
 * 80 m focal length
-* plate scale 2.8 "/mm
-* 40 mm detector -> 104" = 0.03 degree
+* plate scale 2.8″/mm
+* 40 mm detector -> 104″ = 0.03°
 
 ## Sample Answer 
 [(top)](#table-of-contents)

@@ -24,7 +24,7 @@ where D is the telescope diameter, and $\Delta t$ is the integration time. Signa
 
 ![<telescopes>](<http://mathurl.com/ham5kyc.png>)
 
-This gives us ![<sqrt10>](<http://mathurl.com/jrdj8x7.png>) as the ratio of the SNR for telescope A vs telescope B. ![<sqrt10>] is greater than 1, so a larger-diameter telescope is preferred.
+This gives us ![<sqrt10>](<http://mathurl.com/jrdj8x7.png>) as the ratio of the SNR for telescope A vs telescope B. ![<sqrt10>](<http://mathurl.com/jrdj8x7.png>) is greater than 1, so a larger-diameter telescope is preferred.
 
 This is where you put your responses to and notes on the question. Although it is recorded in the editing record, please also make a note of your name so people can ask you for clarification and follow up. All material referenced here should also be listed in [Reference Material](#reference-material).
 

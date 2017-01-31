@@ -15,7 +15,17 @@ Suppose you do an imaging search for binaries for a sample of 50 stars, and that
 ## Responses
 [(top)](#table-of-contents)
 
-This is where you put your responses to and notes on the question. Although it is recorded in the editing record, please also make a note of your name so people can ask you for clarification and follow up. All material referenced here should also be listed in [Reference Material](#reference-material).
+### Matt
+
+Charles’ notes cover a straightforward approach to this question.
+
+We have a distribution of stars, for which we can infer a 40% binary fraction.  Given that the larger sample was found to have a 50% binary fraction, we can consider p(binary) = 0.5.
+
+Our random sampling of 50 stars can be considered n=50 independent Bernoulli trials, distributed according to the binomial (Zhu eq. 310).  We can then perform a hypothesis test as to whether both samplings come from different distributions, with the null hypothesis being that they come from the same distribution.
+
+This question then becomes, at what confidence level do we discard the null hypothesis (with 20 out of 50 stars being binaries)?
+
+Following Zhu eq. 311, we find p(i=<20) = 0.1013.  This excludes the null hypothesis by ~1.3 sigma (with 1 sigma being p(i=<i_c) = 0.158)
 
 ## Sample Answer 
 [(top)](#table-of-contents)

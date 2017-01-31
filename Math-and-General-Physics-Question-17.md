@@ -20,7 +20,7 @@ The count rate is thus ![<counts>](<http://mathurl.com/juethdt.png>). If it's so
 
 ![<photons>](<http://mathurl.com/jp2nvd6.png>)
 
-where D is the telescope diameter, and $\Delta t$ is the integration time. Signal to noise assuming no sky noise is ![<sqrtNoN>](<http://mathurl.com/zem7lu7.png>). 
+where _D_ is the telescope diameter, and ![<deltat>](<http://mathurl.com/yyp4u8q.png>) is the integration time. Signal to noise assuming no sky noise is ![<sqrtNoN>](<http://mathurl.com/zem7lu7.png>). 
 
 ![<telescopes>](<http://mathurl.com/ham5kyc.png>)
 

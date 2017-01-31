@@ -36,14 +36,18 @@ This is where you put your responses to and notes on the question. Although it i
 
 This is where you list potential follow up questions and responses. All material referenced here should also be listed in [Reference Material](#reference-material).
 
-Most general SNR equation:
+Most general SNR equation (Charles):
+
 ![<snrcharles>](<http://mathurl.com/zxvyxt8.png>)
 
 It may, however, also be (based on the linked CCD SNR doc)
+
 ![<snr2>](<http://mathurl.com/h2xvr55.png>)
 
-Here, $N_\text{pix}$ is the number of pixels subtended
+Here, $N_\text{pix}$ is the number of pixels subtended by the source
+
 $N_\text{sky}$ is the number of pixels used to measure the sky background
+
 $n_\text{sky}$ is the sky background per pixel. That's effectively the intensity of the sky divided by the number of pixels. Usually done with an annulus.
 
 $n_\text{dark}$ is dark current per pixel. Dark current is thermal electrons in the CCD (so-named because you get some current from the CCD even when it's dark and not illuminated).

@@ -33,7 +33,7 @@ Following Zhu eq. 311, we find p(i=<20) = 0.1013.  This excludes the null hypoth
 ## Follow Up Questions 
 [(top)](#table-of-contents)
 
-This is where you list potential follow up questions and responses. All material referenced here should also be listed in [Reference Material](#reference-material).
+Literally anything sampling-related.
 
 ## Reference Material 
 [(top)](#table-of-contents)

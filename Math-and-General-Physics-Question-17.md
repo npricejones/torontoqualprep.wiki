@@ -54,6 +54,7 @@ $n_\text{dark}$ is dark current per pixel. Dark current is thermal electrons in 
 
 $n_\text{read}$ is the readout noise per pixel. That's noise in the signal processing part of the instrument, and isn't Poisson-distributed, thus going as $n^2$. 
 
+* Throughput? (i.e. time to get a certain SNR)
 
 ## Reference Material 
 [(top)](#table-of-contents)

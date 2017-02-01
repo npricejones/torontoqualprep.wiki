@@ -15,6 +15,10 @@ Suppose you measure the brightness of a star ten times (in a regime where source
 ## Responses
 [(top)](#table-of-contents)
 
+###Natalie
+
+[[PDF Response|https://github.com/NatalieP-J/torontoqualprep/blob/master/answers/price-jones/quals_mgp_q22.pdf]]
+
 This is where you put your responses to and notes on the question. Although it is recorded in the editing record, please also make a note of your name so people can ask you for clarification and follow up. All material referenced here should also be listed in [Reference Material](#reference-material).
 
 ## Sample Answer 
@@ -27,6 +31,8 @@ This is where you list potential follow up questions and responses. All material
 
 ## Reference Material 
 [(top)](#table-of-contents)
+
+[[Data Analysis Recipes|https://arxiv.org/abs/1008.4686]]
 
 Add a link like this:
 `[[Text|URL]]`

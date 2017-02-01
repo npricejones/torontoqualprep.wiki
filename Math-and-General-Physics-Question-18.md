@@ -28,6 +28,9 @@ This is where you put your responses to and notes on the question. Although it i
 * thus _late-time_ B-modes should only be due to cosmological lensing and foreground dust
 * inflation can generate _primordial_ B-modes since it produces gravitational waves (tensor fluctuations), though the inflaton itself (scalar fluctuations) does not
 
+###Natalie
+[[PDF Response | https://github.com/NatalieP-J/torontoqualprep/blob/master/answers/price-jones/quals_mgp_q18.pdf]]
+
 ## Sample Answer 
 [(top)](#table-of-contents)
 
@@ -38,6 +41,8 @@ This is where you list potential follow up questions and responses. All material
 
 ## Reference Material 
 [(top)](#table-of-contents)
+
+[[Stack Exchange question about E-,B- modes|http://physics.stackexchange.com/questions/104025/what-do-the-names-e-mode-and-b-mode-mean-where-do-they-come-from]]
 
 Add a link like this:
 `[[Text|URL]]`

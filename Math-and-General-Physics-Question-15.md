@@ -28,6 +28,10 @@ This is where you list potential follow up questions and responses. All material
 ## Reference Material 
 [(top)](#table-of-contents)
 
+[[Gamma Ray Detectors|https://www.physics.rutgers.edu/grad/506/detectors-00326398.pdf]]
+[[IR Detectors|http://antonirogalski.com/wp-content/uploads/2011/12/Infrared-detectors-an-overview1.pdf]]
+
+
 Add a link like this:
 `[[Text|URL]]`
 

@@ -35,9 +35,8 @@ In the Far-IR (400-700um), a detector at 63K emits 1.4e-117 photons/s/m^2
 
 Our cryogenically cooled far-IR detector now has close to zero probability of emitting a photon in the observation band.
 
-
-Refs:
-https://en.wikipedia.org/wiki/Black-body_radiation
+### Natalie
+[[PDF Response|https://github.com/NatalieP-J/torontoqualprep/blob/master/answers/price-jones/quals_mgp_q16.pdf]]
 
 ## Sample Answer 
 [(top)](#table-of-contents)
@@ -49,6 +48,8 @@ This is where you list potential follow up questions and responses. All material
 
 ## Reference Material 
 [(top)](#table-of-contents)
+
+[[Wikipedia on Blackbody Radiation|https://en.wikipedia.org/wiki/Black-body_radiation]]
 
 Add a link like this:
 `[[Text|URL]]`

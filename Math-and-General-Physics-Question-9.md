@@ -30,6 +30,10 @@ This is where you put your responses to and notes on the question. Although it i
 
     ![3](http://mathurl.com/jcqmgow.png)
 
+### Natalie
+
+[[PDF Response|https://github.com/NatalieP-J/torontoqualprep/blob/master/answers/price-jones/quals_mgp_q9.pdf]]
+
 ## Sample Answer 
 Nuclear fusion in the Sun produces roughly 2 × 10<sup>38</sup> electron neutrinos per second. Yet the detected flux in various experiments (e.g., Homestake, Super-Kamiokande, SNO) was consistently ~1/3 of what was expected, and became known as the solar neutrino problem.
 
@@ -60,9 +64,12 @@ This is where you list potential follow up questions and responses. All material
   * Each of the above processes produces Čerenkov radiation (i.e., photons) which is picked up by a detector
 
 ## Reference Material 
+[(top)](#table-of-contents)
 * Chapter 13 (Neutrinos and neutrino oscillations) of “Thomson, Mark. _Modern Particle Physics_. Cambridge, UK: Cambridge University Press, 2013.” available in the Physics Library, QC793.2 .T46 2013.
 
-[(top)](#table-of-contents)
+* [[Solar Neutrinos, Bahcall| https://www.sns.ias.edu/~jnb/Papers/Popular/Wiley/paper.pdf]]
+
+* [[Lecture on Solar Neutrinos | http://jila.colorado.edu/~pja/astr3730/lecture21.pdf]]
 
 Add a link like this:
 `[[Text|URL]]`

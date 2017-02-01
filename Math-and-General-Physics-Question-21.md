@@ -28,7 +28,7 @@ This is where you list potential follow up questions and responses. All material
 ## Reference Material 
 [(top)](#table-of-contents)
 
-[[http://iopscience.iop.org/article/10.1086/677655]]
+Paper with basics of flux calibration: [[http://iopscience.iop.org/article/10.1086/677655]]
 
 Add a link like this:
 `[[Text|URL]]`

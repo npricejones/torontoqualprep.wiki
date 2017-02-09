@@ -33,6 +33,11 @@ This is where you list potential follow up questions and responses. All material
 * [[GR Math|http://star-www.st-and.ac.uk/~hz4/gr/HeavensGR.pdf]]
 * [[More lensing Math|http://www.pa.msu.edu/~abdo/GravitationalLensing.pdf]]
 
+Reference for calculating the deflection angle of light (double the Newtonian angle):
+* [[http://home.fnal.gov/~syphers/Education/Notes/lightbend.pdf]]  (This method uses the Schwarzchild metric plus change of variables plus Huygen's principle which is less work than calculating the deflection from PPN metric for null geodesic.)
+* [[http://redshift.vif.com/JournalFiles/V15NO3PDF/V15N3BU2.pdf]]  (extra ref to supplement above)
+* [[http://mathpages.com/rr/s8-09/8-09.htm]]  (extra ref to supplement above)
+
 Add a link like this:
 `[[Text|URL]]`
 

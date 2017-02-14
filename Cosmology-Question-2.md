@@ -15,10 +15,32 @@ The universe is said to be "flat" or close to flat. What are the properties of a
 ## Responses
 [(top)](#table-of-contents)
 
-* A flat universe has no curvature.
-* If flat, the energy density of the universe must be (extremely) close to the critical density.
-* The first acoustic peak in the CMB power spectrum constrains the flatness of the Universe.  We know how density perturbations evolve in the primordial plasma, and the angular size of the fundamental mode on the sky is highly dependent on curvature.
-* (Matt)
+### Matt
+
+**Properties of a flat universe:**
+
+A flat universe has no curvature, positive or negative.  In this limit, we can approximate space using euclidean geometry (outside of large gravitational potentials).  
+
+In order to satisfy the Friedmann equation, the average density of a flat universe (on ~100Mpc scales or larger) must be equal to (or close to) the critical density (where p=3H^2/8piG).  The energy density of curvature (which scales as a^-2 where a is the scale factor), is given by Omega_k = 1 - Omega_0.
+
+A perfectly flat universe is infinite in size, with Omega_0 = 1 (where Omega_0 is the average energy density divided by the critical density).  An open (also infinite) universe has Omega_0 < 1, while a closed (finite) universe has Omega_0 > 1.
+
+The universe cannot change its shape, a flat universe will remain a flat universe.  However, being ‘close to’ flat is unstable, as total energy density will diverge from the critical density.  Seeing as the universe in incredibly flat today, it follows that the universe was flatter in the past (see: the flatness problem).  This invokes a fine-tuning problem, which can be addressed by inflation (exponential expansion ‘flattens’ out the universe), flattening the universe to 1 part in 10^62.
+
+
+**Evidence for a flat universe:**
+
+The angular scale of CMB fluctuations on the sky is strongly dependent on the geometry of the universe.  A closed universe will shift the CMB power spectrum peaks to lower multipoles (larger angular size) while an open universe will shift the peaks to higher multipoles (smaller angular size).  Experiments such as WMAP, Planck, and Boomerang have mapped to the peaks with high precision, confirming the universe is flat to within 0.4%.
+
+Another probe of Omega_0 is the frequency of Type-Ia supernovas at different distances from Earth.  As a standardisable candle, they allow us to map distance to redshift, providing a measure of the rate at which the universe has been expanding at different points in history.  Since the expansion rate evolves differently over time in cosmologies with different total densities, Omega_0 can be inferred from the supernovae data.
+
+Combining CMB data from WMAP and SN data from SDSS, we can constrain Omega_0 to be 1 within 1%.
+
+
+http://astronomy.swin.edu.au/cosmos/C/Critical+Density  
+http://space.mit.edu/home/tegmark/cmb/movies.html (see curvature)  
+https://en.wikipedia.org/wiki/Shape_of_the_universe  
+https://en.wikipedia.org/wiki/Flatness_problem  
 
 * Round 1 of answers - Natalie
     * [[Behaviour of CMB and matter power spectra with changing parameters|http://space.mit.edu/home/tegmark/cmb/movies.html]] from work done in [[Tegmark et al 2000|http://arxiv.org/abs/astro-ph/0008167]]

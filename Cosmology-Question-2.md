@@ -10,7 +10,7 @@ This is a page for responses and reference material for the second question in t
 ## Question
 [(top)](#table-of-contents)
 
-The universe is said to be "flat" or close to flat. What are the properties of a flat universe and what evidence do we have for it?
+The universe is said to be “flat” or close to flat. What are the properties of a flat universe and what evidence do we have for it?
 
 ## Responses
 [(top)](#table-of-contents)
@@ -21,20 +21,20 @@ The universe is said to be "flat" or close to flat. What are the properties of a
 
 A flat universe has no curvature, positive or negative.  In this limit, we can approximate space using euclidean geometry (outside of large gravitational potentials).  
 
-In order to satisfy the Friedmann equation, the average density of a flat universe (on ~100Mpc scales or larger) must be equal to (or close to) the critical density (where p=3H^2/8piG).  The energy density of curvature (which scales as a^-2 where a is the scale factor), is given by Omega_k = 1 - Omega_0.
+In order to satisfy the Friedmann equation, the average density of a flat universe (on ~100Mpc scales or larger) must be equal to (or close to) the critical density (where _ρ_<sub>crit</sub> = 3 _H_<sup>2</sup>/8π_G_).  The energy density of curvature (which scales as _a_<sup>−2</sup> where _a_ is the scale factor), is given by Ω<sub>_k_</sub> = 1 − Ω<sub>0</sub>.
 
-A perfectly flat universe is infinite in size, with Omega_0 = 1 (where Omega_0 is the average energy density divided by the critical density).  An open (also infinite) universe has Omega_0 < 1, while a closed (finite) universe has Omega_0 > 1.
+A perfectly flat universe is infinite in size, with Ω<sub>0</sub> = 1 (where Ω<sub>0</sub> is the average energy density divided by the critical density).  An open (also infinite) universe has Ω<sub>0</sub> < 1, while a closed (finite) universe has Ω<sub>0</sub> > 1.
 
-The universe cannot change its shape, a flat universe will remain a flat universe.  However, being ‘close to’ flat is unstable, as total energy density will diverge from the critical density.  Seeing as the universe in incredibly flat today, it follows that the universe was flatter in the past (see: the flatness problem).  This invokes a fine-tuning problem, which can be addressed by inflation (exponential expansion ‘flattens’ out the universe), flattening the universe to 1 part in 10^62.
+The universe cannot change its shape, a flat universe will remain a flat universe.  However, being ‘close to’ flat is unstable, as total energy density will diverge from the critical density.  Seeing as the universe in incredibly flat today, it follows that the universe was flatter in the past (see: the flatness problem).  This invokes a fine-tuning problem, which can be addressed by inflation (exponential expansion ‘flattens’ out the universe), flattening the universe to 1 part in 10<sup>62</sup>.
 
 
 **Evidence for a flat universe:**
 
 The angular scale of CMB fluctuations on the sky is strongly dependent on the geometry of the universe.  A closed universe will shift the CMB power spectrum peaks to lower multipoles (larger angular size) while an open universe will shift the peaks to higher multipoles (smaller angular size).  Experiments such as WMAP, Planck, and Boomerang have mapped to the peaks with high precision, confirming the universe is flat to within 0.4%.
 
-Another probe of Omega_0 is the frequency of Type-Ia supernovas at different distances from Earth.  As a standardisable candle, they allow us to map distance to redshift, providing a measure of the rate at which the universe has been expanding at different points in history.  Since the expansion rate evolves differently over time in cosmologies with different total densities, Omega_0 can be inferred from the supernovae data.
+Another probe of Ω<sub>0</sub> is the frequency of Type-Ia supernovas at different distances from Earth.  As a standardisable candle, they allow us to map distance to redshift, providing a measure of the rate at which the universe has been expanding at different points in history.  Since the expansion rate evolves differently over time in cosmologies with different total densities, Ω<sub>0</sub> can be inferred from the supernovae data.
 
-Combining CMB data from WMAP and SN data from SDSS, we can constrain Omega_0 to be 1 within 1%.
+Combining CMB data from WMAP and SN data from SDSS, we can constrain Ω<sub>0</sub> to be 1 within 1%.
 
 
 http://astronomy.swin.edu.au/cosmos/C/Critical+Density  

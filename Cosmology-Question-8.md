@@ -15,7 +15,11 @@ Explain how Supernovae (SNe of Type Ia in particular) are used in measurements o
 ## Responses
 [(top)](#table-of-contents)
 
-This is where you put your responses to and notes on the question. Although it is recorded in the editing record, please also make a note of your name so people can ask you for clarification and follow up. All material referenced here should also be listed in [Reference Material](#reference-material).
+### Matt
+
+Will expand on this later; Type-1a supernovae are standardisable candles, allowing us to calculate their luminosity distances far more accurately than other objects.  Coupled with redshift, this allows us to map the expansion history of the universe (dL vs z), which is strongly tied to the matter energy density and dark energy density in the late universe.
+
+https://ned.ipac.caltech.edu/level5/Carroll2/Carroll3_1.html
 
 ## Sample Answer 
 [(top)](#table-of-contents)

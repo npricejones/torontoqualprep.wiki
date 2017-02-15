@@ -21,7 +21,7 @@ This is where you put your responses to and notes on the question. Although it i
 **Tired light:** cosmological redshift is explained by invoking some unknown mechanism whereby photons lose energy over time
 
 Cannot explain:
-* Photons cannot lose energy without changing momentum, which leads to blurring of distant objects
+* Photons cannot lose energy without changing momentum, which should lead to blurring of distant objects (not observed)
 * Observed distant supernovae take longer to decay (suggesting time dilation)
 * Observed surface brightness of distant galaxies drop as (1 + _z_)<sup>−4</sup> (Tolman effect)
 * Observed CMB photons form a blackbody

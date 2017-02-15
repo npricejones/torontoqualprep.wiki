@@ -15,15 +15,23 @@ Outline the development of the Cold Dark matter spectrum of density fluctuations
 ## Responses
 [(top)](#table-of-contents)
 
-This is where you put your responses to and notes on the question. Although it is recorded in the editing record, please also make a note of your name so people can ask you for clarification and follow up. All material referenced here should also be listed in [Reference Material](#reference-material).
+IAN
 
+CDM is not coupled to anything in the early universe and remains frozen out through its evolution. After inflation, small perturbations in space are seeded as regions of over-densities and under-densities. The baryonic matter in the perturbations will evolve to collapse further into over-dense regions and recede from under-densities, while the CDM remains concentrated at the centre of the over-density and gradually diffuses outward.
+
+After recombination, the CDM and baryonic matter will interact gravitationally and gradually the baryonic matter will fall into the CDM over-density at the centre of the perturbation while the CDM falls into the baryonic over-density further from the centre.
+
+This link has a small animation that demonstrates how CDM evolves from the early universe to today.
+
+http://adh-sj.info/bao_cmb.php
+ 
 ## Sample Answer 
 [(top)](#table-of-contents)
 
 ## Follow Up Questions 
 [(top)](#table-of-contents)
 
-This is where you list potential follow up questions and responses. All material referenced here should also be listed in [Reference Material](#reference-material).
+Q:Why does CDM not couple to the system? A: We do not have a quantum theory for gravity and the era where CDM first began its evolution is described using quantum mechanics.
 
 ## Reference Material 
 [(top)](#table-of-contents)

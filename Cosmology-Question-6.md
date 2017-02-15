@@ -15,7 +15,13 @@ Sketch a graph of recession speed vs. distance for galaxies out to and beyond Hu
 ## Responses
 [(top)](#table-of-contents)
 
-This is where you put your responses to and notes on the question. Although it is recorded in the editing record, please also make a note of your name so people can ask you for clarification and follow up. All material referenced here should also be listed in [Reference Material](#reference-material).
+Below is a graph of how the luminosity distance changes with redshift.
+
+![](http://supernova.lbl.gov/union/figures/Union2.1_Hubble_slide.png)
+
+The graph below is the log of the previous plot. It shows the linear relationship between distance and recessional velocity for low values of redshift and eventually curves up where the expansion of the universe begins to accelerate.
+
+![](http://crab0.astr.nthu.edu.tw/~hchang/ga2/f2804-SNIaexpand.JPG)
 
 ## Sample Answer 
 [(top)](#table-of-contents)

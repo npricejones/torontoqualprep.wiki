@@ -28,7 +28,7 @@ This is where you list potential follow up questions and responses. All material
 ## Reference Material 
 [(top)](#table-of-contents)
 
-An exact example of the spectra can be found in "Galaxies in the Universe; An Introduction" by Sparke and Gallagher:  [[http://staff.on.br/etelles/lectures/Galaxies_in_the_Universe__An_Introduction.pdf]]
+An exact example of the spectra can be found in "[[Galaxies in the Universe; An Introduction|http://staff.on.br/etelles/lectures/Galaxies_in_the_Universe__An_Introduction.pdf]]"  by Sparke and Gallagher, *Figure 6.18*.
 
 Add a link like this:
 `[[Text|URL]]`

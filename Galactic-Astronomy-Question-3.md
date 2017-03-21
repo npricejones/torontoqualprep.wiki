@@ -15,9 +15,21 @@ Every now and then a supernova explosion occurs within 3 pc of Earth. Estimate h
 ## Responses
 [(top)](#table-of-contents)
 
-This is where you put your responses to and notes on the question. Although it is recorded in the editing record, please also make a note of your name so people can ask you for clarification and follow up. All material referenced here should also be listed in [Reference Material](#reference-material).
+We need to estimate the supernova rate for the Milky Way. We note that stars between 8 and 50 solar masses undergo core-collapse supernovae at end-of-life. For steady-state star formation, the death rate is approximately the birth rate, so we can turn to the Initial Mass Function. A simple one to use is the Salpeter IMF (appropriate for stars more massive than the sun):
 
-## Sample Answer 
+![<eq1>](<http://mathurl.com/mvcrmq3.png>)
+
+The fraction of stars formed between 8 and 50 solar masses then is 
+
+![<eq2>](<http://mathurl.com/kv6e3cp.png>).
+
+Evaluating this for the IMF given, we find that 1/143 stars form with 8--50 solar masses.
+
+We should also however include Type 1a supernovae. For this, we need white dwarfs in binary systems. 2/3 of stars form in binary systems, so if we only consider stars of 2 solar masses and above (this is not necessarily a reasonable thing) we have
+
+![<eq3>](<http://mathurl.com/lwdbavp.png>).
+
+If we evaluate this with the Salpeter IMF, we find that 1/36 stars will form in binaries and evolve into white dwarfs. If say 10% of these binaries are close enough to undergo supernovae during the Sun's lifetime, then the fraction is 1/360, or 0.4/143. So if we form 102 solar masses worth of stellar material, we'll get one supernova. ## Sample Answer 
 [(top)](#table-of-contents)
 
 ## Follow Up Questions 

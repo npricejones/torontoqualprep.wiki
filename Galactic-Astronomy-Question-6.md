@@ -15,7 +15,7 @@ The ISM mainly consists of hydrogen and helium which are very poor coolants. How
 ## Responses
 [(top)](#table-of-contents)
 
-This is where you put your responses to and notes on the question. Although it is recorded in the editing record, please also make a note of your name so people can ask you for clarification and follow up. All material referenced here should also be listed in [Reference Material](#reference-material).
+See question 5.
 
 ## Sample Answer 
 [(top)](#table-of-contents)

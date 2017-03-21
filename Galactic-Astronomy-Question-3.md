@@ -19,7 +19,7 @@ We need to estimate the supernova rate for the Milky Way. We note that stars bet
 
 ![<eq1>](<http://mathurl.com/mvcrmq3.png>)
 
-The fraction of stars formed between 8 and 50 solar masses then is 
+Alpha is typically parameterized to -2.35. The fraction of stars formed between 8 and 50 solar masses then is 
 
 ![<eq2>](<http://mathurl.com/kv6e3cp.png>).
 
@@ -29,7 +29,10 @@ We should also however include Type 1a supernovae. For this, we need white dwarf
 
 ![<eq3>](<http://mathurl.com/lwdbavp.png>).
 
-If we evaluate this with the Salpeter IMF, we find that 1/36 stars will form in binaries and evolve into white dwarfs. If say 10% of these binaries are close enough to undergo supernovae during the Sun's lifetime, then the fraction is 1/360, or 0.4/143. So if we form 102 solar masses worth of stellar material, we'll get one supernova. ## Sample Answer 
+If we evaluate this with the Salpeter IMF, we find that 1/36 stars will form in binaries and evolve into white dwarfs. If say 10% of these binaries are close enough to undergo supernovae during the Sun's lifetime, then the fraction is 1/360, or 0.4/143. So if we form 102 solar masses worth of stellar material, we'll get one supernova. 
+
+If we approximate a star formation rate for the Milky Way by dividing the total stellar mass by its lifetime (good 1st-order approximation), and then normalizing to a 3pc-wide spherical volume, we find a SFR of 5*10^-10 solar masses per year. Therefore, it would take 200 billion years to form 102 solar masses of material in the solar neighborhood. The odds of a supernova going off in our neighborhood during the sun's 10 Gyr lifetime are therefore about 5%. You can sleep easy at night.
+
 [(top)](#table-of-contents)
 
 ## Follow Up Questions 

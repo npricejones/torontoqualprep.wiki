@@ -22,6 +22,10 @@ This is where you put your responses to and notes on the question. Although it i
     * also the only way to radiate energy away during collapse so that collapse can continue and get dense enough for star formation
     * collapse of gas cloud -> cloud becomes opaque to its own radiation -> trapped radiation heats dust -> dust reradiates in infrared where cloud is opaque -> collapse slows -> first hydrostatic core forms -> temperature increases -> gas falls in to core -> shocks occur -> temperature increases -> hydrogen ignition
 
+Adiv:
+
+![](http://i.imgur.com/2YVcyiP.jpg)
+
 ## Sample Answer 
 [(top)](#table-of-contents)
 

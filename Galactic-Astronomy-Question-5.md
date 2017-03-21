@@ -32,7 +32,7 @@ Adiv:
 * CO and H2 can cool efficiently at temperatures below 10,000 K (CO dominates). 
 * [C II] and [O I] lines are efficient coolants from 100-10^4 K.  
 * Dust heats up and re-emits as a blackbody in the FIR, which the cloud is transparent to, while the other coolants re-emit at wavelengths that the cloud is opaque to.
-* * This is described by Mie theory.
+* * This is described by Mie theory: the scattering cross-section of a spherical grain is 0 for wavelengths much less than the radius, scales as a^3/lambda for lambda ~ a, and as a^2 for wavelengths much smaller than a.
 
 ## Sample Answer 
 [(top)](#table-of-contents)

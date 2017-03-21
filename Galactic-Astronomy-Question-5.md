@@ -26,6 +26,14 @@ Adiv:
 
 ![](http://i.imgur.com/2YVcyiP.jpg)
 
+* Hydrogen is only an efficient coolant down to 10,000 K (Lyman alpha transition at 10.2 eV). Helium is even worse at cooling.
+* Dust grains catalyze the formation of H2.
+* * Dust grains are cold (20 K), and so thermal fluctuations can't knock H atoms off the grain--allowing H2 formation exothermically on the surface.
+* CO and H2 can cool efficiently at temperatures below 10,000 K (CO dominates). 
+* [C II] and [O I] lines are efficient coolants from 100-10^4 K.  
+* Dust heats up and re-emits as a blackbody in the FIR, which the cloud is transparent to, while the other coolants re-emit at wavelengths that the cloud is opaque to.
+* * This is described by Mie theory.
+
 ## Sample Answer 
 [(top)](#table-of-contents)
 

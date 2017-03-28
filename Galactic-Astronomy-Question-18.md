@@ -15,6 +15,8 @@ How can you determine the temperature of HII regions?
 ## Responses
 [(top)](#table-of-contents)
 
+HII is singly-ionized Hydrogen, H+.
+
 From Charles's notes:
 
 3 primary methods:

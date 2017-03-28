@@ -84,9 +84,12 @@ Dielectric recombination:
 	recombination lines is temperature-sensitive.
 		
 * Useful line ratios (coll/recomb):
-			* * CIII 2297/CIV 1549
-			* * OII 4705/OIII] 1665
-			* * CII 4267/CIII] 1909
+
+			** CIII 2297/CIV 1549
+
+			** OII 4705/OIII] 1665
+
+			** CII 4267/CIII] 1909
 
 
 Can use similar techniques for the rest of the ISM, but

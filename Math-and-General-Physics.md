@@ -66,12 +66,12 @@ Define and describe the ‘diffraction limit’ of a telescope. List at least th
 #### [[Question 4|Math and General Physics Question 4]]
 [(top)](#table-of-contents)
 
-What’s the minimum mass of a black hole you could survive a fall through the event horizon without being ripped to shreds? Why would you be ripped to shreds for smaller black holes?
+What’s the minimum mass of a black hole you could survive a fall through the event horizon without being ripped to shreds? Why would you be ripped to shreds for smaller black holes?  
 
 #### [[Question 5|Math and General Physics Question 5]]
 [(top)](#table-of-contents)
 
-Let’s say the LHC produces microscopic black holes in their high energy proton–anti-proton collisions. What will happen to them? Will they destroy the Earth?
+Before the LHC came online there were claims it would produce microscopic black holes in their high energy proton-anti-proton collisions that might destroy the Earth? Was this a legitimate concern? Why or why not?
 
 #### [[Question 6|Math and General Physics Question 6]]
 [(top)](#table-of-contents)

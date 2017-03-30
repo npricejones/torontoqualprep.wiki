@@ -9,7 +9,7 @@ This is a section for Math and General Physics questions.
         * [Question 2](#question-2)
         * [Question 3](#question-3)
         * [Question 4](#question-4)
-        * [Question 5](#question-5)
+        * [**Question 5**](#question-5)
         * [Question 6](#question-6)
         * [Question 7](#question-7)
         * [Question 8](#question-8)
@@ -26,7 +26,7 @@ This is a section for Math and General Physics questions.
         * [Question 19](#question-19)
         * [Question 20](#question-20)
         * [Question 21](#question-21)
-        * [Question 22](#question-22)
+        * [**Question 22**](#question-22)
         * [Question 23](#question-23)
 
 

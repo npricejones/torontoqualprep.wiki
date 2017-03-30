@@ -10,7 +10,7 @@ This is a page for responses and reference material for the fifth question in th
 ## Question
 [(top)](#table-of-contents)
 
-Let's say the LHC produces microscopic black holes in their high energy proton-anti-proton collisions? What will happen to them? Will they destroy the Earth?
+Before the LHC came online there were claims it would produce microscopic black holes in their high energy proton-anti-proton collisions that might destroy the Earth? Was this a legitimate concern? Why or why not?
 
 ## Responses
 [(top)](#table-of-contents)

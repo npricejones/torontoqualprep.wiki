@@ -10,7 +10,7 @@ This is a page for responses and reference material for the fourth question in t
 ## Question
 [(top)](#table-of-contents)
 
-State and explain three key pieces of evidence for the Big Bang theory of the origin of the Universe.
+State and explain three key pieces of evidence for a Big Bang origin for the observable Universe.
 
 ## Responses
 [(top)](#table-of-contents)

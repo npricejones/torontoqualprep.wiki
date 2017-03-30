@@ -17,6 +17,41 @@ How many stars does one expect to find within 100 pc of the Sun? If all stars ar
 
 This is where you put your responses to and notes on the question. Although it is recorded in the editing record, please also make a note of your name so people can ask you for clarification and follow up. All material referenced here should also be listed in [Reference Material](#reference-material).
 
+### Jason (summary of Charles’ solution)
+#### Stars within 100 pc of Sun
+* Milky Way contains _N_<sub>MW</sub> = 10<sup>11</sup> stars, assume uniformly distributed
+* Use _R_<sub>disk</sub> = 10 kpc, _h_<sub>disk</sub> = 1 kpc for simplicity
+* Number of stars within radius _r_ (**N.B.:** must have _r_ < _h_/2):
+
+    ![1](<http://mathurl.com/n4byem4.png>)
+
+* _N_(100 pc) ~ 10<sup>6</sup> stars, or ~ 1 star/pc<sup>3</sup>
+
+#### Fraction that is B-type or earlier
+* i.e., O- and B-types; _M_<sub>OB</sub> > ~3 _M_<sub>Sun</sub> (Carroll and Ostlie, Appendix G)
+* Fraction of O- and B-types:
+
+    ![2](<http://mathurl.com/lgl6czh.png>)
+
+* Denominator must be split into two terms – we don’t care about the high-mass stars that have already died:
+
+    ![3](<http://mathurl.com/lb5bhzs.png>)
+
+* Because star formation in MW is ongoing, use **stellar birthrate function** (Carroll and Ostlie, pg 1018)
+
+    ![4](<http://mathurl.com/kl9hg6m.png>)
+
+  * _m_<sub>B</sub> = 3 is the lowest mass of a B-type star (_m_ = _M_/_M_<sub>Sun</sub>)
+  * _m<sub>c</sub>_ ~ 1 is the maximum mass a star that formed with the MW could have, and still be alive (i.e., still on the main sequence) today; estimate that the MW is ~10 Gyr old, and the lifespan of the Sun is also ~10 Gyr
+  * SFR(_t_) is the **star formation rate**
+  * ϴ(_t_, _m_) is a step function accounting for stellar deaths
+  * the integral in _t_ is over the life of the Milky way
+  * we only take stars 0.1 < _m_ < 100
+
+* If SFR is assumed constant throughout _t_, then it cancels out. Performing the integral in _t_:
+
+  ![5](<http://mathurl.com/mky38pw.png>)
+
 ## Sample Answer 
 [(top)](#table-of-contents)
 

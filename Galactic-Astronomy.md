@@ -23,6 +23,7 @@ This is a section for Galactic Astronomy questions.
         * [Question 16](#question-16)
         * [Question 17](#question-17)
         * [Question 18](#question-18)
+        * [**Question 19**](#question-19)
 
 ## Reference Material
 [(top)](#table-of-contents)
@@ -130,5 +131,10 @@ Characterize the stellar populations in the following regions: i) the Galactic b
 [(top)](#table-of-contents)
 
 How can you determine the temperature of HII regions?
+
+#### [[Question 19|Galactic Astronomy Question 19]]
+[(top)](#table-of-contents)
+
+What is the G-dwarf problem in the solar neighbourhood
 
 

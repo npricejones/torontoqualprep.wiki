@@ -23,7 +23,7 @@ This is where you put your responses to and notes on the question. Although it i
 * Use _R_<sub>disk</sub> = 10 kpc, _h_<sub>disk</sub> = 1 kpc for simplicity
 * Number of stars within radius _r_ (**N.B.:** must have _r_ < _h_/2):
 
-    ![1](<http://mathurl.com/n4byem4.png>)
+    ![1](<http://mathurl.com/lq7hl5e.png>)
 
 * _N_(100 pc) ~ 10<sup>6</sup> stars, or ~ 1 star/pc<sup>3</sup>
 

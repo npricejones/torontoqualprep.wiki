@@ -43,6 +43,7 @@ This is where you put your responses to and notes on the question. Although it i
 
   * _m_<sub>B</sub> = 3 is the lowest mass of a B-type star (_m_ = _M_/_M_<sub>Sun</sub>)
   * _m<sub>c</sub>_ ~ 1 is the maximum mass a star that formed with the MW could have, and still be alive (i.e., still on the main sequence) today; estimate that the MW is ~10 Gyr old, and the lifespan of the Sun is also ~10 Gyr
+  * _ξ_(m) is the **initial mass function** (IMF)
   * SFR(_t_) is the **star formation rate**
   * ϴ(_t_, _m_) is a step function accounting for stellar deaths
   * the integral in _t_ is over the life of the Milky way
@@ -51,6 +52,20 @@ This is where you put your responses to and notes on the question. Although it i
 * If SFR is assumed constant throughout _t_, then it cancels out. Performing the integral in _t_:
 
   ![5](<http://mathurl.com/mky38pw.png>)
+
+* Estimate the lifetime of stars (i.e., time spent on main sequence):
+
+  ![6](<http://mathurl.com/l2u5m3s.png>)
+
+  * since the lifetime of the Sun is ~10 Gyr:
+
+  ![7](<http://mathurl.com/l83ybkf.png>)
+
+* Using the Salpeter IMF (_ξ_(_m_) ∝ _m_<sup>–2.35</sup>) for simplicity, the expression for _f_<sub>OB</sub> reduces to:
+
+  ![8](<http://mathurl.com/ka86nko.png>)
+
+* Since there are ~10<sup>6</sup> stars within 100 pc of the Sun, we expect ~200 of them to be O- or B-type
 
 ## Sample Answer 
 [(top)](#table-of-contents)

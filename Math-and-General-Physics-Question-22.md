@@ -10,7 +10,7 @@ This is a page for responses and reference material for the twenty-second questi
 ## Question
 [(top)](#table-of-contents)
 
-Suppose you measure the brightness of a star ten times (in a regime where source‐noise  dominates; you will be given 10 values for the total number of counts): (1) How do you calculate the mean, median, and mode and standard deviation? (2) How can you tell if any points are outliers? Say some points are outliers, what do you do now (ie. how does this impact the calculation of the quantities in part 1)? 
+Suppose you measure the brightness of a star ten times (in a regime where source‐noise dominates): (1) How do you calculate the mean, median, and mode and standard deviation? (2) How can you tell if any points are outliers? Say some points are outliers, what do you do now (i.e., how does this impact the calculation of the quantities in part 1)? 
 
 ## Responses
 [(top)](#table-of-contents)

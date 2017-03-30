@@ -61,7 +61,7 @@ Outline the development of the Cold Dark matter spectrum of density fluctuations
 #### [[Question 4|Cosmology Question 4]]
 [(top)](#table-of-contents)
 
-State and explain three key pieces of evidence for the Big Bang theory of the origin of the Universe.
+State and explain three key pieces of evidence for a Big Bang origin for the observable Universe.
 
 #### [[Question 5|Cosmology Question 5]]
 [(top)](#table-of-contents)

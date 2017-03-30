@@ -67,6 +67,24 @@ This is where you put your responses to and notes on the question. Although it i
 
 * Since there are ~10<sup>6</sup> stars within 100 pc of the Sun, we expect ~200 of them to be O- or B-type
 
+#### Fraction that is 100 Myr or younger
+* **N.B.:** Interpreting question to mean fraction _of all stars_ that are 100 Myr or younger
+* Proceed as before:
+
+  ![9](<http://mathurl.com/k527cp8.png>)
+
+* Again breaking into two terms:
+
+  ![10](<http://mathurl.com/mpwu4q4.png>)
+
+  * _m_<sub>_c_,2</sub> ~ 6 is the maximum mass a star that formed 100 Myr ago could have, and still be alive (i.e., still on the main sequence) today
+  * determine _m_<sub>_c_,2</sub> using Lifetime<sub>*</sub>(_m_) formula
+* Integral works out to about _f_<sub>100–</sub> ~ 10<sup>–2</sup>, or 1 in 100 stars
+  * Expect to find 10<sup>4</sup> stars younger than 100 Myr within 100 pc of the Sun
+* **N.B.:** If interpreting question to mean fraction _of O- and B-type stars_ that are 100 Myr or younger, then the only thing that changes in the above expression is the lower bound in the first of the four integrals (i.e., the first integral of the numerator)
+  * It would be 3 rather than 0.1, and the whole thing works out to _f_<sub>OB,100–</sub> ~ 5 × 10<sup>–5</sup>
+  * Expect to find 50 O- and B-type stars that are younger than 100 Myr old lying within 100 pc of the Sun
+
 ## Sample Answer 
 [(top)](#table-of-contents)
 

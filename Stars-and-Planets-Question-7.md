@@ -10,7 +10,7 @@ This is a page for responses and reference material for the seventh question in 
 ## Question
 [(top)](#table-of-contents)
 
-Small asteroids are usually odd-shaped, while larger celestial bodies are round. The dividing line occurs at around 200 km. Explain what this is determined by. Using the same logic, can you estimate the tallest mountain that can stand on Earth and Mars, respectively?
+~~Small asteroids are usually odd-shaped, while larger celestial bodies are round. The dividing line occurs at around 200 km. Explain what this is determined by. Using the same logic, can you estimate the tallest mountain that can stand on Earth and Mars, respectively?~~
 
 ## Responses
 [(top)](#table-of-contents)

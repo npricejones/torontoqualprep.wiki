@@ -10,7 +10,7 @@ This is a page for responses and reference material for the eigth question in th
 ## Question
 [(top)](#table-of-contents)
 
-Why are low mass stars convective in their outer envelopes while high mass stars are convective in their inner cores?
+Describe the condition for a star’s envelope to become convective. Why are low mass stars convective in their outer envelopes while high mass stars are convective in their inner cores?
 
 ## Responses
 [(top)](#table-of-contents)

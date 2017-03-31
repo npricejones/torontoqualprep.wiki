@@ -10,7 +10,7 @@ This is a page for responses and reference material for the nineteenth question 
 ## Question
 [(top)](#table-of-contents)
 
-What are the primary origins of the heat lost to space by Jupiter, Earth and Io?
+What are the primary origins of the infrared luminosity of Jupiter, Earth and Io?
 
 ## Responses
 [(top)](#table-of-contents)

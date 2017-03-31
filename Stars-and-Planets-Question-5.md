@@ -10,7 +10,7 @@ This is a page for responses and reference material for the fifth question in th
 ## Question
 [(top)](#table-of-contents)
 
-Define the terms "thermal equilibrium" and "hydrostatic equilibrium". How do they apply to stars? If a solar-type star is out of dynamical equilibrium, how long does it take to restore it? What is the time scale to restore thermal equilibrium?
+Briefly describe the sources of thermal energy for stars and planets.
 
 ## Responses
 [(top)](#table-of-contents)

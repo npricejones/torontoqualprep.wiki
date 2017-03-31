@@ -10,7 +10,7 @@ This is a page for responses and reference material for the seventeenth question
 ## Question
 [(top)](#table-of-contents)
 
-What spectroscopic signatures help distinguish a young (pre-main sequence) star from a main sequence star of the same spectral type?
+What can be learned about young stars (T Tauri and pre-main-sequence stars) from an analysis of their spectral features?
 
 ## Responses
 [(top)](#table-of-contents)

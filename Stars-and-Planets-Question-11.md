@@ -10,7 +10,7 @@ This is a page for responses and reference material for the eleventh question in
 ## Question
 [(top)](#table-of-contents)
 
-State the central temperature of the Sun.
+Explain why we know what the Sun’s central temperature ought to be, and how we know what it actually is.
 
 ## Responses
 [(top)](#table-of-contents)

@@ -10,7 +10,7 @@ This is a page for responses and reference material for the fourth question in t
 ## Question
 [(top)](#table-of-contents)
 
-Why do some stars pulsate while some others do not? Consider Cepheids as an example.
+Describe the processes that can cause pulsations in a star’s luminosity, and provide at least one example of a class of stellar pulsation.
 
 ## Responses
 [(top)](#table-of-contents)

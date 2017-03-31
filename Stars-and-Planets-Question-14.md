@@ -10,7 +10,7 @@ This is a page for responses and reference material for the fourteenth question 
 ## Question
 [(top)](#table-of-contents)
 
-What source of pressure prevents gravitational collapse in a normal star, a white dwarf and a neutron star? Why, physically, is there a maximum mass for the latter two? And why can we calculate easily for a white dwarf, but not for a neutron star?
+~~What source of pressure prevents gravitational collapse in a normal star, a white dwarf and a neutron star? Why, physically, is there a maximum mass for the latter two? And why can we calculate easily for a white dwarf, but not for a neutron star?~~
 
 ## Responses
 [(top)](#table-of-contents)

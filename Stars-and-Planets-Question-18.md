@@ -10,7 +10,7 @@ This is a page for responses and reference material for the eighteenth question 
 ## Question
 [(top)](#table-of-contents)
 
-Sketch the spectral energy distribution (SED) of a T Tauri star surrounded by a planetary disk. How would the SED change (a) if the disk develops a large inner hole, (b) if the dust grains in the disk grow in size?
+Sketch the spectral energy distribution (SED) of a T Tauri star surrounded by a planetary disk. How would the SED change (a) if the disk develops a large inner hole, (b) if the dust grains in the disk grow in size by agglomeration (with the same total mass)?
 
 ## Responses
 [(top)](#table-of-contents)

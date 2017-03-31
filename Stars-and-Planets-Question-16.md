@@ -10,7 +10,7 @@ This is a page for responses and reference material for the sixteenth question i
 ## Question
 [(top)](#table-of-contents)
 
-What physical and orbital parameter of an extra-solar planet can be determined (a) from radial velocity (Doppler) measurements alone, (b) from transit observations alone, and (c) from the combination of both Doppler and transit observations?
+~~What physical and orbital parameter of an extra-solar planet can be determined (a) from radial velocity (Doppler) measurements alone, (b) from transit observations alone, and (c) from the combination of both Doppler and transit observations?~~
 
 ## Responses
 [(top)](#table-of-contents)

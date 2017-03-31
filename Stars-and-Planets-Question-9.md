@@ -10,7 +10,7 @@ This is a page for responses and reference material for the ninth question in th
 ## Question
 [(top)](#table-of-contents)
 
-Describe and compare the ages of the surfaces of Mercury, Venus, Earth and Mars.
+~~Describe and compare the ages of the surfaces of Mercury, Venus, Earth and Mars.~~
 
 ## Responses
 [(top)](#table-of-contents)

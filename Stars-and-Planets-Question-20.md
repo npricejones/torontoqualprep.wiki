@@ -10,7 +10,7 @@ This is a page for responses and reference material for the twentieth question i
 ## Question
 [(top)](#table-of-contents)
 
-Consider a small test-mass orbiting around a compact object. What are the essential differences in the properties of its orbits between Newtonian gravity and General Relativity?
+~~Consider a small test-mass orbiting around a compact object. What are the essential differences in the properties of its orbits between Newtonian gravity and General Relativity?~~
 
 ## Responses
 [(top)](#table-of-contents)

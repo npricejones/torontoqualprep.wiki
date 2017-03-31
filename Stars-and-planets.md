@@ -72,12 +72,12 @@ Describe the physical conditions which lead to the formation of absorption lines
 #### [[Question 4|Stars and Planets Question 4]]
 [(top)](#table-of-contents)
 
-Why do some stars pulsate while some others do not? Consider Cepheids as an example.
+Describe the processes that can cause pulsations in a star’s luminosity, and provide at least one example of a class of stellar pulsation.
 
 #### [[Question 5|Stars and Planets Question 5]]
 [(top)](#table-of-contents)
 
-Define the terms "thermal equilibrium" and "hydrostatic equilibrium". How do they apply to stars? If a solar-type star is out of dynamical equilibrium, how long does it take to restore it? What is the time scale to restore thermal equilibrium?
+Briefly describe the sources of thermal energy for stars and planets.
 
 #### [[Question 6|Stars and Planets Question 6]]
 [(top)](#table-of-contents)
@@ -87,17 +87,17 @@ Define and describe Type Ia, Type Ib, Type Ic and Type II supernovae.
 #### [[Question 7|Stars and Planets Question 7]]
 [(top)](#table-of-contents)
 
-Small asteroids are usually odd-shaped, while larger celestial bodies are round. The dividing line occurs at around 200 km. Explain what this is determined by. Using the same logic, can you estimate the tallest mountain that can stand on Earth and Mars, respectively?
+~~Small asteroids are usually odd-shaped, while larger celestial bodies are round. The dividing line occurs at around 200 km. Explain what this is determined by. Using the same logic, can you estimate the tallest mountain that can stand on Earth and Mars, respectively?~~
 
 #### [[Question 8|Stars and Planets Question 8]]
 [(top)](#table-of-contents)
 
-Why are low mass stars convective in their outer envelopes while high mass stars are convective in their inner cores?
+Describe the condition for a star’s envelope to become convective. Why are low mass stars convective in their outer envelopes while high mass stars are convective in their inner cores?
 
 #### [[Question 9|Stars and Planets Question 9]]
 [(top)](#table-of-contents)
 
-Describe and compare the ages of the surfaces of Mercury, Venus, Earth and Mars.
+~~Describe and compare the ages of the surfaces of Mercury, Venus, Earth and Mars.~~
 
 #### [[Question 10|Stars and Planets Question 10]]
 [(top)](#table-of-contents)
@@ -107,7 +107,7 @@ What is the Eddington Luminosity? Give examples where it is important.
 #### [[Question 11|Stars and Planets Question 11]]
 [(top)](#table-of-contents)
 
-State the central temperature of the Sun.
+Explain why we know what the Sun’s central temperature ought to be, and how we know what it actually is.
 
 #### [[Question 12|Stars and Planets Question 12]]
 [(top)](#table-of-contents)
@@ -122,39 +122,60 @@ Derive the scaling of luminosity with mass for a (mostly) radiative star. Do you
 #### [[Question 14|Stars and Planets Question 14]]
 [(top)](#table-of-contents)
 
-What source of pressure prevents gravitational collapse in a normal star, a white dwarf and a neutron star? Why, physically, is there a maximum mass for the latter two? And why can we calculate easily for a white dwarf, but not for a neutron star?
+~~What source of pressure prevents gravitational collapse in a normal star, a white dwarf and a neutron star? Why, physically, is there a maximum mass for the latter two? And why can we calculate easily for a white dwarf, but not for a neutron star?~~
 
 #### [[Question 15|Stars and Planets Question 15]]
 [(top)](#table-of-contents)
 
-Sketch the SED of an O, A, G, M, and T star. Give defining spectral characteristics, and describe physically.
+Sketch the SED of an O, A, G, M, and T star. Give defining spectral characteristics, such as the Balmer lines and Balmer jump and Calcium doublets, and describe physically.
 
 #### [[Question 16|Stars and Planets Question 16]]
 [(top)](#table-of-contents)
 
-What physical and orbital parameter of an extra-solar planet can be determined (a) from radial velocity (Doppler) measurements alone, (b) from transit observations alone, and (c) from the combination of both Doppler and transit observations?
+~~What physical and orbital parameter of an extra-solar planet can be determined (a) from radial velocity (Doppler) measurements alone, (b) from transit observations alone, and (c) from the combination of both Doppler and transit observations?~~
 
 #### [[Question 17|Stars and Planets Question 17]]
 [(top)](#table-of-contents)
 
-What spectroscopic signatures help distinguish a young (pre-main sequence) star from a main sequence star of the same spectral type?
+What can be learned about young stars (T Tauri and pre-main-sequence stars) from an analysis of their spectral features?
 
 #### [[Question 18|Stars and Planets Question 18]]
 [(top)](#table-of-contents)
 
-Sketch the spectral energy distribution (SED) of a T Tauri star surrounded by a planetary disk. How would the SED change (a) if the disk develops a large inner hole, (b) if the dust grains in the disk grow in size?
+Sketch the spectral energy distribution (SED) of a T Tauri star surrounded by a planetary disk. How would the SED change (a) if the disk develops a large inner hole, (b) if the dust grains in the disk grow in size by agglomeration (with the same total mass)?
 
 #### [[Question 19|Stars and Planets Question 19]]
 [(top)](#table-of-contents)
 
-What are the primary origins of the heat lost to space by Jupiter, Earth and Io?
+What are the primary origins of the infrared luminosity of Jupiter, Earth and Io?
 
 #### [[Question 20|Stars and Planets Question 20]]
 [(top)](#table-of-contents)
 
-Consider a small test-mass orbiting around a compact object. What are the essential differences in the properties of its orbits between Newtonian gravity and General Relativity?
+~~Consider a small test-mass orbiting around a compact object. What are the essential differences in the properties of its orbits between Newtonian gravity and General Relativity?~~
 
 #### [[Question 21|Stars and Planets Question 21]]
 [(top)](#table-of-contents)
 
 Write out the p-p cycle. Summarize the CNO cycle.
+
+#### [[Question 22|Stars and Planets Question 22]]
+[(top)](#table-of-contents)
+
+Describe these important sources of stellar opacity: electron scattering, free-free, bound-free, and the H- ion.
+
+#### [[Question 23|Stars and Planets Question 23]]
+[(top)](#table-of-contents)
+
+Explain the effects of an atmosphere on a planet’s surface temperature and the position of the “habitable zone”. What special considerations must one make for habitability around M-type stars?
+
+#### [[Question 24|Stars and Planets Question 24]]
+[(top)](#table-of-contents)
+
+How do stellar mass black holes form? What properties of the progenitor star are most important for the remnant black hole mass?
+
+#### [[Question 25|Stars and Planets Question 25]]
+[(top)](#table-of-contents)
+
+What is Fermi’s Paradox? Assess the current state of the Paradox in light of modern knowledge regarding exoplanets.
+

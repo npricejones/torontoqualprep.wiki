@@ -10,7 +10,7 @@ This is a page for responses and reference material for the fifteenth question i
 ## Question
 [(top)](#table-of-contents)
 
-Sketch the SED of an O, A, G, M, and T star. Give defining spectral characteristics, and describe physically.
+Sketch the SED of an O, A, G, M, and T star. Give defining spectral characteristics, such as the Balmer lines and Balmer jump and Calcium doublets, and describe physically.
 
 ## Responses
 [(top)](#table-of-contents)

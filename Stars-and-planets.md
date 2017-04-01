@@ -13,7 +13,7 @@ This is a section for Stars and Planets questions.
         * [Question 6](#question-6)
         * [~~Question 7~~](#question-7)
         * [**Question 8**](#question-8)
-        * [-Question 9-](#question-9)
+        * [~~Question 9~~](#question-9)
         * [Question 10](#question-10)
         * [**Question 11**](#question-11)
         * [Question 12](#question-12)

@@ -46,6 +46,10 @@ For books, please make note of where the book is available (Astronomy Library, P
 
 * [[How Stars Work Lecture Slides|http://www.astro.caltech.edu/~george/ay20/Ay20-Lec7x.pdf]]
 
+* [[Stellar Structure and Evolution (O.R. Pols)|http://www.ucolick.org/~woosley/ay112-14/texts/pols11.pdf]] -- Table of contents on the last page. This is the textbook used for Kristen's Stars class.
+
+* "Astrophysics I: Stars". Richard Bowers and Terry Deeming, 1984. In the Astro library, call number QB461.B64. A bit outdated in some minor regards, but it's an excellent textbook and resource. Will post a link to a PDF if I can find one. (Adiv)
+
 ## Questions
 [(top)](#table-of-contents)
 

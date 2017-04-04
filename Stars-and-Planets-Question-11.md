@@ -19,6 +19,16 @@ All material referenced here should also be listed in [Reference Material](#refe
 * 1.5 X 10^7 Kelvin
 * Can derive with a polytropic equation of state with n=3 combined with hydrostatic equilibrium (integrate to find central pressure) and the ideal gas law
 
+Adiv:
+
+There are 3 ways you could approach this:
+
+* Assume constant density, and then use order-of-magnitude approximations to get a central pressure, resulting in a central temperature.
+
+* Integrate an n=3 polytrope down to r=0 using the Lane-Emden equation, and then use the ideal gas law to get a temperature.
+
+* Take the observed luminosity of the sun, and make arguments about what the temperature at the center must be based on p-p and CNO reaction rates (which are temperature-sensitive). 
+
 ## Sample Answer 
 [(top)](#table-of-contents)
 

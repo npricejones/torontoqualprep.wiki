@@ -27,8 +27,67 @@ Most fundamentally, we start with 3 basic concepts (adapted from Charles's notes
 
 * A cold diffuse gas will produce absorption lines when bound electrons move up to higher energy states, following the same selection rules as for emission lines from a hot diffuse gas. Therefore, an absorption line for a cold gas can become an emission line for a hot gas. The reason this can exist in steady-state (i.e., you don't just excite all the gas and then be done with it) is that when the atoms de-excite and emit the energy back out, they do so isotropically, as opposed to the absorbed radiation, which was all in one direction--so that viewed along the original radial direction, there is a net reduction in intensity at the absorption wavelength. 
 
-A discussion of radiative transfer follows:
+A discussion of radiative transfer follows, taken from Rybicky and Lightman:
 
+Kirchhoff's Law for thermal radiation gives a relationship between absorption and emission:
+
+![<eq1>](<http://mathurl.com/kmt6a2m.png>)
+
+This states that the emission coefficient at a given frequency is equal to the absorption coefficient at that frequency multiplied by some function of wavelength and temperature, namely the Blackbody function. Put another way: the ratio of emissive power to absorptive power at a given wavelength is equal to the normalized blackbody emissivity.
+
+We now define a coefficient which describes the probability of spontaneous emission per unit time between two energy levels, 1 and 2:
+
+![<EinA>](<http://mathurl.com/ljerjlm.png>)
+
+This is called the Einstein A coefficient. Now suppose the case of absorption. First we propose a _line profile function_, which is normalized to 1 and describes the effectiveness of energies near the transition wavelength at causing transitions (since you only have to be _approximately_ at the right energy):
+
+![<lpf>](<http://mathurl.com/lzkhnok.png>).
+
+The mean incident radiation that can cause a transition is therefore
+
+![<minc>](<http://mathurl.com/n7xswwl.png>),
+
+where the incident energy term is the angle-averaged intensity
+
+![<Jnu>](<http://mathurl.com/mrzc9ov.png>).
+
+If that is slowly-varying over the frequency range in question, then the line profile function can be approximate as a delta function centered on the transition frequency. We therefore define another Einstein coefficient, such that
+
+![<EinB12>](<http://mathurl.com/muqqel4.png>).
+
+Similarly, we can describe a coefficient for stimulated emission, such that
+
+![<EinB21>](<http://mathurl.com/m8yf9k4.png>).
+
+In thermodynamic equilibrium, the number of transitions out of level 1 must equal the number of transitions into level 1. Let n1 and n2 be the number densities of atoms in states 1 and 2, respectively. Therefore, 
+
+![<Einrel>](<http://mathurl.com/k2eqzm9.png>).
+
+The mean incident energy is therefore
+
+![<Jbar>](<http://mathurl.com/kzrgxka.png>).
+
+The ratio of number densities for atoms in states 1 and 2 in thermodynamic equilibrium is
+
+![<g1g2>](<http://mathurl.com/mzhtlu6.png>).
+
+We can thus rewrite the mean incident energy as
+
+![<Jbarg1g2>](<http://mathurl.com/mgrosyp.png>).
+
+However, because this is in the case of a thermal source, this must just be the Planck function. For that to be true at all temperatures and wavelengths, the following statements must be true:
+
+* ![<EinsteinB>](<http://mathurl.com/kuymzaa.png>)
+
+* ![<EinsteinA>](<http://mathurl.com/mfdm3nd.png>)
+
+Therefore, if you know one of the three Einstein coefficients and the statistical weights for the energy levels associated with a particular transition, you can determine the other two coefficients. Note that these coefficients are sometimes derived using the radiation energy density rather than the incident energy; in that case the second statement differs by a factor of c/4pi. 
+
+You can use these coefficients to determine the emission and absorption coefficients, and therefore predict the line depth or height:
+
+![<emiss>](<http://mathurl.com/kyqsdf8.png>)
+
+![<absorb>](<http://mathurl.com/l2twkta.png>) 
 
 
 ## Sample Answer 

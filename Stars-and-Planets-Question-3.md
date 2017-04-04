@@ -35,9 +35,7 @@ Kirchhoff's Law for thermal radiation gives a relationship between absorption an
 
 This states that the emission coefficient at a given frequency is equal to the absorption coefficient at that frequency multiplied by some function of wavelength and temperature, namely the Blackbody function. Put another way: the ratio of emissive power to absorptive power at a given wavelength is equal to the normalized blackbody emissivity.
 
-We now define a coefficient which describes the probability of spontaneous emission per unit time between two energy levels, 1 and 2:
-
-![<EinA>](<http://mathurl.com/ljerjlm.png>)
+We now define a coefficient which describes the probability of spontaneous emission per unit time between two energy levels, 1 and 2: ![<EinA>](<http://mathurl.com/ljerjlm.png>).
 
 This is called the Einstein A coefficient. Now suppose the case of absorption. First we propose a _line profile function_, which is normalized to 1 and describes the effectiveness of energies near the transition wavelength at causing transitions (since you only have to be _approximately_ at the right energy):
 

@@ -16,6 +16,7 @@ Sketch a plot of radius versus mass for various "cold" objects, including planet
 [(top)](#table-of-contents)
 
 https://arxiv.org/pdf/0810.5085.pdf  
+https://en.wikipedia.org/wiki/White_dwarf  
 
 ## Sample Answer 
 [(top)](#table-of-contents)

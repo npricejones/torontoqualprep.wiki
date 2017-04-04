@@ -27,7 +27,9 @@ There are 3 ways you could approach this:
 
 * Integrate an n=3 polytrope down to r=0 using the Lane-Emden equation, and then use the ideal gas law to get a temperature.
 
-* Take the observed luminosity of the sun, and make arguments about what the temperature at the center must be based on p-p and CNO reaction rates (which are temperature-sensitive). 
+* Take the observed luminosity of the sun, and make arguments about what the temperature at the center must be based on p-p and CNO reaction rates (which are temperature-sensitive).
+
+From luminosity: we can make estimates of which reaction rate dominates based on composition (the CNO cycle is limited by the sun's C, N, and O levels). Then we can use their reaction rates. The p-p chain's reaction rate is proportion to T^3.9. The CNO cycle's reaction rate is proportional to T^20. Coupled with the sun's observed luminosity and the energy emitted by each reaction, you can constrain the central temperature. 
 
 ## Sample Answer 
 [(top)](#table-of-contents)

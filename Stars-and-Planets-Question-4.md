@@ -15,7 +15,7 @@ Describe the processes that can cause pulsations in a star’s luminosity, and p
 ## Responses
 [(top)](#table-of-contents)
 
-This is where you put your responses to and notes on the question. Although it is recorded in the editing record, please also make a note of your name so people can ask you for clarification and follow up. All material referenced here should also be listed in [Reference Material](#reference-material).
+https://en.wikipedia.org/wiki/Variable_star  
 
 ## Sample Answer 
 [(top)](#table-of-contents)

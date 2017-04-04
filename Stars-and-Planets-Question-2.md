@@ -15,7 +15,7 @@ Sketch a plot of radius versus mass for various "cold" objects, including planet
 ## Responses
 [(top)](#table-of-contents)
 
-This is where you put your responses to and notes on the question. Although it is recorded in the editing record, please also make a note of your name so people can ask you for clarification and follow up. All material referenced here should also be listed in [Reference Material](#reference-material).
+https://arxiv.org/pdf/0810.5085.pdf  
 
 ## Sample Answer 
 [(top)](#table-of-contents)

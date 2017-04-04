@@ -85,7 +85,11 @@ You can use these coefficients to determine the emission and absorption coeffici
 
 ![<emiss>](<http://mathurl.com/kyqsdf8.png>)
 
-![<absorb>](<http://mathurl.com/l2twkta.png>) 
+![<absorb>](<http://mathurl.com/l2twkta.png>),
+
+noting that the intensity along a path is given by the basic radiative transfer equation,
+
+![<radtransfer>](<http://mathurl.com/l5z2pbt.png>). 
 
 
 ## Sample Answer 

@@ -41,6 +41,8 @@ Spectral features of PMS and TT stars:
 
 * High levels of activity and variability, due to active starspots, flares, accretion events, and obscuring clumps in the circumstellar disk.
 
+Young stars are classified spectroscopically into Class 0, I, II, and III objects, depending primarily on the degree of dust obscuration. Class 0 stars have spectral peaks in the sub-mm, Class I in the FIR, Class II NIR, and Class III visible. These stars (particularly T Tauri) tend to be solar-like in their spectra, except for the strong emission lines, high luminosity, and dust absorption.
+
 ## Sample Answer 
 [(top)](#table-of-contents)
 

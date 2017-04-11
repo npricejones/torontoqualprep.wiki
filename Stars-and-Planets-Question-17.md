@@ -43,6 +43,8 @@ Spectral features of PMS and TT stars:
 
 Young stars are classified spectroscopically into Class 0, I, II, and III objects, depending primarily on the degree of dust obscuration. Class 0 stars have spectral peaks in the sub-mm, Class I in the FIR, Class II NIR, and Class III visible. These stars (particularly T Tauri) tend to be solar-like in their spectra, except for the strong emission lines, high luminosity, and dust absorption.
 
+So to sum: you can get info about the circumstellar disk from both absorption variability and the degree of dust absorption, you can get info about the circumstellar environment (inflows and outflows) from emission lines and P Cygni profiles, and you can get age from Lithium abundances. 
+
 ## Sample Answer 
 [(top)](#table-of-contents)
 

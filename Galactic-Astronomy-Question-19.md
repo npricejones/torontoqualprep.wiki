@@ -26,6 +26,10 @@ This is where you list potential follow up questions and responses. All material
 ## Reference Material 
 [(top)](#table-of-contents)
 
+[[Worthey - G dwarf problem introduction, other galaxies|https://github.com/NatalieP-J/torontoqualprep/blob/master/pdfs/Worthey.pdf]]
+
+[[Haywood - G dwarf problem selection effects|https://github.com/NatalieP-J/torontoqualprep/blob/master/pdfs/Haywood2001.pdf]]
+
 Add a link like this:
 `[[Text|URL]]`
 

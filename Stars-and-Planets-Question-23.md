@@ -23,11 +23,11 @@ First, some key, basic points:
 
 * As our experience on Earth shows, the actual surface temperatures of a planet can vary wildly. Therefore, generally, when we're talking about the surface temperature of a planet in the context of habitability, we're talking about the global annual average surface temperature--one value for the entire planet which mostly only changes as a result of changes in Earth's albedo, the amount of sunlight we get from the sun, and changes in the greenhouse effect. Smaller effects, like volcanism, changes in sea ice due to ocean circulation, tectonic drift, etc all manifest in those larger, more global effects (greenhouse effect and albedo respectively). So as we consider things that impact habitability, we need to consider those three things:
 
-** Greenhouse effect
-** Albedo
-** Incident stellar flux (variously, insolation, instellation, etc). The Earth currently receives about 1367 W/m^2. The flux received at a distance _d_ from the sun is thus
+  * Greenhouse effect
+  * Albedo
+  * Incident stellar flux (variously, insolation, instellation, etc). The Earth currently receives about 1367 W/m^2. The flux received at a distance _d_ from the sun is thus
 
-![<flux>](<http://mathurl.com/le3puyh.png>)
+   ![<flux>](<http://mathurl.com/le3puyh.png>)
 
 This is where you put your responses to and notes on the question. Although it is recorded in the editing record, please also make a note of your name so people can ask you for clarification and follow up. All material referenced here should also be listed in [Reference Material](#reference-material).
 

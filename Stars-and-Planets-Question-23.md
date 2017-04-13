@@ -15,6 +15,9 @@ Explain the effects of an atmosphere on a planet’s surface temperature and the
 ## Responses
 [(top)](#table-of-contents)
 
+This is where you put your responses to and notes on the question. Although it is recorded in the editing record, please also make a note of your name so people can ask you for clarification and follow up. All material referenced here should also be listed in [Reference Material](#reference-material).
+
+
 First, some key, basic points:
 
 * When we talk about "habitability", we're usually talking about conditions under which most aerobic (oxygen-breathing) Earth life could survive and reproduce. That generally means local surface temperatures above freezing (yes, organisms like humans routinely survive at -40 C, but with very few exceptions most such organisms need periods above freezing, and had to evolve adaptation to make their body temperatures warmer than the ambient environment. Warm-bloodedness is an evolutionary adaptation, and was preceded by cold-bloodedness--so it's unlikely that pre-mammalian (or even pre-dinosaur) Earth life could have survived in perpetually cold areas), with liquid water, and an oxygenated atmosphere. This is a profoundly narrow definition of 'habitable'. Even on Earth, most organisms actually thrive in conditions outside that. But the ones we commonly see and think of as Earth's inhabitants (i.e. humans, raccoons) need temperate conditions and liquid water. More importantly, we have very little idea how to identify other forms of life, so we stick to what we know. This is the basis of NASA's "follow the water" doctrine. 
@@ -64,7 +67,7 @@ Factors that further complicate this:
 
 Climates may or may not be unstable, depending on the stability of the atmospheric state. An atmosphere high in CO2 may, for example, be unstable in that state if silicate weathering is allowed to draw down CO2 faster than volcanic outgassing is able to replenish it. This is somewhat uncertain, but could reduce the size of the habitable zone (on the outer edge) by as much as a factor of 1/2 for Earth's outgassing rate. Silicate weathering is in general a temperature-dependent effect that requires liquid water and rain. The specific interaction between mantle outgassing and CO2 deposition is highly uncertain and probably nonlinear. 
 
-# Complications for M Dwarfs:
+### Complications for M Dwarfs:
 
 There are few things that make Earth calculations poorly-applicable for planets around M Dwarfs:
 
@@ -78,7 +81,6 @@ There are few things that make Earth calculations poorly-applicable for planets 
 
   * Ozone, which will already be produced at lower rates due to reduced incident visible light, will be destroyed by the UV radiation. With barely any protection from UV radiation, the surface could be irradiated and uninhabitable. 
 
-This is where you put your responses to and notes on the question. Although it is recorded in the editing record, please also make a note of your name so people can ask you for clarification and follow up. All material referenced here should also be listed in [Reference Material](#reference-material).
 
 ## Sample Answer 
 [(top)](#table-of-contents)

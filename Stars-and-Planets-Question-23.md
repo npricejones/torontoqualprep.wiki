@@ -42,7 +42,7 @@ For Earth (radius 6731 km, d = 1 AU, F = 1367 W/m^2, albedo of about 0.3), this 
 
 As a more general case, we can suppose that planets might not be perfect blackbodies, and instead have some emissivity, determined by atmospheric effects. We can also note that they rotate with a range of speeds, so the radiating area might also be different. For a fast-rotating planet like Earth, the ratio of areas is 1/4; for tidally-locked planets it's 1/2, and the substellar point of a tidally-locked planet(which can be approximated as a flat plane normal to the incident light) has a ratio of 1. Then the more general expression for the effective temperature is
 
-![<Teff_gen>](<http://mathurl.com/kyvgzbe.png>)
+![<Teff_gen>](<http://mathurl.com/m4wxmkb.png>)
 
 For Earth, assuming an emissivity of 0.96 (decent assumption, most surfaces are between 0.9 and 1), this gives an effective temperature of 258 K. For Venus, it's 227 K.  
 

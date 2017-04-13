@@ -81,7 +81,7 @@ There are few things that make Earth calculations poorly-applicable for planets 
 
   * Ozone, which will already be produced at lower rates due to reduced incident visible light, will be destroyed by the UV radiation. With barely any protection from UV radiation, the surface could be irradiated and uninhabitable. 
 
-###Tl;dr
+### Tl;dr
 
 * Heavy atmospheres with stronger greenhouse effects (mainly driven by water vapor, CO2, and methane) result in higher surface temperatures. Such planets have habitable zones further from their stars. There's an outer limit to this, as beyond a certain point greenhouse gases condense and stop warming the surface.
 

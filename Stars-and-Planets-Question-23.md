@@ -45,9 +45,38 @@ For Earth, assuming an emissivity of 0.96 (decent assumption, most surfaces are 
 
 Additional complications: note that only part of the surface is used in the absorption calculation, so the average incident flux at the top of the atmosphere, taking into account Earth's spherical geometry, is about 342 W/m^2. Throw in albedo effects, and about 240 W/m^2 on average is available for warming the surface.
 
-So what gives? While we've neglected internal heating like radioactive decay and tidal forces, those are minor contributions. The answer: **the greenhouse effect**. Various atmospheric chemical species, like water vapor, CO2, methane, ozone, etc can be more opaque in infrared than visible wavelengths. Therefore, incident light reaches the surface unimpeded, but when the planet re-radiates that energy in the infrared, the atmosphere reflects it back to the surface. For the Earth, the 
+So what gives? While we've neglected internal heating like radioactive decay and tidal forces, those are minor contributions. The answer: **the greenhouse effect**. Various atmospheric chemical species, like water vapor, CO2, methane, ozone, etc can be more opaque in infrared than visible wavelengths. Therefore, incident light reaches the surface unimpeded, but when the planet re-radiates that energy in the infrared, the atmosphere reflects it back to the surface. For the Earth, this effect is equivalent to if there were no atmosphere, and the incident flux were 847 W/m^2, or if the albedo-adjusted flux reaching the surface were an average of about 200 W/m^2 higher. That's a very significant effect. This also why Venus's surface temperature is 735 K--Venus has an enormous atmosphere, about 89 bars of CO2 in a 92-bar atmosphere. Earth has about 0.34-0.4 millibars of CO2, out of a 1.01325-bar atmosphere. The actual physics that determine how the surface temperature responds to changes in greenhouse gases are highly nonlinear; this is the main source of uncertainties in climate models.
 
+**Factors that affect the nonlinearity of the climate's response:**
 
+* Ocean heating--the Earth's oceans circulate and transport heat, absorb CO2, and absorb and hold heat.
+* The amount of sea ice is very sensitive to temperature, and is the primary source of variability in Earth's albedo--this results in the sea ice/albedo feedback effect, where melting sea ice reduce the albedo, further increasing the surface temperature, leading to more melting, etc, and the reverse, where increasing sea ice increases the albedo, reducing the temperature more, etc.
+* Clouds both absorb and reflect radiation, contributing both to the Earth's albedo and its greenhouse effect, and the amount of cloud coverage is sensitive to temperature, as it's driven by both evaporation rates and condensation rates at given temperatures.
+* At low instellations and high CO2 partial pressures, CO2 can condense into clouds, which similarly both absorb and reflect radiation.
+
+Therefore, the only way to reliably estimate the extent of the habitable zone is with numerical climate models. Conventionally, then, the definition of the habitable zone as used in planetary climate is thus:
+
+**The region in which liquid water can exist at the surface, defined at the inner edge by the point where numerical models find a runaway greenhouse effect leading to Venusian conditions, and defined at the outer edge as the point at which numerical models find that reflectance by CO2 clouds means that increasing the amount of greenhouse gases does not lead to increased warming, and the greenhouse effect is therefore unable to prevent total glaciation.**
+
+This will obviously be different for every planet, as it varies with planetary mass, land fraction and distribution, ocean size and characteristics, atmospheric depth and composition, etc. Conventionally, for exoplanetary systems, we use estimates for Earth analogs.  
+
+Factors that further complicate this:
+
+Climates may or may not be unstable, depending on the stability of the atmospheric state. An atmosphere high in CO2 may, for example, be unstable in that state if silicate weathering is allowed to draw down CO2 faster than volcanic outgassing is able to replenish it. This is somewhat uncertain, but could reduce the size of the habitable zone (on the outer edge) by as much as a factor of 1/2 for Earth's outgassing rate. Silicate weathering is in general a temperature-dependent effect that requires liquid water and rain. The specific interaction between mantle outgassing and CO2 deposition is highly uncertain and probably nonlinear. 
+
+# Complications for M Dwarfs:
+
+There are few things that make Earth calculations poorly-applicable for planets around M Dwarfs:
+
+* Because these stars are dim, the habitable zone tends to be a small fraction of an AU from the parent star. This means that tidal interactions between planet and star become significant, and most rocky planets become tidally-locked on short timescales. This means that only one side of the planet ever receives radiation from the star, and heat is generally only inefficiently transported to the night side. This means that the possibility of the atmosphere "freezing out" onto the night side and collapsing is significant. Therefore, the planet must have sufficient atmosphere and oceans to drive heat transport to the night side to prevent this. 
+
+* M dwarfs emit much more toward the infrared than the visible. Liquid water and water ice have similar albedos in the infrared, as opposed to the visible where their albedos are wildly different. This means the sea ice/albedo feedback is much less pronounced. Water vapor clouds also have a different response--and since the substellar point is stationary, an ocean-covered planet will have permanent cloud and storm formations on the day-side where the incident heat drives evaporation.
+
+* M dwarfs tend to be much more active, with frequent and extremely powerful flares and storms and high UV emission. This can be bad for two reasons:
+
+  * Without a strong magnetic field, the planet could be subject to atmospheric stripping due to strong and often supersonic winds from the parent star.
+
+  * Ozone, which will already be produced at lower rates due to reduced incident visible light, will be destroyed by the UV radiation. With barely any protection from UV radiation, the surface could be irradiated and uninhabitable. 
 
 This is where you put your responses to and notes on the question. Although it is recorded in the editing record, please also make a note of your name so people can ask you for clarification and follow up. All material referenced here should also be listed in [Reference Material](#reference-material).
 

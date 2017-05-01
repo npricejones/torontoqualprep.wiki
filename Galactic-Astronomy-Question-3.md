@@ -19,11 +19,11 @@ We need to estimate the supernova rate for the Milky Way. We note that stars bet
 
 ![<eq1>](<http://mathurl.com/mvcrmq3.png>)
 
-Alpha is typically parameterized to -2.35. The fraction of stars formed between 8 and 50 solar masses then is 
+Alpha is typically parameterized to -2.35. The number of stars between 8 and 50 solar masses formed per stellar mass born then is 
 
 ![<eq2>](<http://mathurl.com/kv6e3cp.png>).
 
-Evaluating this for the IMF given, we find that 1/143 stars form with 8--50 solar masses.
+Evaluating this for the IMF given, we find that one 8--50 solar mass star forms per 143 solar masses of stellar material formed.
 
 We should also however include Type 1a supernovae. For this, we need white dwarfs in binary systems. 2/3 of stars form in binary systems, so if we only consider stars of 2 solar masses and above (this is not necessarily a reasonable thing) we have
 

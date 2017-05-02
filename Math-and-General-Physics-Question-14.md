@@ -46,7 +46,7 @@ This is where you list potential follow up questions and responses. All material
 * Can you perform the same transformation as above with the strong equivalence principle?
 
 ## Reference Material 
-* Dyer, C. 20XX. “Christoffel Symbols and Special Coordinate Systems”. _Class notes for PHY1483/AST2070: Relativity Theory I_. University of Toronto.
+* Dyer, C. 20XX. “Christoffel Symbols and Special Coordinate Systems”. _Class notes for PHY1483/AST2060: Relativity Theory I_. University of Toronto.
   * Ask Jason if you want a copy
 
 [(top)](#table-of-contents)

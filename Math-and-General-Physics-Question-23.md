@@ -27,9 +27,7 @@ This question then becomes, at what confidence level do we discard the null hypo
 
 Following Zhu eq. 311, we find p(i=<20) = 0.1013.  This excludes the null hypothesis by ~1.3 sigma (with 1 sigma being p(i=<i_c) = 0.158)
 
-### Adiv
 
-This is actually a problematic question, and Charles's answer doesn't actually answer the question. We are asked not "is this consistent?" but rather "what is the likelihood that this is consistent?" So really, we are being asked _given the results of the earlier survey, how likely are you to observe 20 binaries?_ And therein lies the problem. We are not given the results of the earlier survey. We are only given the mean from the other survey, but not the variance. If larger surveys _always_ find a binary fraction of exactly 50%, i.e. zero variance, then no matter how you do your statistics, given those larger surveys, our results are extremely unlikely and suggest an error or a bias. Instead, we should be asking, "if we find 20 binary systems in a sample of 50, how likely is a model with a binary fraction of 50%?" Which really means, if our data says it's 20/50, how likely are you to observe a number of binaries that differs from that by 5 or more? Then the answer is that the model deviates by about 1.45 sigma (using a Bernoulli distribution), which means that you have a roughly 15% probability of deviating by 5 binary systems or more. That's generally considered insufficiently improbable to rule out that model, suggesting that a 50% binary fraction is at least not ruled out by our data. Another way to consider this question: "How likely is it that 50% is not the real binary fraction for your sampled population?" To which the answer is "85%." I think. Framing it in this way (at least as far I understand it) brings you closer to a Bayesian worldview.
 
 ## Sample Answer 
 [(top)](#table-of-contents)

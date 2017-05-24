@@ -24,6 +24,8 @@ After recombination, the CDM and baryonic matter will interact gravitationally a
 This link has a small animation that demonstrates how CDM evolves from the early universe to today.
 
 http://adh-sj.info/bao_cmb.php
+
+Adiv: see linked PDF in reference section.
  
 ## Sample Answer 
 [(top)](#table-of-contents)
@@ -35,6 +37,8 @@ Q:Why does CDM not couple to the system? A: We do not have a quantum theory for 
 
 ## Reference Material 
 [(top)](#table-of-contents)
+
+* [[Explanation of the primordial power spectrum|https://github.com/NatalieP-J/torontoqualprep/blob/master/pdfs/primordialpowerspectrum.pdf]]
 
 Add a link like this:
 `[[Text|URL]]`

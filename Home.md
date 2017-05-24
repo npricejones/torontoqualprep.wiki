@@ -17,7 +17,7 @@ We are also listing the questions we answer each week [[here|Completed Questions
 * [[JD Emberson's Qual Notes|https://github.com/NatalieP-J/torontoqualprep/blob/master/pdfs/EmbersonQual.pdf]]
 * [[General Qual Strategy|General Qual Strategy]]
 * [[Astronomy reference recommendations for specific topics|http://www.astro.utoronto.ca/AALibrary/recommendations.html]]
-
+* [[Explanation of the primordial power spectrum|https://github.com/NatalieP-J/torontoqualprep/blob/master/pdfs/primordialpowerspectrum.pdf]]
 ## Sections
 [(top)](#table-of-contents)
 
